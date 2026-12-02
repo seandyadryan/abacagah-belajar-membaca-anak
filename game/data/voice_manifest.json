@@ -1,0 +1,1972 @@
+{
+  "schema": 1,
+  "locale": "id-ID",
+  "clips": [
+    {
+      "id": "v0001",
+      "text": "Dengarkan. A. Sentuh huruf a.",
+      "file": "res://assets/voice/v0001.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "bunyi_a",
+      "text": "a",
+      "file": "res://assets/voice/bunyi_a.ogg",
+      "kind": "vowel_sound",
+      "status": "perlu_uji_dengar_penutur_indonesia",
+      "phonemes": "[[a:]]"
+    },
+    {
+      "id": "bunyi_i",
+      "text": "i",
+      "file": "res://assets/voice/bunyi_i.ogg",
+      "kind": "vowel_sound",
+      "status": "perlu_uji_dengar_penutur_indonesia",
+      "phonemes": "[[i:]]"
+    },
+    {
+      "id": "v0004",
+      "text": "Dengarkan lagi bunyinya. Cari kartu a.",
+      "file": "res://assets/voice/v0004.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0005",
+      "text": "Bunyi awal apel adalah a. Sentuh huruf a.",
+      "file": "res://assets/voice/v0005.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "bunyi_o",
+      "text": "o",
+      "file": "res://assets/voice/bunyi_o.ogg",
+      "kind": "vowel_sound",
+      "status": "perlu_uji_dengar_penutur_indonesia",
+      "phonemes": "[[o:]]"
+    },
+    {
+      "id": "v0007",
+      "text": "Dengarkan. a.",
+      "file": "res://assets/voice/v0007.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0008",
+      "text": "Coba sekali lagi. A.",
+      "file": "res://assets/voice/v0008.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "bunyi_u",
+      "text": "u",
+      "file": "res://assets/voice/bunyi_u.ogg",
+      "kind": "vowel_sound",
+      "status": "perlu_uji_dengar_penutur_indonesia",
+      "phonemes": "[[u:]]"
+    },
+    {
+      "id": "v0010",
+      "text": "Dengar baik-baik. Temukan a.",
+      "file": "res://assets/voice/v0010.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0011",
+      "text": "Ini ikan. Bunyi awalnya i. Sentuh huruf i.",
+      "file": "res://assets/voice/v0011.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0012",
+      "text": "Dengarkan lagi bunyinya. Cari kartu i.",
+      "file": "res://assets/voice/v0012.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0013",
+      "text": "Dengarkan. i.",
+      "file": "res://assets/voice/v0013.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0014",
+      "text": "Ular diawali bunyi u. Cari u.",
+      "file": "res://assets/voice/v0014.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0015",
+      "text": "Dengarkan lagi bunyinya. Cari kartu u.",
+      "file": "res://assets/voice/v0015.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0016",
+      "text": "Dengarkan. u.",
+      "file": "res://assets/voice/v0016.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0017",
+      "text": "Ini huruf e. Dengarkan e pada kata enak. Sentuh e.",
+      "file": "res://assets/voice/v0017.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "bunyi_e",
+      "text": "e",
+      "file": "res://assets/voice/bunyi_e.ogg",
+      "kind": "vowel_sound",
+      "status": "perlu_uji_dengar_penutur_indonesia",
+      "phonemes": "[[e:]]"
+    },
+    {
+      "id": "v0019",
+      "text": "Dengarkan lagi bunyinya. Cari kartu e.",
+      "file": "res://assets/voice/v0019.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0020",
+      "text": "Dengarkan emas. Huruf awalnya e. Sentuh e.",
+      "file": "res://assets/voice/v0020.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "bunyi_pepet",
+      "text": "ê",
+      "file": "res://assets/voice/bunyi_pepet.ogg",
+      "kind": "vowel_sound",
+      "status": "perlu_uji_dengar_penutur_indonesia",
+      "phonemes": "[[@:]]"
+    },
+    {
+      "id": "v0022",
+      "text": "Dengarkan. Enak. Mana kata yang bunyinya sama seperti awal enak?",
+      "file": "res://assets/voice/v0022.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0023",
+      "text": "enak",
+      "file": "res://assets/voice/v0023.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0024",
+      "text": "emas",
+      "file": "res://assets/voice/v0024.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0025",
+      "text": "Ulangi enak, lalu dengarkan perbedaannya dengan emas.",
+      "file": "res://assets/voice/v0025.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0026",
+      "text": "Dengarkan. Emas. Sentuh kartu emas.",
+      "file": "res://assets/voice/v0026.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0027",
+      "text": "Emas memakai bunyi e pepet.",
+      "file": "res://assets/voice/v0027.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0028",
+      "text": "Obor diawali o. Sentuh huruf o.",
+      "file": "res://assets/voice/v0028.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0029",
+      "text": "Dengarkan lagi bunyinya. Cari kartu o.",
+      "file": "res://assets/voice/v0029.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0030",
+      "text": "Dengarkan. o.",
+      "file": "res://assets/voice/v0030.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0031",
+      "text": "Dengarkan bunyi awal enak. Cari hurufnya.",
+      "file": "res://assets/voice/v0031.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0032",
+      "text": "Nama huruf m adalah em. Saat digabung dengan a, hasilnya ma. Sentuh ma.",
+      "file": "res://assets/voice/v0032.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0033",
+      "text": "ma",
+      "file": "res://assets/voice/v0033.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0034",
+      "text": "mi",
+      "file": "res://assets/voice/v0034.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0035",
+      "text": "Dengarkan lagi bunyinya. Cari kartu ma.",
+      "file": "res://assets/voice/v0035.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0036",
+      "text": "Dengarkan hasil gabungan berikut. m dan i menjadi mi. Sentuh mi.",
+      "file": "res://assets/voice/v0036.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0037",
+      "text": "Dengarkan lagi bunyinya. Cari kartu mi.",
+      "file": "res://assets/voice/v0037.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0038",
+      "text": "Dengarkan hasil gabungan berikut. m dan u menjadi mu. Sentuh mu.",
+      "file": "res://assets/voice/v0038.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0039",
+      "text": "mu",
+      "file": "res://assets/voice/v0039.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0040",
+      "text": "Dengarkan lagi bunyinya. Cari kartu mu.",
+      "file": "res://assets/voice/v0040.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0041",
+      "text": "Dengarkan. ma.",
+      "file": "res://assets/voice/v0041.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0042",
+      "text": "Dengarkan. mi.",
+      "file": "res://assets/voice/v0042.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0043",
+      "text": "Dengarkan. mu.",
+      "file": "res://assets/voice/v0043.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0044",
+      "text": "Nama huruf b adalah be. Saat digabung dengan a, hasilnya ba. Sentuh ba.",
+      "file": "res://assets/voice/v0044.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0045",
+      "text": "ba",
+      "file": "res://assets/voice/v0045.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0046",
+      "text": "bi",
+      "file": "res://assets/voice/v0046.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0047",
+      "text": "Dengarkan lagi bunyinya. Cari kartu ba.",
+      "file": "res://assets/voice/v0047.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0048",
+      "text": "Dengarkan hasil gabungan berikut. b dan i menjadi bi. Sentuh bi.",
+      "file": "res://assets/voice/v0048.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0049",
+      "text": "Dengarkan lagi bunyinya. Cari kartu bi.",
+      "file": "res://assets/voice/v0049.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0050",
+      "text": "Dengarkan hasil gabungan berikut. b dan u menjadi bu. Sentuh bu.",
+      "file": "res://assets/voice/v0050.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0051",
+      "text": "bu",
+      "file": "res://assets/voice/v0051.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0052",
+      "text": "Dengarkan lagi bunyinya. Cari kartu bu.",
+      "file": "res://assets/voice/v0052.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0053",
+      "text": "Dengarkan. ba.",
+      "file": "res://assets/voice/v0053.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0054",
+      "text": "Dengarkan. bi.",
+      "file": "res://assets/voice/v0054.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0055",
+      "text": "Dengarkan. bu.",
+      "file": "res://assets/voice/v0055.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0056",
+      "text": "Nama huruf p adalah pe. Saat digabung dengan a, hasilnya pa. Sentuh pa.",
+      "file": "res://assets/voice/v0056.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0057",
+      "text": "pa",
+      "file": "res://assets/voice/v0057.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0058",
+      "text": "pi",
+      "file": "res://assets/voice/v0058.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0059",
+      "text": "Dengarkan lagi bunyinya. Cari kartu pa.",
+      "file": "res://assets/voice/v0059.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0060",
+      "text": "Dengarkan hasil gabungan berikut. p dan i menjadi pi. Sentuh pi.",
+      "file": "res://assets/voice/v0060.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0061",
+      "text": "Dengarkan lagi bunyinya. Cari kartu pi.",
+      "file": "res://assets/voice/v0061.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0062",
+      "text": "Dengarkan hasil gabungan berikut. p dan u menjadi pu. Sentuh pu.",
+      "file": "res://assets/voice/v0062.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0063",
+      "text": "pu",
+      "file": "res://assets/voice/v0063.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0064",
+      "text": "Dengarkan lagi bunyinya. Cari kartu pu.",
+      "file": "res://assets/voice/v0064.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0065",
+      "text": "Dengarkan. pa.",
+      "file": "res://assets/voice/v0065.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0066",
+      "text": "Dengarkan. pi.",
+      "file": "res://assets/voice/v0066.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0067",
+      "text": "Dengarkan. pu.",
+      "file": "res://assets/voice/v0067.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0068",
+      "text": "Nama huruf s adalah es. Saat digabung dengan a, hasilnya sa. Sentuh sa.",
+      "file": "res://assets/voice/v0068.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0069",
+      "text": "sa",
+      "file": "res://assets/voice/v0069.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0070",
+      "text": "si",
+      "file": "res://assets/voice/v0070.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0071",
+      "text": "Dengarkan lagi bunyinya. Cari kartu sa.",
+      "file": "res://assets/voice/v0071.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0072",
+      "text": "Dengarkan hasil gabungan berikut. s dan i menjadi si. Sentuh si.",
+      "file": "res://assets/voice/v0072.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0073",
+      "text": "Dengarkan lagi bunyinya. Cari kartu si.",
+      "file": "res://assets/voice/v0073.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0074",
+      "text": "Dengarkan hasil gabungan berikut. s dan u menjadi su. Sentuh su.",
+      "file": "res://assets/voice/v0074.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0075",
+      "text": "su",
+      "file": "res://assets/voice/v0075.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0076",
+      "text": "Dengarkan lagi bunyinya. Cari kartu su.",
+      "file": "res://assets/voice/v0076.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0077",
+      "text": "Dengarkan. sa.",
+      "file": "res://assets/voice/v0077.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0078",
+      "text": "Dengarkan. si.",
+      "file": "res://assets/voice/v0078.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0079",
+      "text": "Dengarkan. su.",
+      "file": "res://assets/voice/v0079.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0080",
+      "text": "Nama huruf t adalah te. Saat digabung dengan a, hasilnya ta. Sentuh ta.",
+      "file": "res://assets/voice/v0080.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0081",
+      "text": "ta",
+      "file": "res://assets/voice/v0081.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0082",
+      "text": "ti",
+      "file": "res://assets/voice/v0082.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0083",
+      "text": "Dengarkan lagi bunyinya. Cari kartu ta.",
+      "file": "res://assets/voice/v0083.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0084",
+      "text": "Dengarkan hasil gabungan berikut. t dan i menjadi ti. Sentuh ti.",
+      "file": "res://assets/voice/v0084.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0085",
+      "text": "Dengarkan lagi bunyinya. Cari kartu ti.",
+      "file": "res://assets/voice/v0085.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0086",
+      "text": "Dengarkan hasil gabungan berikut. t dan u menjadi tu. Sentuh tu.",
+      "file": "res://assets/voice/v0086.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0087",
+      "text": "tu",
+      "file": "res://assets/voice/v0087.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0088",
+      "text": "Dengarkan lagi bunyinya. Cari kartu tu.",
+      "file": "res://assets/voice/v0088.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0089",
+      "text": "Dengarkan. ta.",
+      "file": "res://assets/voice/v0089.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0090",
+      "text": "Dengarkan. ti.",
+      "file": "res://assets/voice/v0090.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0091",
+      "text": "Dengarkan. tu.",
+      "file": "res://assets/voice/v0091.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0092",
+      "text": "Baca kata di layar. Pilih gambar yang cocok.",
+      "file": "res://assets/voice/v0092.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0093",
+      "text": "buku",
+      "file": "res://assets/voice/v0093.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0094",
+      "text": "bola",
+      "file": "res://assets/voice/v0094.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0095",
+      "text": "topi",
+      "file": "res://assets/voice/v0095.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0096",
+      "text": "Kata ini dibaca buku. Coba cocokkan gambarnya.",
+      "file": "res://assets/voice/v0096.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0097",
+      "text": "ku",
+      "file": "res://assets/voice/v0097.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0098",
+      "text": "Ketuk gerbong, lalu tempatnya. Rangkai buku.",
+      "file": "res://assets/voice/v0098.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0099",
+      "text": "Mulai dari bu, lalu ku. Jadilah buku.",
+      "file": "res://assets/voice/v0099.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0100",
+      "text": "Betul! bu, ku jadi buku.",
+      "file": "res://assets/voice/v0100.ogg",
+      "kind": "feedback",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0101",
+      "text": "bo",
+      "file": "res://assets/voice/v0101.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0102",
+      "text": "la",
+      "file": "res://assets/voice/v0102.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0103",
+      "text": "Ketuk gerbong, lalu tempatnya. Rangkai bola.",
+      "file": "res://assets/voice/v0103.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0104",
+      "text": "Mulai dari bo, lalu la. Jadilah bola.",
+      "file": "res://assets/voice/v0104.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0105",
+      "text": "Betul! bo, la jadi bola.",
+      "file": "res://assets/voice/v0105.ogg",
+      "kind": "feedback",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0106",
+      "text": "Dengarkan. buku. Bagian mana yang hilang?",
+      "file": "res://assets/voice/v0106.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0107",
+      "text": "Pilih bu supaya menjadi buku.",
+      "file": "res://assets/voice/v0107.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0108",
+      "text": "Dengarkan. bola. Bagian mana yang hilang?",
+      "file": "res://assets/voice/v0108.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0109",
+      "text": "Pilih la supaya menjadi bola.",
+      "file": "res://assets/voice/v0109.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0110",
+      "text": "sapi",
+      "file": "res://assets/voice/v0110.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0111",
+      "text": "Kata ini dibaca sapi. Coba cocokkan gambarnya.",
+      "file": "res://assets/voice/v0111.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0112",
+      "text": "Ketuk gerbong, lalu tempatnya. Rangkai sapi.",
+      "file": "res://assets/voice/v0112.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0113",
+      "text": "Mulai dari sa, lalu pi. Jadilah sapi.",
+      "file": "res://assets/voice/v0113.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0114",
+      "text": "Betul! sa, pi jadi sapi.",
+      "file": "res://assets/voice/v0114.ogg",
+      "kind": "feedback",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0115",
+      "text": "to",
+      "file": "res://assets/voice/v0115.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0116",
+      "text": "Ketuk gerbong, lalu tempatnya. Rangkai topi.",
+      "file": "res://assets/voice/v0116.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0117",
+      "text": "Mulai dari to, lalu pi. Jadilah topi.",
+      "file": "res://assets/voice/v0117.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0118",
+      "text": "Betul! to, pi jadi topi.",
+      "file": "res://assets/voice/v0118.ogg",
+      "kind": "feedback",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0119",
+      "text": "Dengarkan. sapi. Bagian mana yang hilang?",
+      "file": "res://assets/voice/v0119.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0120",
+      "text": "Pilih sa supaya menjadi sapi.",
+      "file": "res://assets/voice/v0120.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0121",
+      "text": "Dengarkan. topi. Bagian mana yang hilang?",
+      "file": "res://assets/voice/v0121.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0122",
+      "text": "Pilih pi supaya menjadi topi.",
+      "file": "res://assets/voice/v0122.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0123",
+      "text": "padi",
+      "file": "res://assets/voice/v0123.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0124",
+      "text": "sepeda",
+      "file": "res://assets/voice/v0124.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0125",
+      "text": "Kata ini dibaca padi. Coba cocokkan gambarnya.",
+      "file": "res://assets/voice/v0125.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0126",
+      "text": "di",
+      "file": "res://assets/voice/v0126.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0127",
+      "text": "Ketuk gerbong, lalu tempatnya. Rangkai padi.",
+      "file": "res://assets/voice/v0127.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0128",
+      "text": "Mulai dari pa, lalu di. Jadilah padi.",
+      "file": "res://assets/voice/v0128.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0129",
+      "text": "Betul! pa, di jadi padi.",
+      "file": "res://assets/voice/v0129.ogg",
+      "kind": "feedback",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0130",
+      "text": "se",
+      "file": "res://assets/voice/v0130.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0131",
+      "text": "pe",
+      "file": "res://assets/voice/v0131.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0132",
+      "text": "da",
+      "file": "res://assets/voice/v0132.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0133",
+      "text": "Ketuk gerbong, lalu tempatnya. Rangkai sepeda.",
+      "file": "res://assets/voice/v0133.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0134",
+      "text": "de",
+      "file": "res://assets/voice/v0134.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0135",
+      "text": "Mulai dari se, lalu pe, lalu da. Jadilah sepeda.",
+      "file": "res://assets/voice/v0135.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0136",
+      "text": "Betul! se, pe, da jadi sepeda.",
+      "file": "res://assets/voice/v0136.ogg",
+      "kind": "feedback",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0137",
+      "text": "Dengarkan. padi. Bagian mana yang hilang?",
+      "file": "res://assets/voice/v0137.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0138",
+      "text": "Pilih pa supaya menjadi padi.",
+      "file": "res://assets/voice/v0138.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0139",
+      "text": "Dengarkan. sepeda. Bagian mana yang hilang?",
+      "file": "res://assets/voice/v0139.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0140",
+      "text": "Pilih da supaya menjadi sepeda.",
+      "file": "res://assets/voice/v0140.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0141",
+      "text": "mata",
+      "file": "res://assets/voice/v0141.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0142",
+      "text": "pita",
+      "file": "res://assets/voice/v0142.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0143",
+      "text": "Kata ini dibaca mata. Coba cocokkan gambarnya.",
+      "file": "res://assets/voice/v0143.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0144",
+      "text": "Ketuk gerbong, lalu tempatnya. Rangkai mata.",
+      "file": "res://assets/voice/v0144.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0145",
+      "text": "Mulai dari ma, lalu ta. Jadilah mata.",
+      "file": "res://assets/voice/v0145.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0146",
+      "text": "Betul! ma, ta jadi mata.",
+      "file": "res://assets/voice/v0146.ogg",
+      "kind": "feedback",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0147",
+      "text": "Ketuk gerbong, lalu tempatnya. Rangkai pita.",
+      "file": "res://assets/voice/v0147.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0148",
+      "text": "Mulai dari pi, lalu ta. Jadilah pita.",
+      "file": "res://assets/voice/v0148.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0149",
+      "text": "Betul! pi, ta jadi pita.",
+      "file": "res://assets/voice/v0149.ogg",
+      "kind": "feedback",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0150",
+      "text": "Dengarkan. mata. Bagian mana yang hilang?",
+      "file": "res://assets/voice/v0150.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0151",
+      "text": "Pilih ma supaya menjadi mata.",
+      "file": "res://assets/voice/v0151.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0152",
+      "text": "Dengarkan. pita. Bagian mana yang hilang?",
+      "file": "res://assets/voice/v0152.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0153",
+      "text": "Pilih ta supaya menjadi pita.",
+      "file": "res://assets/voice/v0153.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0154",
+      "text": "susu",
+      "file": "res://assets/voice/v0154.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0155",
+      "text": "roti",
+      "file": "res://assets/voice/v0155.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0156",
+      "text": "Kata ini dibaca susu. Coba cocokkan gambarnya.",
+      "file": "res://assets/voice/v0156.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0157",
+      "text": "Ketuk gerbong, lalu tempatnya. Rangkai susu.",
+      "file": "res://assets/voice/v0157.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0158",
+      "text": "Mulai dari su, lalu su. Jadilah susu.",
+      "file": "res://assets/voice/v0158.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0159",
+      "text": "Betul! su, su jadi susu.",
+      "file": "res://assets/voice/v0159.ogg",
+      "kind": "feedback",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0160",
+      "text": "ro",
+      "file": "res://assets/voice/v0160.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0161",
+      "text": "Ketuk gerbong, lalu tempatnya. Rangkai roti.",
+      "file": "res://assets/voice/v0161.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0162",
+      "text": "ri",
+      "file": "res://assets/voice/v0162.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0163",
+      "text": "Mulai dari ro, lalu ti. Jadilah roti.",
+      "file": "res://assets/voice/v0163.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0164",
+      "text": "Betul! ro, ti jadi roti.",
+      "file": "res://assets/voice/v0164.ogg",
+      "kind": "feedback",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0165",
+      "text": "Dengarkan. susu. Bagian mana yang hilang?",
+      "file": "res://assets/voice/v0165.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0166",
+      "text": "Pilih su supaya menjadi susu.",
+      "file": "res://assets/voice/v0166.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0167",
+      "text": "Dengarkan. roti. Bagian mana yang hilang?",
+      "file": "res://assets/voice/v0167.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0168",
+      "text": "Pilih ti supaya menjadi roti.",
+      "file": "res://assets/voice/v0168.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0169",
+      "text": "sapu",
+      "file": "res://assets/voice/v0169.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0170",
+      "text": "batu",
+      "file": "res://assets/voice/v0170.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0171",
+      "text": "Kata ini dibaca sapu. Coba cocokkan gambarnya.",
+      "file": "res://assets/voice/v0171.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0172",
+      "text": "Ketuk gerbong, lalu tempatnya. Rangkai sapu.",
+      "file": "res://assets/voice/v0172.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0173",
+      "text": "Mulai dari sa, lalu pu. Jadilah sapu.",
+      "file": "res://assets/voice/v0173.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0174",
+      "text": "Betul! sa, pu jadi sapu.",
+      "file": "res://assets/voice/v0174.ogg",
+      "kind": "feedback",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0175",
+      "text": "Ketuk gerbong, lalu tempatnya. Rangkai batu.",
+      "file": "res://assets/voice/v0175.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0176",
+      "text": "Mulai dari ba, lalu tu. Jadilah batu.",
+      "file": "res://assets/voice/v0176.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0177",
+      "text": "Betul! ba, tu jadi batu.",
+      "file": "res://assets/voice/v0177.ogg",
+      "kind": "feedback",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0178",
+      "text": "Dengarkan. sapu. Bagian mana yang hilang?",
+      "file": "res://assets/voice/v0178.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0179",
+      "text": "Pilih sa supaya menjadi sapu.",
+      "file": "res://assets/voice/v0179.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0180",
+      "text": "Dengarkan. batu. Bagian mana yang hilang?",
+      "file": "res://assets/voice/v0180.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0181",
+      "text": "Pilih tu supaya menjadi batu.",
+      "file": "res://assets/voice/v0181.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0182",
+      "text": "Ini bola.",
+      "file": "res://assets/voice/v0182.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0183",
+      "text": "Ini",
+      "file": "res://assets/voice/v0183.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0184",
+      "text": "Dengar kalimatnya. Pilih gambar yang cocok.",
+      "file": "res://assets/voice/v0184.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0185",
+      "text": "Kalimatnya tentang bola.",
+      "file": "res://assets/voice/v0185.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0186",
+      "text": "Ikuti suara Giga. Kamu juga boleh mengetuk katanya.",
+      "file": "res://assets/voice/v0186.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0187",
+      "text": "Sentuh kata untuk mendengar ulang.",
+      "file": "res://assets/voice/v0187.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0188",
+      "text": "Ini buku.",
+      "file": "res://assets/voice/v0188.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0189",
+      "text": "Itu bola.",
+      "file": "res://assets/voice/v0189.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0190",
+      "text": "Itu",
+      "file": "res://assets/voice/v0190.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0191",
+      "text": "Itu buku.",
+      "file": "res://assets/voice/v0191.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0192",
+      "text": "Itu sapi.",
+      "file": "res://assets/voice/v0192.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0193",
+      "text": "Kalimatnya tentang sapi.",
+      "file": "res://assets/voice/v0193.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0194",
+      "text": "Ini topi.",
+      "file": "res://assets/voice/v0194.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0195",
+      "text": "Itu topi.",
+      "file": "res://assets/voice/v0195.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0196",
+      "text": "Ini sapi.",
+      "file": "res://assets/voice/v0196.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0197",
+      "text": "Budi baca buku.",
+      "file": "res://assets/voice/v0197.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0198",
+      "text": "Budi",
+      "file": "res://assets/voice/v0198.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0199",
+      "text": "baca",
+      "file": "res://assets/voice/v0199.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0200",
+      "text": "Kalimatnya tentang buku.",
+      "file": "res://assets/voice/v0200.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0201",
+      "text": "Ini Budi.",
+      "file": "res://assets/voice/v0201.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0202",
+      "text": "Budi bawa bola.",
+      "file": "res://assets/voice/v0202.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0203",
+      "text": "bawa",
+      "file": "res://assets/voice/v0203.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0204",
+      "text": "Ini buku Budi.",
+      "file": "res://assets/voice/v0204.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0205",
+      "text": "Siti bawa pita.",
+      "file": "res://assets/voice/v0205.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0206",
+      "text": "Siti",
+      "file": "res://assets/voice/v0206.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0207",
+      "text": "Kalimatnya tentang pita.",
+      "file": "res://assets/voice/v0207.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0208",
+      "text": "Ini Siti.",
+      "file": "res://assets/voice/v0208.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0209",
+      "text": "Siti bawa sepeda.",
+      "file": "res://assets/voice/v0209.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0210",
+      "text": "Itu pita Siti.",
+      "file": "res://assets/voice/v0210.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0211",
+      "text": "Ibu bawa susu.",
+      "file": "res://assets/voice/v0211.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0212",
+      "text": "Ibu",
+      "file": "res://assets/voice/v0212.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0213",
+      "text": "Kalimatnya tentang susu.",
+      "file": "res://assets/voice/v0213.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0214",
+      "text": "Ini Ibu.",
+      "file": "res://assets/voice/v0214.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0215",
+      "text": "Ibu bawa roti.",
+      "file": "res://assets/voice/v0215.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0216",
+      "text": "Ini susu Ibu.",
+      "file": "res://assets/voice/v0216.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0217",
+      "text": "Budi bawa sapu.",
+      "file": "res://assets/voice/v0217.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0218",
+      "text": "Kalimatnya tentang sapu.",
+      "file": "res://assets/voice/v0218.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0219",
+      "text": "Siti bawa topi.",
+      "file": "res://assets/voice/v0219.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0220",
+      "text": "Ibu lihat padi.",
+      "file": "res://assets/voice/v0220.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0221",
+      "text": "lihat",
+      "file": "res://assets/voice/v0221.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0222",
+      "text": "Itu batu.",
+      "file": "res://assets/voice/v0222.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0223",
+      "text": "Ini Budi. Budi baca buku. Ini buku Budi.",
+      "file": "res://assets/voice/v0223.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0224",
+      "text": "Dengarkan ceritanya bersama Giga.",
+      "file": "res://assets/voice/v0224.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0225",
+      "text": "Siapa yang membaca?",
+      "file": "res://assets/voice/v0225.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0226",
+      "text": "budi",
+      "file": "res://assets/voice/v0226.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0227",
+      "text": "siti",
+      "file": "res://assets/voice/v0227.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0228",
+      "text": "ibu",
+      "file": "res://assets/voice/v0228.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0229",
+      "text": "Dengar ceritanya lagi. Cari gambar budi.",
+      "file": "res://assets/voice/v0229.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0230",
+      "text": "Apa yang dibaca Budi?",
+      "file": "res://assets/voice/v0230.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0231",
+      "text": "Dengar ceritanya lagi. Cari gambar buku.",
+      "file": "res://assets/voice/v0231.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0232",
+      "text": "Buku siapa ini?",
+      "file": "res://assets/voice/v0232.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0233",
+      "text": "Ini bola. Itu topi. Siti bawa topi. Budi bawa bola.",
+      "file": "res://assets/voice/v0233.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0234",
+      "text": "Apa yang dibawa Siti?",
+      "file": "res://assets/voice/v0234.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0235",
+      "text": "Dengar ceritanya lagi. Cari gambar topi.",
+      "file": "res://assets/voice/v0235.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0236",
+      "text": "Siapa yang membawa bola?",
+      "file": "res://assets/voice/v0236.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0237",
+      "text": "Apa yang dibawa Budi?",
+      "file": "res://assets/voice/v0237.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0238",
+      "text": "Dengar ceritanya lagi. Cari gambar bola.",
+      "file": "res://assets/voice/v0238.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0239",
+      "text": "Siti bawa pita. Siti bawa sepeda. Itu pita Siti.",
+      "file": "res://assets/voice/v0239.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0240",
+      "text": "Siapa yang membawa pita?",
+      "file": "res://assets/voice/v0240.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0241",
+      "text": "Dengar ceritanya lagi. Cari gambar siti.",
+      "file": "res://assets/voice/v0241.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0242",
+      "text": "Apa yang dibawa Siti selain pita?",
+      "file": "res://assets/voice/v0242.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0243",
+      "text": "Dengar ceritanya lagi. Cari gambar sepeda.",
+      "file": "res://assets/voice/v0243.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0244",
+      "text": "Pita siapa itu?",
+      "file": "res://assets/voice/v0244.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0245",
+      "text": "Ini Ibu. Ibu bawa roti. Ibu bawa susu. Ini susu Ibu.",
+      "file": "res://assets/voice/v0245.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0246",
+      "text": "Siapa yang membawa roti?",
+      "file": "res://assets/voice/v0246.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0247",
+      "text": "Dengar ceritanya lagi. Cari gambar ibu.",
+      "file": "res://assets/voice/v0247.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0248",
+      "text": "Apa minumannya?",
+      "file": "res://assets/voice/v0248.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0249",
+      "text": "Dengar ceritanya lagi. Cari gambar susu.",
+      "file": "res://assets/voice/v0249.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0250",
+      "text": "Apa makanannya?",
+      "file": "res://assets/voice/v0250.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0251",
+      "text": "Dengar ceritanya lagi. Cari gambar roti.",
+      "file": "res://assets/voice/v0251.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0252",
+      "text": "Ibu lihat padi. Itu batu. Budi bawa sapu.",
+      "file": "res://assets/voice/v0252.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0253",
+      "text": "Apa yang dilihat Ibu?",
+      "file": "res://assets/voice/v0253.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0254",
+      "text": "Dengar ceritanya lagi. Cari gambar padi.",
+      "file": "res://assets/voice/v0254.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0255",
+      "text": "Dengar ceritanya lagi. Cari gambar sapu.",
+      "file": "res://assets/voice/v0255.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0256",
+      "text": "Benda apa yang disebut setelah padi?",
+      "file": "res://assets/voice/v0256.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0257",
+      "text": "Dengar ceritanya lagi. Cari gambar batu.",
+      "file": "res://assets/voice/v0257.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0258",
+      "text": "Itu sapi. Budi bawa bola. Siti bawa topi. Ibu bawa roti.",
+      "file": "res://assets/voice/v0258.ogg",
+      "kind": "complete_sentence",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0259",
+      "text": "Hewan apa yang ada di cerita?",
+      "file": "res://assets/voice/v0259.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0260",
+      "text": "ular",
+      "file": "res://assets/voice/v0260.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0261",
+      "text": "ikan",
+      "file": "res://assets/voice/v0261.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0262",
+      "text": "Dengar ceritanya lagi. Cari gambar sapi.",
+      "file": "res://assets/voice/v0262.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0263",
+      "text": "Apa yang dibawa Ibu?",
+      "file": "res://assets/voice/v0263.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "halo_giga",
+      "text": "Halo! Aku Giga. Yuk, bermain dengan bunyi!",
+      "file": "res://assets/voice/halo_giga.ogg",
+      "kind": "greeting",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0265",
+      "text": "Ayo coba bersama.",
+      "file": "res://assets/voice/v0265.ogg",
+      "kind": "feedback",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0266",
+      "text": "Betul! Kamu berhasil.",
+      "file": "res://assets/voice/v0266.ogg",
+      "kind": "feedback",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0267",
+      "text": "Hore! Pelajaran selesai. Kamu mendapat stiker baru!",
+      "file": "res://assets/voice/v0267.ogg",
+      "kind": "feedback",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0268",
+      "text": "Saatnya rehat sebentar. Minum air atau regangkan badan, yuk.",
+      "file": "res://assets/voice/v0268.ogg",
+      "kind": "rest",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0269",
+      "text": "Ba, bi, bu!",
+      "file": "res://assets/voice/v0269.ogg",
+      "kind": "call_and_response",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0270",
+      "text": "Giliranmu!",
+      "file": "res://assets/voice/v0270.ogg",
+      "kind": "call_and_response",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0271",
+      "text": "Bu-ku, buku!",
+      "file": "res://assets/voice/v0271.ogg",
+      "kind": "call_and_response",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0272",
+      "text": "Coba tirukan!",
+      "file": "res://assets/voice/v0272.ogg",
+      "kind": "call_and_response",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0273",
+      "text": "Sa, si, su!",
+      "file": "res://assets/voice/v0273.ogg",
+      "kind": "call_and_response",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0274",
+      "text": "Sa-pi, sapi!",
+      "file": "res://assets/voice/v0274.ogg",
+      "kind": "call_and_response",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0275",
+      "text": "Ayo baca bersama!",
+      "file": "res://assets/voice/v0275.ogg",
+      "kind": "call_and_response",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0276",
+      "text": "Hebat, sampai jumpa!",
+      "file": "res://assets/voice/v0276.ogg",
+      "kind": "call_and_response",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "sampel_ba",
+      "text": "ba",
+      "file": "res://assets/voice/sampel_ba.ogg",
+      "kind": "sample",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "sampel_buku",
+      "text": "buku",
+      "file": "res://assets/voice/sampel_buku.ogg",
+      "kind": "sample",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "sampel_ini_buku",
+      "text": "Ini buku.",
+      "file": "res://assets/voice/sampel_ini_buku.ogg",
+      "kind": "sample",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "narasi_video",
+      "text": "Dari bunyi pertama sampai cerita pendek. Ayo belajar membaca bersama Giga!",
+      "file": "res://assets/voice/narasi_video.ogg",
+      "kind": "video",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    }
+  ]
+}

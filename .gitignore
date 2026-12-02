@@ -1,0 +1,15 @@
+/dist/
+/capture-work/
+/.venv/
+/.tools/
+__pycache__/
+/game/.godot/
+/game/android/
+/game/.gradle/
+*.jks
+*.keystore
+*.p12
+*.apk
+*.aab
+.env
+.env.*

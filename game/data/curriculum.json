@@ -1,0 +1,6095 @@
+{
+  "schema": 1,
+  "worlds": [
+    {
+      "id": "taman",
+      "title": "Taman Bunyi",
+      "subtitle": "Kenali bunyi vokal satu per satu bersama Giga.",
+      "art": "taman",
+      "lessons": [
+        {
+          "id": "bunyi-a",
+          "title": "Kenalan dengan a",
+          "goal": "Mendengar dan menemukan bunyi a.",
+          "prerequisite": "",
+          "steps": [
+            {
+              "kind": "listen",
+              "prompt": "Sentuh huruf yang kamu dengar.",
+              "voice": "v0001",
+              "target": "a",
+              "target_voice": "bunyi_a",
+              "options": [
+                {
+                  "id": "a",
+                  "label": "a",
+                  "voice": "bunyi_a"
+                },
+                {
+                  "id": "i",
+                  "label": "i",
+                  "voice": "bunyi_i"
+                }
+              ],
+              "answer": "a",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu a.",
+              "hint_voice": "v0004",
+              "art": "apel",
+              "stimulus": "bunyi_a",
+              "feedback": "✓ Betul! Kamu menemukan a."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh huruf yang kamu dengar.",
+              "voice": "v0005",
+              "target": "a",
+              "target_voice": "bunyi_a",
+              "options": [
+                {
+                  "id": "a",
+                  "label": "a",
+                  "voice": "bunyi_a"
+                },
+                {
+                  "id": "o",
+                  "label": "o",
+                  "voice": "bunyi_o"
+                }
+              ],
+              "answer": "a",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu a.",
+              "hint_voice": "v0004",
+              "art": "apel",
+              "stimulus": "bunyi_a",
+              "feedback": "✓ Betul! Kamu menemukan a."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh huruf yang kamu dengar.",
+              "voice": "v0008",
+              "target": "a",
+              "target_voice": "bunyi_a",
+              "options": [
+                {
+                  "id": "a",
+                  "label": "a",
+                  "voice": "bunyi_a"
+                },
+                {
+                  "id": "u",
+                  "label": "u",
+                  "voice": "bunyi_u"
+                }
+              ],
+              "answer": "a",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu a.",
+              "hint_voice": "v0004",
+              "art": "",
+              "stimulus": "bunyi_a",
+              "feedback": "✓ Betul! Kamu menemukan a.",
+              "retry": {
+                "kind": "listen",
+                "prompt": "Sentuh huruf yang kamu dengar.",
+                "voice": "v0007",
+                "target": "a",
+                "target_voice": "bunyi_a",
+                "options": [
+                  {
+                    "id": "a",
+                    "label": "a",
+                    "voice": "bunyi_a"
+                  },
+                  {
+                    "id": "i",
+                    "label": "i",
+                    "voice": "bunyi_i"
+                  }
+                ],
+                "answer": "a",
+                "hint": "Dengarkan lagi bunyinya. Cari kartu a.",
+                "hint_voice": "v0004",
+                "art": "apel",
+                "stimulus": "bunyi_a",
+                "feedback": "✓ Betul! Kamu menemukan a."
+              }
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh huruf yang kamu dengar.",
+              "voice": "v0010",
+              "target": "a",
+              "target_voice": "bunyi_a",
+              "options": [
+                {
+                  "id": "a",
+                  "label": "a",
+                  "voice": "bunyi_a"
+                },
+                {
+                  "id": "i",
+                  "label": "i",
+                  "voice": "bunyi_i"
+                },
+                {
+                  "id": "o",
+                  "label": "o",
+                  "voice": "bunyi_o"
+                }
+              ],
+              "answer": "a",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu a.",
+              "hint_voice": "v0004",
+              "art": "",
+              "stimulus": "bunyi_a",
+              "feedback": "✓ Betul! Kamu menemukan a."
+            }
+          ]
+        },
+        {
+          "id": "bunyi-i",
+          "title": "Kenalan dengan i",
+          "goal": "Mengenali i dari kata ikan dan membedakannya dari a.",
+          "prerequisite": "bunyi-a",
+          "steps": [
+            {
+              "kind": "listen",
+              "prompt": "Sentuh huruf yang kamu dengar.",
+              "voice": "v0011",
+              "target": "i",
+              "target_voice": "bunyi_i",
+              "options": [
+                {
+                  "id": "i",
+                  "label": "i",
+                  "voice": "bunyi_i"
+                },
+                {
+                  "id": "a",
+                  "label": "a",
+                  "voice": "bunyi_a"
+                }
+              ],
+              "answer": "i",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu i.",
+              "hint_voice": "v0012",
+              "art": "ikan",
+              "stimulus": "bunyi_i",
+              "feedback": "✓ Betul! Kamu menemukan i."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh huruf yang kamu dengar.",
+              "voice": "v0013",
+              "target": "i",
+              "target_voice": "bunyi_i",
+              "options": [
+                {
+                  "id": "i",
+                  "label": "i",
+                  "voice": "bunyi_i"
+                },
+                {
+                  "id": "a",
+                  "label": "a",
+                  "voice": "bunyi_a"
+                }
+              ],
+              "answer": "i",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu i.",
+              "hint_voice": "v0012",
+              "art": "",
+              "stimulus": "bunyi_i",
+              "feedback": "✓ Betul! Kamu menemukan i."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh huruf yang kamu dengar.",
+              "voice": "v0007",
+              "target": "a",
+              "target_voice": "bunyi_a",
+              "options": [
+                {
+                  "id": "a",
+                  "label": "a",
+                  "voice": "bunyi_a"
+                },
+                {
+                  "id": "i",
+                  "label": "i",
+                  "voice": "bunyi_i"
+                }
+              ],
+              "answer": "a",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu a.",
+              "hint_voice": "v0004",
+              "art": "",
+              "stimulus": "bunyi_a",
+              "feedback": "✓ Betul! Kamu menemukan a."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh huruf yang kamu dengar.",
+              "voice": "v0013",
+              "target": "i",
+              "target_voice": "bunyi_i",
+              "options": [
+                {
+                  "id": "i",
+                  "label": "i",
+                  "voice": "bunyi_i"
+                },
+                {
+                  "id": "a",
+                  "label": "a",
+                  "voice": "bunyi_a"
+                }
+              ],
+              "answer": "i",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu i.",
+              "hint_voice": "v0012",
+              "art": "ikan",
+              "stimulus": "bunyi_i",
+              "feedback": "✓ Betul! Kamu menemukan i."
+            }
+          ]
+        },
+        {
+          "id": "bunyi-u",
+          "title": "Kenalan dengan u",
+          "goal": "Menghubungkan bunyi u dengan bentuk huruf u.",
+          "prerequisite": "bunyi-i",
+          "steps": [
+            {
+              "kind": "listen",
+              "prompt": "Sentuh huruf yang kamu dengar.",
+              "voice": "v0014",
+              "target": "u",
+              "target_voice": "bunyi_u",
+              "options": [
+                {
+                  "id": "u",
+                  "label": "u",
+                  "voice": "bunyi_u"
+                },
+                {
+                  "id": "a",
+                  "label": "a",
+                  "voice": "bunyi_a"
+                }
+              ],
+              "answer": "u",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu u.",
+              "hint_voice": "v0015",
+              "art": "ular",
+              "stimulus": "bunyi_u",
+              "feedback": "✓ Betul! Kamu menemukan u."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh huruf yang kamu dengar.",
+              "voice": "v0016",
+              "target": "u",
+              "target_voice": "bunyi_u",
+              "options": [
+                {
+                  "id": "u",
+                  "label": "u",
+                  "voice": "bunyi_u"
+                },
+                {
+                  "id": "i",
+                  "label": "i",
+                  "voice": "bunyi_i"
+                }
+              ],
+              "answer": "u",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu u.",
+              "hint_voice": "v0015",
+              "art": "",
+              "stimulus": "bunyi_u",
+              "feedback": "✓ Betul! Kamu menemukan u."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh huruf yang kamu dengar.",
+              "voice": "v0013",
+              "target": "i",
+              "target_voice": "bunyi_i",
+              "options": [
+                {
+                  "id": "i",
+                  "label": "i",
+                  "voice": "bunyi_i"
+                },
+                {
+                  "id": "u",
+                  "label": "u",
+                  "voice": "bunyi_u"
+                },
+                {
+                  "id": "a",
+                  "label": "a",
+                  "voice": "bunyi_a"
+                }
+              ],
+              "answer": "i",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu i.",
+              "hint_voice": "v0012",
+              "art": "",
+              "stimulus": "bunyi_i",
+              "feedback": "✓ Betul! Kamu menemukan i."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh huruf yang kamu dengar.",
+              "voice": "v0016",
+              "target": "u",
+              "target_voice": "bunyi_u",
+              "options": [
+                {
+                  "id": "u",
+                  "label": "u",
+                  "voice": "bunyi_u"
+                },
+                {
+                  "id": "a",
+                  "label": "a",
+                  "voice": "bunyi_a"
+                },
+                {
+                  "id": "i",
+                  "label": "i",
+                  "voice": "bunyi_i"
+                }
+              ],
+              "answer": "u",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu u.",
+              "hint_voice": "v0015",
+              "art": "ular",
+              "stimulus": "bunyi_u",
+              "feedback": "✓ Betul! Kamu menemukan u."
+            }
+          ]
+        },
+        {
+          "id": "bunyi-e",
+          "title": "Dua bunyi huruf e",
+          "goal": "Mendengar e pada enak dan e pepet pada emas.",
+          "prerequisite": "bunyi-u",
+          "steps": [
+            {
+              "kind": "listen",
+              "prompt": "Sentuh huruf yang kamu dengar.",
+              "voice": "v0017",
+              "target": "e",
+              "target_voice": "bunyi_e",
+              "options": [
+                {
+                  "id": "e",
+                  "label": "e",
+                  "voice": "bunyi_e"
+                },
+                {
+                  "id": "a",
+                  "label": "a",
+                  "voice": "bunyi_a"
+                }
+              ],
+              "answer": "e",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu e.",
+              "hint_voice": "v0019",
+              "art": "",
+              "stimulus": "bunyi_e",
+              "feedback": "✓ Betul! Kamu menemukan e."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh huruf yang kamu dengar.",
+              "voice": "v0020",
+              "target": "e",
+              "target_voice": "bunyi_pepet",
+              "options": [
+                {
+                  "id": "e",
+                  "label": "e",
+                  "voice": "bunyi_e"
+                },
+                {
+                  "id": "i",
+                  "label": "i",
+                  "voice": "bunyi_i"
+                }
+              ],
+              "answer": "e",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu e.",
+              "hint_voice": "v0019",
+              "art": "emas",
+              "stimulus": "bunyi_pepet",
+              "feedback": "✓ Betul! Kamu menemukan e."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Mana contoh bunyi seperti awal enak?",
+              "voice": "v0022",
+              "target": "enak",
+              "target_voice": "v0023",
+              "options": [
+                {
+                  "id": "enak",
+                  "label": "enak",
+                  "voice": "v0023"
+                },
+                {
+                  "id": "emas",
+                  "label": "emas",
+                  "voice": "v0024"
+                }
+              ],
+              "answer": "enak",
+              "hint": "Ulangi enak, lalu dengarkan perbedaannya dengan emas.",
+              "hint_voice": "v0025"
+            },
+            {
+              "kind": "listen",
+              "prompt": "Mana contoh bunyi e pada emas?",
+              "voice": "v0026",
+              "target": "emas",
+              "target_voice": "v0024",
+              "options": [
+                {
+                  "id": "emas",
+                  "label": "emas",
+                  "voice": "v0024"
+                },
+                {
+                  "id": "enak",
+                  "label": "enak",
+                  "voice": "v0023"
+                }
+              ],
+              "answer": "emas",
+              "hint": "Emas memakai bunyi e pepet.",
+              "hint_voice": "v0027",
+              "art": "emas"
+            }
+          ]
+        },
+        {
+          "id": "bunyi-o",
+          "title": "Kenalan dengan o",
+          "goal": "Membandingkan bunyi o dengan a dan u.",
+          "prerequisite": "bunyi-e",
+          "steps": [
+            {
+              "kind": "listen",
+              "prompt": "Sentuh huruf yang kamu dengar.",
+              "voice": "v0028",
+              "target": "o",
+              "target_voice": "bunyi_o",
+              "options": [
+                {
+                  "id": "o",
+                  "label": "o",
+                  "voice": "bunyi_o"
+                },
+                {
+                  "id": "a",
+                  "label": "a",
+                  "voice": "bunyi_a"
+                }
+              ],
+              "answer": "o",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu o.",
+              "hint_voice": "v0029",
+              "art": "obor",
+              "stimulus": "bunyi_o",
+              "feedback": "✓ Betul! Kamu menemukan o."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh huruf yang kamu dengar.",
+              "voice": "v0030",
+              "target": "o",
+              "target_voice": "bunyi_o",
+              "options": [
+                {
+                  "id": "o",
+                  "label": "o",
+                  "voice": "bunyi_o"
+                },
+                {
+                  "id": "u",
+                  "label": "u",
+                  "voice": "bunyi_u"
+                }
+              ],
+              "answer": "o",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu o.",
+              "hint_voice": "v0029",
+              "art": "",
+              "stimulus": "bunyi_o",
+              "feedback": "✓ Betul! Kamu menemukan o."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh huruf yang kamu dengar.",
+              "voice": "v0016",
+              "target": "u",
+              "target_voice": "bunyi_u",
+              "options": [
+                {
+                  "id": "u",
+                  "label": "u",
+                  "voice": "bunyi_u"
+                },
+                {
+                  "id": "o",
+                  "label": "o",
+                  "voice": "bunyi_o"
+                },
+                {
+                  "id": "e",
+                  "label": "e",
+                  "voice": "bunyi_e"
+                }
+              ],
+              "answer": "u",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu u.",
+              "hint_voice": "v0015",
+              "art": "",
+              "stimulus": "bunyi_u",
+              "feedback": "✓ Betul! Kamu menemukan u."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh huruf yang kamu dengar.",
+              "voice": "v0030",
+              "target": "o",
+              "target_voice": "bunyi_o",
+              "options": [
+                {
+                  "id": "o",
+                  "label": "o",
+                  "voice": "bunyi_o"
+                },
+                {
+                  "id": "a",
+                  "label": "a",
+                  "voice": "bunyi_a"
+                },
+                {
+                  "id": "i",
+                  "label": "i",
+                  "voice": "bunyi_i"
+                }
+              ],
+              "answer": "o",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu o.",
+              "hint_voice": "v0029",
+              "art": "obor",
+              "stimulus": "bunyi_o",
+              "feedback": "✓ Betul! Kamu menemukan o."
+            }
+          ]
+        },
+        {
+          "id": "bunyi-campur",
+          "title": "Pesta bunyi vokal",
+          "goal": "Mengulang a, i, u, e, dan o dengan pilihan yang diacak.",
+          "prerequisite": "bunyi-o",
+          "steps": [
+            {
+              "kind": "listen",
+              "prompt": "Sentuh huruf yang kamu dengar.",
+              "voice": "v0007",
+              "target": "a",
+              "target_voice": "bunyi_a",
+              "options": [
+                {
+                  "id": "a",
+                  "label": "a",
+                  "voice": "bunyi_a"
+                },
+                {
+                  "id": "o",
+                  "label": "o",
+                  "voice": "bunyi_o"
+                },
+                {
+                  "id": "u",
+                  "label": "u",
+                  "voice": "bunyi_u"
+                }
+              ],
+              "answer": "a",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu a.",
+              "hint_voice": "v0004",
+              "art": "",
+              "stimulus": "bunyi_a",
+              "feedback": "✓ Betul! Kamu menemukan a."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh huruf yang kamu dengar.",
+              "voice": "v0013",
+              "target": "i",
+              "target_voice": "bunyi_i",
+              "options": [
+                {
+                  "id": "i",
+                  "label": "i",
+                  "voice": "bunyi_i"
+                },
+                {
+                  "id": "a",
+                  "label": "a",
+                  "voice": "bunyi_a"
+                },
+                {
+                  "id": "e",
+                  "label": "e",
+                  "voice": "bunyi_e"
+                }
+              ],
+              "answer": "i",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu i.",
+              "hint_voice": "v0012",
+              "art": "",
+              "stimulus": "bunyi_i",
+              "feedback": "✓ Betul! Kamu menemukan i."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh huruf yang kamu dengar.",
+              "voice": "v0016",
+              "target": "u",
+              "target_voice": "bunyi_u",
+              "options": [
+                {
+                  "id": "u",
+                  "label": "u",
+                  "voice": "bunyi_u"
+                },
+                {
+                  "id": "i",
+                  "label": "i",
+                  "voice": "bunyi_i"
+                },
+                {
+                  "id": "o",
+                  "label": "o",
+                  "voice": "bunyi_o"
+                }
+              ],
+              "answer": "u",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu u.",
+              "hint_voice": "v0015",
+              "art": "",
+              "stimulus": "bunyi_u",
+              "feedback": "✓ Betul! Kamu menemukan u."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh huruf yang kamu dengar.",
+              "voice": "v0031",
+              "target": "e",
+              "target_voice": "bunyi_e",
+              "options": [
+                {
+                  "id": "e",
+                  "label": "e",
+                  "voice": "bunyi_e"
+                },
+                {
+                  "id": "a",
+                  "label": "a",
+                  "voice": "bunyi_a"
+                },
+                {
+                  "id": "o",
+                  "label": "o",
+                  "voice": "bunyi_o"
+                }
+              ],
+              "answer": "e",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu e.",
+              "hint_voice": "v0019",
+              "art": "",
+              "stimulus": "bunyi_e",
+              "feedback": "✓ Betul! Kamu menemukan e."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh huruf yang kamu dengar.",
+              "voice": "v0030",
+              "target": "o",
+              "target_voice": "bunyi_o",
+              "options": [
+                {
+                  "id": "o",
+                  "label": "o",
+                  "voice": "bunyi_o"
+                },
+                {
+                  "id": "u",
+                  "label": "u",
+                  "voice": "bunyi_u"
+                },
+                {
+                  "id": "e",
+                  "label": "e",
+                  "voice": "bunyi_e"
+                }
+              ],
+              "answer": "o",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu o.",
+              "hint_voice": "v0029",
+              "art": "",
+              "stimulus": "bunyi_o",
+              "feedback": "✓ Betul! Kamu menemukan o."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pasar",
+      "title": "Pasar Suku Kata",
+      "subtitle": "Gabungkan huruf dengan vokal dan ucapkan suku kata.",
+      "art": "pasar",
+      "lessons": [
+        {
+          "id": "suku-m",
+          "title": "Kenal ma, mi, mu",
+          "goal": "Membaca ma, mi, dan mu sebagai satu bunyi suku kata.",
+          "prerequisite": "bunyi-campur",
+          "steps": [
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0032",
+              "target": "ma",
+              "target_voice": "v0033",
+              "options": [
+                {
+                  "id": "ma",
+                  "label": "ma",
+                  "voice": "v0033"
+                },
+                {
+                  "id": "mi",
+                  "label": "mi",
+                  "voice": "v0034"
+                }
+              ],
+              "answer": "ma",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu ma.",
+              "hint_voice": "v0035",
+              "art": "",
+              "stimulus": "v0033",
+              "feedback": "✓ Betul! Kamu menemukan ma."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0036",
+              "target": "mi",
+              "target_voice": "v0034",
+              "options": [
+                {
+                  "id": "mi",
+                  "label": "mi",
+                  "voice": "v0034"
+                },
+                {
+                  "id": "ma",
+                  "label": "ma",
+                  "voice": "v0033"
+                }
+              ],
+              "answer": "mi",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu mi.",
+              "hint_voice": "v0037",
+              "art": "",
+              "stimulus": "v0034",
+              "feedback": "✓ Betul! Kamu menemukan mi."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0038",
+              "target": "mu",
+              "target_voice": "v0039",
+              "options": [
+                {
+                  "id": "mu",
+                  "label": "mu",
+                  "voice": "v0039"
+                },
+                {
+                  "id": "ma",
+                  "label": "ma",
+                  "voice": "v0033"
+                },
+                {
+                  "id": "mi",
+                  "label": "mi",
+                  "voice": "v0034"
+                }
+              ],
+              "answer": "mu",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu mu.",
+              "hint_voice": "v0040",
+              "art": "",
+              "stimulus": "v0039",
+              "feedback": "✓ Betul! Kamu menemukan mu."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0042",
+              "target": "mi",
+              "target_voice": "v0034",
+              "options": [
+                {
+                  "id": "mi",
+                  "label": "mi",
+                  "voice": "v0034"
+                },
+                {
+                  "id": "mu",
+                  "label": "mu",
+                  "voice": "v0039"
+                },
+                {
+                  "id": "ma",
+                  "label": "ma",
+                  "voice": "v0033"
+                }
+              ],
+              "answer": "mi",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu mi.",
+              "hint_voice": "v0037",
+              "art": "",
+              "stimulus": "v0034",
+              "feedback": "✓ Betul! Kamu menemukan mi.",
+              "retry": {
+                "kind": "listen",
+                "prompt": "Sentuh yang kamu dengar.",
+                "voice": "v0041",
+                "target": "ma",
+                "target_voice": "v0033",
+                "options": [
+                  {
+                    "id": "ma",
+                    "label": "ma",
+                    "voice": "v0033"
+                  },
+                  {
+                    "id": "mi",
+                    "label": "mi",
+                    "voice": "v0034"
+                  },
+                  {
+                    "id": "mu",
+                    "label": "mu",
+                    "voice": "v0039"
+                  }
+                ],
+                "answer": "ma",
+                "hint": "Dengarkan lagi bunyinya. Cari kartu ma.",
+                "hint_voice": "v0035",
+                "art": "",
+                "stimulus": "v0033",
+                "feedback": "✓ Betul! Kamu menemukan ma."
+              }
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0043",
+              "target": "mu",
+              "target_voice": "v0039",
+              "options": [
+                {
+                  "id": "mu",
+                  "label": "mu",
+                  "voice": "v0039"
+                },
+                {
+                  "id": "mi",
+                  "label": "mi",
+                  "voice": "v0034"
+                },
+                {
+                  "id": "ma",
+                  "label": "ma",
+                  "voice": "v0033"
+                }
+              ],
+              "answer": "mu",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu mu.",
+              "hint_voice": "v0040",
+              "art": "",
+              "stimulus": "v0039",
+              "feedback": "✓ Betul! Kamu menemukan mu."
+            }
+          ]
+        },
+        {
+          "id": "suku-b",
+          "title": "Kenal ba, bi, bu",
+          "goal": "Membaca ba, bi, dan bu sebagai satu bunyi suku kata.",
+          "prerequisite": "suku-m",
+          "steps": [
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0044",
+              "target": "ba",
+              "target_voice": "v0045",
+              "options": [
+                {
+                  "id": "ba",
+                  "label": "ba",
+                  "voice": "v0045"
+                },
+                {
+                  "id": "bi",
+                  "label": "bi",
+                  "voice": "v0046"
+                }
+              ],
+              "answer": "ba",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu ba.",
+              "hint_voice": "v0047",
+              "art": "",
+              "stimulus": "v0045",
+              "feedback": "✓ Betul! Kamu menemukan ba."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0048",
+              "target": "bi",
+              "target_voice": "v0046",
+              "options": [
+                {
+                  "id": "bi",
+                  "label": "bi",
+                  "voice": "v0046"
+                },
+                {
+                  "id": "ba",
+                  "label": "ba",
+                  "voice": "v0045"
+                }
+              ],
+              "answer": "bi",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu bi.",
+              "hint_voice": "v0049",
+              "art": "",
+              "stimulus": "v0046",
+              "feedback": "✓ Betul! Kamu menemukan bi."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0050",
+              "target": "bu",
+              "target_voice": "v0051",
+              "options": [
+                {
+                  "id": "bu",
+                  "label": "bu",
+                  "voice": "v0051"
+                },
+                {
+                  "id": "ba",
+                  "label": "ba",
+                  "voice": "v0045"
+                },
+                {
+                  "id": "bi",
+                  "label": "bi",
+                  "voice": "v0046"
+                }
+              ],
+              "answer": "bu",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu bu.",
+              "hint_voice": "v0052",
+              "art": "",
+              "stimulus": "v0051",
+              "feedback": "✓ Betul! Kamu menemukan bu."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0054",
+              "target": "bi",
+              "target_voice": "v0046",
+              "options": [
+                {
+                  "id": "bi",
+                  "label": "bi",
+                  "voice": "v0046"
+                },
+                {
+                  "id": "bu",
+                  "label": "bu",
+                  "voice": "v0051"
+                },
+                {
+                  "id": "ba",
+                  "label": "ba",
+                  "voice": "v0045"
+                }
+              ],
+              "answer": "bi",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu bi.",
+              "hint_voice": "v0049",
+              "art": "",
+              "stimulus": "v0046",
+              "feedback": "✓ Betul! Kamu menemukan bi.",
+              "retry": {
+                "kind": "listen",
+                "prompt": "Sentuh yang kamu dengar.",
+                "voice": "v0053",
+                "target": "ba",
+                "target_voice": "v0045",
+                "options": [
+                  {
+                    "id": "ba",
+                    "label": "ba",
+                    "voice": "v0045"
+                  },
+                  {
+                    "id": "bi",
+                    "label": "bi",
+                    "voice": "v0046"
+                  },
+                  {
+                    "id": "bu",
+                    "label": "bu",
+                    "voice": "v0051"
+                  }
+                ],
+                "answer": "ba",
+                "hint": "Dengarkan lagi bunyinya. Cari kartu ba.",
+                "hint_voice": "v0047",
+                "art": "",
+                "stimulus": "v0045",
+                "feedback": "✓ Betul! Kamu menemukan ba."
+              }
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0055",
+              "target": "bu",
+              "target_voice": "v0051",
+              "options": [
+                {
+                  "id": "bu",
+                  "label": "bu",
+                  "voice": "v0051"
+                },
+                {
+                  "id": "bi",
+                  "label": "bi",
+                  "voice": "v0046"
+                },
+                {
+                  "id": "ba",
+                  "label": "ba",
+                  "voice": "v0045"
+                }
+              ],
+              "answer": "bu",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu bu.",
+              "hint_voice": "v0052",
+              "art": "",
+              "stimulus": "v0051",
+              "feedback": "✓ Betul! Kamu menemukan bu."
+            }
+          ]
+        },
+        {
+          "id": "suku-p",
+          "title": "Kenal pa, pi, pu",
+          "goal": "Membaca pa, pi, dan pu sebagai satu bunyi suku kata.",
+          "prerequisite": "suku-b",
+          "steps": [
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0056",
+              "target": "pa",
+              "target_voice": "v0057",
+              "options": [
+                {
+                  "id": "pa",
+                  "label": "pa",
+                  "voice": "v0057"
+                },
+                {
+                  "id": "pi",
+                  "label": "pi",
+                  "voice": "v0058"
+                }
+              ],
+              "answer": "pa",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu pa.",
+              "hint_voice": "v0059",
+              "art": "",
+              "stimulus": "v0057",
+              "feedback": "✓ Betul! Kamu menemukan pa."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0060",
+              "target": "pi",
+              "target_voice": "v0058",
+              "options": [
+                {
+                  "id": "pi",
+                  "label": "pi",
+                  "voice": "v0058"
+                },
+                {
+                  "id": "pa",
+                  "label": "pa",
+                  "voice": "v0057"
+                }
+              ],
+              "answer": "pi",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu pi.",
+              "hint_voice": "v0061",
+              "art": "",
+              "stimulus": "v0058",
+              "feedback": "✓ Betul! Kamu menemukan pi."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0062",
+              "target": "pu",
+              "target_voice": "v0063",
+              "options": [
+                {
+                  "id": "pu",
+                  "label": "pu",
+                  "voice": "v0063"
+                },
+                {
+                  "id": "pa",
+                  "label": "pa",
+                  "voice": "v0057"
+                },
+                {
+                  "id": "pi",
+                  "label": "pi",
+                  "voice": "v0058"
+                }
+              ],
+              "answer": "pu",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu pu.",
+              "hint_voice": "v0064",
+              "art": "",
+              "stimulus": "v0063",
+              "feedback": "✓ Betul! Kamu menemukan pu."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0066",
+              "target": "pi",
+              "target_voice": "v0058",
+              "options": [
+                {
+                  "id": "pi",
+                  "label": "pi",
+                  "voice": "v0058"
+                },
+                {
+                  "id": "pu",
+                  "label": "pu",
+                  "voice": "v0063"
+                },
+                {
+                  "id": "pa",
+                  "label": "pa",
+                  "voice": "v0057"
+                }
+              ],
+              "answer": "pi",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu pi.",
+              "hint_voice": "v0061",
+              "art": "",
+              "stimulus": "v0058",
+              "feedback": "✓ Betul! Kamu menemukan pi.",
+              "retry": {
+                "kind": "listen",
+                "prompt": "Sentuh yang kamu dengar.",
+                "voice": "v0065",
+                "target": "pa",
+                "target_voice": "v0057",
+                "options": [
+                  {
+                    "id": "pa",
+                    "label": "pa",
+                    "voice": "v0057"
+                  },
+                  {
+                    "id": "pi",
+                    "label": "pi",
+                    "voice": "v0058"
+                  },
+                  {
+                    "id": "pu",
+                    "label": "pu",
+                    "voice": "v0063"
+                  }
+                ],
+                "answer": "pa",
+                "hint": "Dengarkan lagi bunyinya. Cari kartu pa.",
+                "hint_voice": "v0059",
+                "art": "",
+                "stimulus": "v0057",
+                "feedback": "✓ Betul! Kamu menemukan pa."
+              }
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0067",
+              "target": "pu",
+              "target_voice": "v0063",
+              "options": [
+                {
+                  "id": "pu",
+                  "label": "pu",
+                  "voice": "v0063"
+                },
+                {
+                  "id": "pi",
+                  "label": "pi",
+                  "voice": "v0058"
+                },
+                {
+                  "id": "pa",
+                  "label": "pa",
+                  "voice": "v0057"
+                }
+              ],
+              "answer": "pu",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu pu.",
+              "hint_voice": "v0064",
+              "art": "",
+              "stimulus": "v0063",
+              "feedback": "✓ Betul! Kamu menemukan pu."
+            }
+          ]
+        },
+        {
+          "id": "suku-s",
+          "title": "Kenal sa, si, su",
+          "goal": "Membaca sa, si, dan su sebagai satu bunyi suku kata.",
+          "prerequisite": "suku-p",
+          "steps": [
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0068",
+              "target": "sa",
+              "target_voice": "v0069",
+              "options": [
+                {
+                  "id": "sa",
+                  "label": "sa",
+                  "voice": "v0069"
+                },
+                {
+                  "id": "si",
+                  "label": "si",
+                  "voice": "v0070"
+                }
+              ],
+              "answer": "sa",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu sa.",
+              "hint_voice": "v0071",
+              "art": "",
+              "stimulus": "v0069",
+              "feedback": "✓ Betul! Kamu menemukan sa."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0072",
+              "target": "si",
+              "target_voice": "v0070",
+              "options": [
+                {
+                  "id": "si",
+                  "label": "si",
+                  "voice": "v0070"
+                },
+                {
+                  "id": "sa",
+                  "label": "sa",
+                  "voice": "v0069"
+                }
+              ],
+              "answer": "si",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu si.",
+              "hint_voice": "v0073",
+              "art": "",
+              "stimulus": "v0070",
+              "feedback": "✓ Betul! Kamu menemukan si."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0074",
+              "target": "su",
+              "target_voice": "v0075",
+              "options": [
+                {
+                  "id": "su",
+                  "label": "su",
+                  "voice": "v0075"
+                },
+                {
+                  "id": "sa",
+                  "label": "sa",
+                  "voice": "v0069"
+                },
+                {
+                  "id": "si",
+                  "label": "si",
+                  "voice": "v0070"
+                }
+              ],
+              "answer": "su",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu su.",
+              "hint_voice": "v0076",
+              "art": "",
+              "stimulus": "v0075",
+              "feedback": "✓ Betul! Kamu menemukan su."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0078",
+              "target": "si",
+              "target_voice": "v0070",
+              "options": [
+                {
+                  "id": "si",
+                  "label": "si",
+                  "voice": "v0070"
+                },
+                {
+                  "id": "su",
+                  "label": "su",
+                  "voice": "v0075"
+                },
+                {
+                  "id": "sa",
+                  "label": "sa",
+                  "voice": "v0069"
+                }
+              ],
+              "answer": "si",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu si.",
+              "hint_voice": "v0073",
+              "art": "",
+              "stimulus": "v0070",
+              "feedback": "✓ Betul! Kamu menemukan si.",
+              "retry": {
+                "kind": "listen",
+                "prompt": "Sentuh yang kamu dengar.",
+                "voice": "v0077",
+                "target": "sa",
+                "target_voice": "v0069",
+                "options": [
+                  {
+                    "id": "sa",
+                    "label": "sa",
+                    "voice": "v0069"
+                  },
+                  {
+                    "id": "si",
+                    "label": "si",
+                    "voice": "v0070"
+                  },
+                  {
+                    "id": "su",
+                    "label": "su",
+                    "voice": "v0075"
+                  }
+                ],
+                "answer": "sa",
+                "hint": "Dengarkan lagi bunyinya. Cari kartu sa.",
+                "hint_voice": "v0071",
+                "art": "",
+                "stimulus": "v0069",
+                "feedback": "✓ Betul! Kamu menemukan sa."
+              }
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0079",
+              "target": "su",
+              "target_voice": "v0075",
+              "options": [
+                {
+                  "id": "su",
+                  "label": "su",
+                  "voice": "v0075"
+                },
+                {
+                  "id": "si",
+                  "label": "si",
+                  "voice": "v0070"
+                },
+                {
+                  "id": "sa",
+                  "label": "sa",
+                  "voice": "v0069"
+                }
+              ],
+              "answer": "su",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu su.",
+              "hint_voice": "v0076",
+              "art": "",
+              "stimulus": "v0075",
+              "feedback": "✓ Betul! Kamu menemukan su."
+            }
+          ]
+        },
+        {
+          "id": "suku-t",
+          "title": "Kenal ta, ti, tu",
+          "goal": "Membaca ta, ti, dan tu sebagai satu bunyi suku kata.",
+          "prerequisite": "suku-s",
+          "steps": [
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0080",
+              "target": "ta",
+              "target_voice": "v0081",
+              "options": [
+                {
+                  "id": "ta",
+                  "label": "ta",
+                  "voice": "v0081"
+                },
+                {
+                  "id": "ti",
+                  "label": "ti",
+                  "voice": "v0082"
+                }
+              ],
+              "answer": "ta",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu ta.",
+              "hint_voice": "v0083",
+              "art": "",
+              "stimulus": "v0081",
+              "feedback": "✓ Betul! Kamu menemukan ta."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0084",
+              "target": "ti",
+              "target_voice": "v0082",
+              "options": [
+                {
+                  "id": "ti",
+                  "label": "ti",
+                  "voice": "v0082"
+                },
+                {
+                  "id": "ta",
+                  "label": "ta",
+                  "voice": "v0081"
+                }
+              ],
+              "answer": "ti",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu ti.",
+              "hint_voice": "v0085",
+              "art": "",
+              "stimulus": "v0082",
+              "feedback": "✓ Betul! Kamu menemukan ti."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0086",
+              "target": "tu",
+              "target_voice": "v0087",
+              "options": [
+                {
+                  "id": "tu",
+                  "label": "tu",
+                  "voice": "v0087"
+                },
+                {
+                  "id": "ta",
+                  "label": "ta",
+                  "voice": "v0081"
+                },
+                {
+                  "id": "ti",
+                  "label": "ti",
+                  "voice": "v0082"
+                }
+              ],
+              "answer": "tu",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu tu.",
+              "hint_voice": "v0088",
+              "art": "",
+              "stimulus": "v0087",
+              "feedback": "✓ Betul! Kamu menemukan tu."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0090",
+              "target": "ti",
+              "target_voice": "v0082",
+              "options": [
+                {
+                  "id": "ti",
+                  "label": "ti",
+                  "voice": "v0082"
+                },
+                {
+                  "id": "tu",
+                  "label": "tu",
+                  "voice": "v0087"
+                },
+                {
+                  "id": "ta",
+                  "label": "ta",
+                  "voice": "v0081"
+                }
+              ],
+              "answer": "ti",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu ti.",
+              "hint_voice": "v0085",
+              "art": "",
+              "stimulus": "v0082",
+              "feedback": "✓ Betul! Kamu menemukan ti.",
+              "retry": {
+                "kind": "listen",
+                "prompt": "Sentuh yang kamu dengar.",
+                "voice": "v0089",
+                "target": "ta",
+                "target_voice": "v0081",
+                "options": [
+                  {
+                    "id": "ta",
+                    "label": "ta",
+                    "voice": "v0081"
+                  },
+                  {
+                    "id": "ti",
+                    "label": "ti",
+                    "voice": "v0082"
+                  },
+                  {
+                    "id": "tu",
+                    "label": "tu",
+                    "voice": "v0087"
+                  }
+                ],
+                "answer": "ta",
+                "hint": "Dengarkan lagi bunyinya. Cari kartu ta.",
+                "hint_voice": "v0083",
+                "art": "",
+                "stimulus": "v0081",
+                "feedback": "✓ Betul! Kamu menemukan ta."
+              }
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0091",
+              "target": "tu",
+              "target_voice": "v0087",
+              "options": [
+                {
+                  "id": "tu",
+                  "label": "tu",
+                  "voice": "v0087"
+                },
+                {
+                  "id": "ti",
+                  "label": "ti",
+                  "voice": "v0082"
+                },
+                {
+                  "id": "ta",
+                  "label": "ta",
+                  "voice": "v0081"
+                }
+              ],
+              "answer": "tu",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu tu.",
+              "hint_voice": "v0088",
+              "art": "",
+              "stimulus": "v0087",
+              "feedback": "✓ Betul! Kamu menemukan tu."
+            }
+          ]
+        },
+        {
+          "id": "suku-campur",
+          "title": "Suku kata di pasar",
+          "goal": "Membedakan suku kata yang memakai m, b, p, s dan t.",
+          "prerequisite": "suku-t",
+          "steps": [
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0053",
+              "target": "ba",
+              "target_voice": "v0045",
+              "options": [
+                {
+                  "id": "ba",
+                  "label": "ba",
+                  "voice": "v0045"
+                },
+                {
+                  "id": "ma",
+                  "label": "ma",
+                  "voice": "v0033"
+                },
+                {
+                  "id": "pa",
+                  "label": "pa",
+                  "voice": "v0057"
+                }
+              ],
+              "answer": "ba",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu ba.",
+              "hint_voice": "v0047",
+              "art": "",
+              "stimulus": "v0045",
+              "feedback": "✓ Betul! Kamu menemukan ba."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0054",
+              "target": "bi",
+              "target_voice": "v0046",
+              "options": [
+                {
+                  "id": "bi",
+                  "label": "bi",
+                  "voice": "v0046"
+                },
+                {
+                  "id": "ti",
+                  "label": "ti",
+                  "voice": "v0082"
+                },
+                {
+                  "id": "si",
+                  "label": "si",
+                  "voice": "v0070"
+                }
+              ],
+              "answer": "bi",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu bi.",
+              "hint_voice": "v0049",
+              "art": "",
+              "stimulus": "v0046",
+              "feedback": "✓ Betul! Kamu menemukan bi."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0055",
+              "target": "bu",
+              "target_voice": "v0051",
+              "options": [
+                {
+                  "id": "bu",
+                  "label": "bu",
+                  "voice": "v0051"
+                },
+                {
+                  "id": "mu",
+                  "label": "mu",
+                  "voice": "v0039"
+                },
+                {
+                  "id": "pu",
+                  "label": "pu",
+                  "voice": "v0063"
+                }
+              ],
+              "answer": "bu",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu bu.",
+              "hint_voice": "v0052",
+              "art": "",
+              "stimulus": "v0051",
+              "feedback": "✓ Betul! Kamu menemukan bu."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0077",
+              "target": "sa",
+              "target_voice": "v0069",
+              "options": [
+                {
+                  "id": "sa",
+                  "label": "sa",
+                  "voice": "v0069"
+                },
+                {
+                  "id": "ta",
+                  "label": "ta",
+                  "voice": "v0081"
+                },
+                {
+                  "id": "pa",
+                  "label": "pa",
+                  "voice": "v0057"
+                }
+              ],
+              "answer": "sa",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu sa.",
+              "hint_voice": "v0071",
+              "art": "",
+              "stimulus": "v0069",
+              "feedback": "✓ Betul! Kamu menemukan sa."
+            },
+            {
+              "kind": "listen",
+              "prompt": "Sentuh yang kamu dengar.",
+              "voice": "v0091",
+              "target": "tu",
+              "target_voice": "v0087",
+              "options": [
+                {
+                  "id": "tu",
+                  "label": "tu",
+                  "voice": "v0087"
+                },
+                {
+                  "id": "su",
+                  "label": "su",
+                  "voice": "v0075"
+                },
+                {
+                  "id": "mu",
+                  "label": "mu",
+                  "voice": "v0039"
+                }
+              ],
+              "answer": "tu",
+              "hint": "Dengarkan lagi bunyinya. Cari kartu tu.",
+              "hint_voice": "v0088",
+              "art": "",
+              "stimulus": "v0087",
+              "feedback": "✓ Betul! Kamu menemukan tu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kebun",
+      "title": "Kebun Kata",
+      "subtitle": "Rangkai gerbong, isi bagian kosong, dan cocokan gambar.",
+      "art": "kebun",
+      "lessons": [
+        {
+          "id": "kata-buku",
+          "title": "Buku dan bola",
+          "goal": "Membaca suku kata lalu menyatukannya menjadi buku dan bola.",
+          "prerequisite": "suku-campur",
+          "steps": [
+            {
+              "kind": "train",
+              "prompt": "Rangkai kata buku.",
+              "voice": "v0098",
+              "target": "buku",
+              "target_voice": "v0093",
+              "options": [
+                {
+                  "id": "bu",
+                  "label": "bu",
+                  "voice": "v0051"
+                },
+                {
+                  "id": "ku",
+                  "label": "ku",
+                  "voice": "v0097"
+                },
+                {
+                  "id": "ba",
+                  "label": "ba",
+                  "voice": "v0045"
+                }
+              ],
+              "answer": "bu",
+              "hint": "Mulai dari bu, lalu ku. Jadilah buku.",
+              "hint_voice": "v0099",
+              "parts": [
+                "bu",
+                "ku"
+              ],
+              "part_voices": [
+                "v0051",
+                "v0097"
+              ],
+              "feedback": "✓ bu + ku = buku",
+              "feedback_voice": "v0100"
+            },
+            {
+              "kind": "train",
+              "prompt": "Rangkai kata bola.",
+              "voice": "v0103",
+              "target": "bola",
+              "target_voice": "v0094",
+              "options": [
+                {
+                  "id": "bo",
+                  "label": "bo",
+                  "voice": "v0101"
+                },
+                {
+                  "id": "la",
+                  "label": "la",
+                  "voice": "v0102"
+                },
+                {
+                  "id": "pi",
+                  "label": "pi",
+                  "voice": "v0058"
+                }
+              ],
+              "answer": "bo",
+              "hint": "Mulai dari bo, lalu la. Jadilah bola.",
+              "hint_voice": "v0104",
+              "parts": [
+                "bo",
+                "la"
+              ],
+              "part_voices": [
+                "v0101",
+                "v0102"
+              ],
+              "feedback": "✓ bo + la = bola",
+              "feedback_voice": "v0105"
+            },
+            {
+              "kind": "missing",
+              "prompt": "Lengkapi ___ku",
+              "voice": "v0106",
+              "target": "buku",
+              "target_voice": "v0093",
+              "options": [
+                {
+                  "id": "bu",
+                  "label": "bu",
+                  "voice": "v0051"
+                },
+                {
+                  "id": "ba",
+                  "label": "ba",
+                  "voice": "v0045"
+                },
+                {
+                  "id": "mi",
+                  "label": "mi",
+                  "voice": "v0034"
+                }
+              ],
+              "answer": "bu",
+              "hint": "Pilih bu supaya menjadi buku.",
+              "hint_voice": "v0107",
+              "art": "buku"
+            },
+            {
+              "kind": "missing",
+              "prompt": "Lengkapi bo___",
+              "voice": "v0108",
+              "target": "bola",
+              "target_voice": "v0094",
+              "options": [
+                {
+                  "id": "la",
+                  "label": "la",
+                  "voice": "v0102"
+                },
+                {
+                  "id": "pi",
+                  "label": "pi",
+                  "voice": "v0058"
+                },
+                {
+                  "id": "mu",
+                  "label": "mu",
+                  "voice": "v0039"
+                }
+              ],
+              "answer": "la",
+              "hint": "Pilih la supaya menjadi bola.",
+              "hint_voice": "v0109",
+              "art": "bola"
+            },
+            {
+              "kind": "match",
+              "prompt": "Baca: buku",
+              "voice": "v0092",
+              "target": "buku",
+              "target_voice": "v0093",
+              "options": [
+                {
+                  "id": "buku",
+                  "label": "buku",
+                  "voice": "v0093",
+                  "art": "buku"
+                },
+                {
+                  "id": "bola",
+                  "label": "bola",
+                  "voice": "v0094",
+                  "art": "bola"
+                },
+                {
+                  "id": "topi",
+                  "label": "topi",
+                  "voice": "v0095",
+                  "art": "topi"
+                }
+              ],
+              "answer": "buku",
+              "hint": "Kata ini dibaca buku. Coba cocokkan gambarnya.",
+              "hint_voice": "v0096",
+              "art": "buku",
+              "reveal_art": true,
+              "hide_option_labels": true
+            }
+          ]
+        },
+        {
+          "id": "kata-sapi",
+          "title": "Sapi dan topi",
+          "goal": "Membaca suku kata lalu menyatukannya menjadi sapi dan topi.",
+          "prerequisite": "kata-buku",
+          "steps": [
+            {
+              "kind": "train",
+              "prompt": "Rangkai kata sapi.",
+              "voice": "v0112",
+              "target": "sapi",
+              "target_voice": "v0110",
+              "options": [
+                {
+                  "id": "sa",
+                  "label": "sa",
+                  "voice": "v0069"
+                },
+                {
+                  "id": "pi",
+                  "label": "pi",
+                  "voice": "v0058"
+                },
+                {
+                  "id": "pa",
+                  "label": "pa",
+                  "voice": "v0057"
+                }
+              ],
+              "answer": "sa",
+              "hint": "Mulai dari sa, lalu pi. Jadilah sapi.",
+              "hint_voice": "v0113",
+              "parts": [
+                "sa",
+                "pi"
+              ],
+              "part_voices": [
+                "v0069",
+                "v0058"
+              ],
+              "feedback": "✓ sa + pi = sapi",
+              "feedback_voice": "v0114"
+            },
+            {
+              "kind": "train",
+              "prompt": "Rangkai kata topi.",
+              "voice": "v0116",
+              "target": "topi",
+              "target_voice": "v0095",
+              "options": [
+                {
+                  "id": "to",
+                  "label": "to",
+                  "voice": "v0115"
+                },
+                {
+                  "id": "pi",
+                  "label": "pi",
+                  "voice": "v0058"
+                },
+                {
+                  "id": "ti",
+                  "label": "ti",
+                  "voice": "v0082"
+                }
+              ],
+              "answer": "to",
+              "hint": "Mulai dari to, lalu pi. Jadilah topi.",
+              "hint_voice": "v0117",
+              "parts": [
+                "to",
+                "pi"
+              ],
+              "part_voices": [
+                "v0115",
+                "v0058"
+              ],
+              "feedback": "✓ to + pi = topi",
+              "feedback_voice": "v0118"
+            },
+            {
+              "kind": "missing",
+              "prompt": "Lengkapi ___pi",
+              "voice": "v0119",
+              "target": "sapi",
+              "target_voice": "v0110",
+              "options": [
+                {
+                  "id": "sa",
+                  "label": "sa",
+                  "voice": "v0069"
+                },
+                {
+                  "id": "pa",
+                  "label": "pa",
+                  "voice": "v0057"
+                },
+                {
+                  "id": "mi",
+                  "label": "mi",
+                  "voice": "v0034"
+                }
+              ],
+              "answer": "sa",
+              "hint": "Pilih sa supaya menjadi sapi.",
+              "hint_voice": "v0120",
+              "art": "sapi"
+            },
+            {
+              "kind": "missing",
+              "prompt": "Lengkapi to___",
+              "voice": "v0121",
+              "target": "topi",
+              "target_voice": "v0095",
+              "options": [
+                {
+                  "id": "pi",
+                  "label": "pi",
+                  "voice": "v0058"
+                },
+                {
+                  "id": "ti",
+                  "label": "ti",
+                  "voice": "v0082"
+                },
+                {
+                  "id": "mu",
+                  "label": "mu",
+                  "voice": "v0039"
+                }
+              ],
+              "answer": "pi",
+              "hint": "Pilih pi supaya menjadi topi.",
+              "hint_voice": "v0122",
+              "art": "topi"
+            },
+            {
+              "kind": "match",
+              "prompt": "Baca: sapi",
+              "voice": "v0092",
+              "target": "sapi",
+              "target_voice": "v0110",
+              "options": [
+                {
+                  "id": "sapi",
+                  "label": "sapi",
+                  "voice": "v0110",
+                  "art": "sapi"
+                },
+                {
+                  "id": "topi",
+                  "label": "topi",
+                  "voice": "v0095",
+                  "art": "topi"
+                },
+                {
+                  "id": "buku",
+                  "label": "buku",
+                  "voice": "v0093",
+                  "art": "buku"
+                }
+              ],
+              "answer": "sapi",
+              "hint": "Kata ini dibaca sapi. Coba cocokkan gambarnya.",
+              "hint_voice": "v0111",
+              "art": "sapi",
+              "reveal_art": true,
+              "hide_option_labels": true
+            }
+          ]
+        },
+        {
+          "id": "kata-padi",
+          "title": "Padi dan sepeda",
+          "goal": "Membaca suku kata lalu menyatukannya menjadi padi dan sepeda.",
+          "prerequisite": "kata-sapi",
+          "steps": [
+            {
+              "kind": "train",
+              "prompt": "Rangkai kata padi.",
+              "voice": "v0127",
+              "target": "padi",
+              "target_voice": "v0123",
+              "options": [
+                {
+                  "id": "pa",
+                  "label": "pa",
+                  "voice": "v0057"
+                },
+                {
+                  "id": "di",
+                  "label": "di",
+                  "voice": "v0126"
+                },
+                {
+                  "id": "bi",
+                  "label": "bi",
+                  "voice": "v0046"
+                }
+              ],
+              "answer": "pa",
+              "hint": "Mulai dari pa, lalu di. Jadilah padi.",
+              "hint_voice": "v0128",
+              "parts": [
+                "pa",
+                "di"
+              ],
+              "part_voices": [
+                "v0057",
+                "v0126"
+              ],
+              "feedback": "✓ pa + di = padi",
+              "feedback_voice": "v0129"
+            },
+            {
+              "kind": "train",
+              "prompt": "Rangkai kata sepeda.",
+              "voice": "v0133",
+              "target": "sepeda",
+              "target_voice": "v0124",
+              "options": [
+                {
+                  "id": "se",
+                  "label": "se",
+                  "voice": "v0130"
+                },
+                {
+                  "id": "pe",
+                  "label": "pe",
+                  "voice": "v0131"
+                },
+                {
+                  "id": "da",
+                  "label": "da",
+                  "voice": "v0132"
+                },
+                {
+                  "id": "de",
+                  "label": "de",
+                  "voice": "v0134"
+                }
+              ],
+              "answer": "se",
+              "hint": "Mulai dari se, lalu pe, lalu da. Jadilah sepeda.",
+              "hint_voice": "v0135",
+              "parts": [
+                "se",
+                "pe",
+                "da"
+              ],
+              "part_voices": [
+                "v0130",
+                "v0131",
+                "v0132"
+              ],
+              "feedback": "✓ se + pe + da = sepeda",
+              "feedback_voice": "v0136"
+            },
+            {
+              "kind": "missing",
+              "prompt": "Lengkapi ___di",
+              "voice": "v0137",
+              "target": "padi",
+              "target_voice": "v0123",
+              "options": [
+                {
+                  "id": "pa",
+                  "label": "pa",
+                  "voice": "v0057"
+                },
+                {
+                  "id": "bi",
+                  "label": "bi",
+                  "voice": "v0046"
+                },
+                {
+                  "id": "mi",
+                  "label": "mi",
+                  "voice": "v0034"
+                }
+              ],
+              "answer": "pa",
+              "hint": "Pilih pa supaya menjadi padi.",
+              "hint_voice": "v0138",
+              "art": "padi"
+            },
+            {
+              "kind": "missing",
+              "prompt": "Lengkapi sepe___",
+              "voice": "v0139",
+              "target": "sepeda",
+              "target_voice": "v0124",
+              "options": [
+                {
+                  "id": "da",
+                  "label": "da",
+                  "voice": "v0132"
+                },
+                {
+                  "id": "de",
+                  "label": "de",
+                  "voice": "v0134"
+                },
+                {
+                  "id": "mu",
+                  "label": "mu",
+                  "voice": "v0039"
+                }
+              ],
+              "answer": "da",
+              "hint": "Pilih da supaya menjadi sepeda.",
+              "hint_voice": "v0140",
+              "art": "sepeda"
+            },
+            {
+              "kind": "match",
+              "prompt": "Baca: padi",
+              "voice": "v0092",
+              "target": "padi",
+              "target_voice": "v0123",
+              "options": [
+                {
+                  "id": "padi",
+                  "label": "padi",
+                  "voice": "v0123",
+                  "art": "padi"
+                },
+                {
+                  "id": "sepeda",
+                  "label": "sepeda",
+                  "voice": "v0124",
+                  "art": "sepeda"
+                },
+                {
+                  "id": "buku",
+                  "label": "buku",
+                  "voice": "v0093",
+                  "art": "buku"
+                }
+              ],
+              "answer": "padi",
+              "hint": "Kata ini dibaca padi. Coba cocokkan gambarnya.",
+              "hint_voice": "v0125",
+              "art": "padi",
+              "reveal_art": true,
+              "hide_option_labels": true
+            }
+          ]
+        },
+        {
+          "id": "kata-mata",
+          "title": "Mata dan pita",
+          "goal": "Membaca suku kata lalu menyatukannya menjadi mata dan pita.",
+          "prerequisite": "kata-padi",
+          "steps": [
+            {
+              "kind": "train",
+              "prompt": "Rangkai kata mata.",
+              "voice": "v0144",
+              "target": "mata",
+              "target_voice": "v0141",
+              "options": [
+                {
+                  "id": "ma",
+                  "label": "ma",
+                  "voice": "v0033"
+                },
+                {
+                  "id": "ta",
+                  "label": "ta",
+                  "voice": "v0081"
+                },
+                {
+                  "id": "mi",
+                  "label": "mi",
+                  "voice": "v0034"
+                }
+              ],
+              "answer": "ma",
+              "hint": "Mulai dari ma, lalu ta. Jadilah mata.",
+              "hint_voice": "v0145",
+              "parts": [
+                "ma",
+                "ta"
+              ],
+              "part_voices": [
+                "v0033",
+                "v0081"
+              ],
+              "feedback": "✓ ma + ta = mata",
+              "feedback_voice": "v0146"
+            },
+            {
+              "kind": "train",
+              "prompt": "Rangkai kata pita.",
+              "voice": "v0147",
+              "target": "pita",
+              "target_voice": "v0142",
+              "options": [
+                {
+                  "id": "pi",
+                  "label": "pi",
+                  "voice": "v0058"
+                },
+                {
+                  "id": "ta",
+                  "label": "ta",
+                  "voice": "v0081"
+                },
+                {
+                  "id": "pa",
+                  "label": "pa",
+                  "voice": "v0057"
+                }
+              ],
+              "answer": "pi",
+              "hint": "Mulai dari pi, lalu ta. Jadilah pita.",
+              "hint_voice": "v0148",
+              "parts": [
+                "pi",
+                "ta"
+              ],
+              "part_voices": [
+                "v0058",
+                "v0081"
+              ],
+              "feedback": "✓ pi + ta = pita",
+              "feedback_voice": "v0149"
+            },
+            {
+              "kind": "missing",
+              "prompt": "Lengkapi ___ta",
+              "voice": "v0150",
+              "target": "mata",
+              "target_voice": "v0141",
+              "options": [
+                {
+                  "id": "ma",
+                  "label": "ma",
+                  "voice": "v0033"
+                },
+                {
+                  "id": "mi",
+                  "label": "mi",
+                  "voice": "v0034"
+                },
+                {
+                  "id": "bo",
+                  "label": "bo",
+                  "voice": "v0101"
+                }
+              ],
+              "answer": "ma",
+              "hint": "Pilih ma supaya menjadi mata.",
+              "hint_voice": "v0151",
+              "art": "mata"
+            },
+            {
+              "kind": "missing",
+              "prompt": "Lengkapi pi___",
+              "voice": "v0152",
+              "target": "pita",
+              "target_voice": "v0142",
+              "options": [
+                {
+                  "id": "ta",
+                  "label": "ta",
+                  "voice": "v0081"
+                },
+                {
+                  "id": "pa",
+                  "label": "pa",
+                  "voice": "v0057"
+                },
+                {
+                  "id": "mu",
+                  "label": "mu",
+                  "voice": "v0039"
+                }
+              ],
+              "answer": "ta",
+              "hint": "Pilih ta supaya menjadi pita.",
+              "hint_voice": "v0153",
+              "art": "pita"
+            },
+            {
+              "kind": "match",
+              "prompt": "Baca: mata",
+              "voice": "v0092",
+              "target": "mata",
+              "target_voice": "v0141",
+              "options": [
+                {
+                  "id": "mata",
+                  "label": "mata",
+                  "voice": "v0141",
+                  "art": "mata"
+                },
+                {
+                  "id": "pita",
+                  "label": "pita",
+                  "voice": "v0142",
+                  "art": "pita"
+                },
+                {
+                  "id": "buku",
+                  "label": "buku",
+                  "voice": "v0093",
+                  "art": "buku"
+                }
+              ],
+              "answer": "mata",
+              "hint": "Kata ini dibaca mata. Coba cocokkan gambarnya.",
+              "hint_voice": "v0143",
+              "art": "mata",
+              "reveal_art": true,
+              "hide_option_labels": true
+            }
+          ]
+        },
+        {
+          "id": "kata-susu",
+          "title": "Susu dan roti",
+          "goal": "Membaca suku kata lalu menyatukannya menjadi susu dan roti.",
+          "prerequisite": "kata-mata",
+          "steps": [
+            {
+              "kind": "train",
+              "prompt": "Rangkai kata susu.",
+              "voice": "v0157",
+              "target": "susu",
+              "target_voice": "v0154",
+              "options": [
+                {
+                  "id": "su",
+                  "label": "su",
+                  "voice": "v0075"
+                },
+                {
+                  "id": "si",
+                  "label": "si",
+                  "voice": "v0070"
+                }
+              ],
+              "answer": "su",
+              "hint": "Mulai dari su, lalu su. Jadilah susu.",
+              "hint_voice": "v0158",
+              "parts": [
+                "su",
+                "su"
+              ],
+              "part_voices": [
+                "v0075",
+                "v0075"
+              ],
+              "feedback": "✓ su + su = susu",
+              "feedback_voice": "v0159"
+            },
+            {
+              "kind": "train",
+              "prompt": "Rangkai kata roti.",
+              "voice": "v0161",
+              "target": "roti",
+              "target_voice": "v0155",
+              "options": [
+                {
+                  "id": "ro",
+                  "label": "ro",
+                  "voice": "v0160"
+                },
+                {
+                  "id": "ti",
+                  "label": "ti",
+                  "voice": "v0082"
+                },
+                {
+                  "id": "ri",
+                  "label": "ri",
+                  "voice": "v0162"
+                }
+              ],
+              "answer": "ro",
+              "hint": "Mulai dari ro, lalu ti. Jadilah roti.",
+              "hint_voice": "v0163",
+              "parts": [
+                "ro",
+                "ti"
+              ],
+              "part_voices": [
+                "v0160",
+                "v0082"
+              ],
+              "feedback": "✓ ro + ti = roti",
+              "feedback_voice": "v0164"
+            },
+            {
+              "kind": "missing",
+              "prompt": "Lengkapi ___su",
+              "voice": "v0165",
+              "target": "susu",
+              "target_voice": "v0154",
+              "options": [
+                {
+                  "id": "su",
+                  "label": "su",
+                  "voice": "v0075"
+                },
+                {
+                  "id": "si",
+                  "label": "si",
+                  "voice": "v0070"
+                },
+                {
+                  "id": "mi",
+                  "label": "mi",
+                  "voice": "v0034"
+                }
+              ],
+              "answer": "su",
+              "hint": "Pilih su supaya menjadi susu.",
+              "hint_voice": "v0166",
+              "art": "susu"
+            },
+            {
+              "kind": "missing",
+              "prompt": "Lengkapi ro___",
+              "voice": "v0167",
+              "target": "roti",
+              "target_voice": "v0155",
+              "options": [
+                {
+                  "id": "ti",
+                  "label": "ti",
+                  "voice": "v0082"
+                },
+                {
+                  "id": "ri",
+                  "label": "ri",
+                  "voice": "v0162"
+                },
+                {
+                  "id": "mu",
+                  "label": "mu",
+                  "voice": "v0039"
+                }
+              ],
+              "answer": "ti",
+              "hint": "Pilih ti supaya menjadi roti.",
+              "hint_voice": "v0168",
+              "art": "roti"
+            },
+            {
+              "kind": "match",
+              "prompt": "Baca: susu",
+              "voice": "v0092",
+              "target": "susu",
+              "target_voice": "v0154",
+              "options": [
+                {
+                  "id": "susu",
+                  "label": "susu",
+                  "voice": "v0154",
+                  "art": "susu"
+                },
+                {
+                  "id": "roti",
+                  "label": "roti",
+                  "voice": "v0155",
+                  "art": "roti"
+                },
+                {
+                  "id": "buku",
+                  "label": "buku",
+                  "voice": "v0093",
+                  "art": "buku"
+                }
+              ],
+              "answer": "susu",
+              "hint": "Kata ini dibaca susu. Coba cocokkan gambarnya.",
+              "hint_voice": "v0156",
+              "art": "susu",
+              "reveal_art": true,
+              "hide_option_labels": true
+            }
+          ]
+        },
+        {
+          "id": "kata-sapu",
+          "title": "Sapu dan batu",
+          "goal": "Membaca suku kata lalu menyatukannya menjadi sapu dan batu.",
+          "prerequisite": "kata-susu",
+          "steps": [
+            {
+              "kind": "train",
+              "prompt": "Rangkai kata sapu.",
+              "voice": "v0172",
+              "target": "sapu",
+              "target_voice": "v0169",
+              "options": [
+                {
+                  "id": "sa",
+                  "label": "sa",
+                  "voice": "v0069"
+                },
+                {
+                  "id": "pu",
+                  "label": "pu",
+                  "voice": "v0063"
+                },
+                {
+                  "id": "pa",
+                  "label": "pa",
+                  "voice": "v0057"
+                }
+              ],
+              "answer": "sa",
+              "hint": "Mulai dari sa, lalu pu. Jadilah sapu.",
+              "hint_voice": "v0173",
+              "parts": [
+                "sa",
+                "pu"
+              ],
+              "part_voices": [
+                "v0069",
+                "v0063"
+              ],
+              "feedback": "✓ sa + pu = sapu",
+              "feedback_voice": "v0174"
+            },
+            {
+              "kind": "train",
+              "prompt": "Rangkai kata batu.",
+              "voice": "v0175",
+              "target": "batu",
+              "target_voice": "v0170",
+              "options": [
+                {
+                  "id": "ba",
+                  "label": "ba",
+                  "voice": "v0045"
+                },
+                {
+                  "id": "tu",
+                  "label": "tu",
+                  "voice": "v0087"
+                },
+                {
+                  "id": "bu",
+                  "label": "bu",
+                  "voice": "v0051"
+                }
+              ],
+              "answer": "ba",
+              "hint": "Mulai dari ba, lalu tu. Jadilah batu.",
+              "hint_voice": "v0176",
+              "parts": [
+                "ba",
+                "tu"
+              ],
+              "part_voices": [
+                "v0045",
+                "v0087"
+              ],
+              "feedback": "✓ ba + tu = batu",
+              "feedback_voice": "v0177"
+            },
+            {
+              "kind": "missing",
+              "prompt": "Lengkapi ___pu",
+              "voice": "v0178",
+              "target": "sapu",
+              "target_voice": "v0169",
+              "options": [
+                {
+                  "id": "sa",
+                  "label": "sa",
+                  "voice": "v0069"
+                },
+                {
+                  "id": "pa",
+                  "label": "pa",
+                  "voice": "v0057"
+                },
+                {
+                  "id": "mi",
+                  "label": "mi",
+                  "voice": "v0034"
+                }
+              ],
+              "answer": "sa",
+              "hint": "Pilih sa supaya menjadi sapu.",
+              "hint_voice": "v0179",
+              "art": "sapu"
+            },
+            {
+              "kind": "missing",
+              "prompt": "Lengkapi ba___",
+              "voice": "v0180",
+              "target": "batu",
+              "target_voice": "v0170",
+              "options": [
+                {
+                  "id": "tu",
+                  "label": "tu",
+                  "voice": "v0087"
+                },
+                {
+                  "id": "bu",
+                  "label": "bu",
+                  "voice": "v0051"
+                },
+                {
+                  "id": "mu",
+                  "label": "mu",
+                  "voice": "v0039"
+                }
+              ],
+              "answer": "tu",
+              "hint": "Pilih tu supaya menjadi batu.",
+              "hint_voice": "v0181",
+              "art": "batu"
+            },
+            {
+              "kind": "match",
+              "prompt": "Baca: sapu",
+              "voice": "v0092",
+              "target": "sapu",
+              "target_voice": "v0169",
+              "options": [
+                {
+                  "id": "sapu",
+                  "label": "sapu",
+                  "voice": "v0169",
+                  "art": "sapu"
+                },
+                {
+                  "id": "batu",
+                  "label": "batu",
+                  "voice": "v0170",
+                  "art": "batu"
+                },
+                {
+                  "id": "buku",
+                  "label": "buku",
+                  "voice": "v0093",
+                  "art": "buku"
+                }
+              ],
+              "answer": "sapu",
+              "hint": "Kata ini dibaca sapu. Coba cocokkan gambarnya.",
+              "hint_voice": "v0171",
+              "art": "sapu",
+              "reveal_art": true,
+              "hide_option_labels": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stasiun",
+      "title": "Stasiun Kalimat",
+      "subtitle": "Dengar setiap kata dan baca kalimat pendek.",
+      "art": "stasiun",
+      "lessons": [
+        {
+          "id": "kalimat-1",
+          "title": "Ini bola",
+          "goal": "Mengikuti urutan kata di kalimat pendek.",
+          "prerequisite": "kata-sapu",
+          "steps": [
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Ini bola.",
+              "target_voice": "v0182",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Ini bola.",
+                  "voice": "v0182",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "bola.",
+                      "voice": "v0094"
+                    }
+                  ]
+                }
+              ],
+              "art": "bola"
+            },
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Ini buku.",
+              "target_voice": "v0188",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Ini buku.",
+                  "voice": "v0188",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "buku.",
+                      "voice": "v0093"
+                    }
+                  ]
+                }
+              ],
+              "art": "bola"
+            },
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Itu bola.",
+              "target_voice": "v0189",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Itu bola.",
+                  "voice": "v0189",
+                  "words": [
+                    {
+                      "text": "Itu",
+                      "voice": "v0190"
+                    },
+                    {
+                      "text": "bola.",
+                      "voice": "v0094"
+                    }
+                  ]
+                }
+              ],
+              "art": "bola"
+            },
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Itu buku.",
+              "target_voice": "v0191",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Itu buku.",
+                  "voice": "v0191",
+                  "words": [
+                    {
+                      "text": "Itu",
+                      "voice": "v0190"
+                    },
+                    {
+                      "text": "buku.",
+                      "voice": "v0093"
+                    }
+                  ]
+                }
+              ],
+              "art": "bola"
+            },
+            {
+              "kind": "story",
+              "prompt": "Pilih gambar yang cocok.",
+              "voice": "v0184",
+              "target": "bola",
+              "target_voice": "v0094",
+              "options": [
+                {
+                  "id": "bola",
+                  "label": "bola",
+                  "voice": "v0094",
+                  "art": "bola"
+                },
+                {
+                  "id": "buku",
+                  "label": "buku",
+                  "voice": "v0093",
+                  "art": "buku"
+                }
+              ],
+              "answer": "bola",
+              "hint": "Kalimatnya tentang bola.",
+              "hint_voice": "v0185",
+              "lines": [
+                {
+                  "text": "Ini bola.",
+                  "voice": "v0182",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "bola.",
+                      "voice": "v0094"
+                    }
+                  ]
+                }
+              ],
+              "art": "bola"
+            }
+          ]
+        },
+        {
+          "id": "kalimat-2",
+          "title": "Itu sapi",
+          "goal": "Mengikuti urutan kata di kalimat pendek.",
+          "prerequisite": "kalimat-1",
+          "steps": [
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Itu sapi.",
+              "target_voice": "v0192",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Itu sapi.",
+                  "voice": "v0192",
+                  "words": [
+                    {
+                      "text": "Itu",
+                      "voice": "v0190"
+                    },
+                    {
+                      "text": "sapi.",
+                      "voice": "v0110"
+                    }
+                  ]
+                }
+              ],
+              "art": "sapi"
+            },
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Ini topi.",
+              "target_voice": "v0194",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Ini topi.",
+                  "voice": "v0194",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "topi.",
+                      "voice": "v0095"
+                    }
+                  ]
+                }
+              ],
+              "art": "sapi"
+            },
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Itu topi.",
+              "target_voice": "v0195",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Itu topi.",
+                  "voice": "v0195",
+                  "words": [
+                    {
+                      "text": "Itu",
+                      "voice": "v0190"
+                    },
+                    {
+                      "text": "topi.",
+                      "voice": "v0095"
+                    }
+                  ]
+                }
+              ],
+              "art": "sapi"
+            },
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Ini sapi.",
+              "target_voice": "v0196",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Ini sapi.",
+                  "voice": "v0196",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "sapi.",
+                      "voice": "v0110"
+                    }
+                  ]
+                }
+              ],
+              "art": "sapi"
+            },
+            {
+              "kind": "story",
+              "prompt": "Pilih gambar yang cocok.",
+              "voice": "v0184",
+              "target": "sapi",
+              "target_voice": "v0110",
+              "options": [
+                {
+                  "id": "sapi",
+                  "label": "sapi",
+                  "voice": "v0110",
+                  "art": "sapi"
+                },
+                {
+                  "id": "topi",
+                  "label": "topi",
+                  "voice": "v0095",
+                  "art": "topi"
+                }
+              ],
+              "answer": "sapi",
+              "hint": "Kalimatnya tentang sapi.",
+              "hint_voice": "v0193",
+              "lines": [
+                {
+                  "text": "Itu sapi.",
+                  "voice": "v0192",
+                  "words": [
+                    {
+                      "text": "Itu",
+                      "voice": "v0190"
+                    },
+                    {
+                      "text": "sapi.",
+                      "voice": "v0110"
+                    }
+                  ]
+                }
+              ],
+              "art": "sapi"
+            }
+          ]
+        },
+        {
+          "id": "kalimat-3",
+          "title": "Budi baca buku",
+          "goal": "Mengikuti urutan kata di kalimat pendek.",
+          "prerequisite": "kalimat-2",
+          "steps": [
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Ini Budi.",
+              "target_voice": "v0201",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Ini Budi.",
+                  "voice": "v0201",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "Budi.",
+                      "voice": "v0198"
+                    }
+                  ]
+                }
+              ],
+              "art": "budi"
+            },
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Budi baca buku.",
+              "target_voice": "v0197",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Budi baca buku.",
+                  "voice": "v0197",
+                  "words": [
+                    {
+                      "text": "Budi",
+                      "voice": "v0198"
+                    },
+                    {
+                      "text": "baca",
+                      "voice": "v0199"
+                    },
+                    {
+                      "text": "buku.",
+                      "voice": "v0093"
+                    }
+                  ]
+                }
+              ],
+              "art": "budi"
+            },
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Budi bawa bola.",
+              "target_voice": "v0202",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Budi bawa bola.",
+                  "voice": "v0202",
+                  "words": [
+                    {
+                      "text": "Budi",
+                      "voice": "v0198"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "bola.",
+                      "voice": "v0094"
+                    }
+                  ]
+                }
+              ],
+              "art": "budi"
+            },
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Ini buku Budi.",
+              "target_voice": "v0204",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Ini buku Budi.",
+                  "voice": "v0204",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "buku",
+                      "voice": "v0093"
+                    },
+                    {
+                      "text": "Budi.",
+                      "voice": "v0198"
+                    }
+                  ]
+                }
+              ],
+              "art": "budi"
+            },
+            {
+              "kind": "story",
+              "prompt": "Pilih gambar yang cocok.",
+              "voice": "v0184",
+              "target": "buku",
+              "target_voice": "v0093",
+              "options": [
+                {
+                  "id": "buku",
+                  "label": "buku",
+                  "voice": "v0093",
+                  "art": "buku"
+                },
+                {
+                  "id": "bola",
+                  "label": "bola",
+                  "voice": "v0094",
+                  "art": "bola"
+                }
+              ],
+              "answer": "buku",
+              "hint": "Kalimatnya tentang buku.",
+              "hint_voice": "v0200",
+              "lines": [
+                {
+                  "text": "Budi baca buku.",
+                  "voice": "v0197",
+                  "words": [
+                    {
+                      "text": "Budi",
+                      "voice": "v0198"
+                    },
+                    {
+                      "text": "baca",
+                      "voice": "v0199"
+                    },
+                    {
+                      "text": "buku.",
+                      "voice": "v0093"
+                    }
+                  ]
+                }
+              ],
+              "art": "budi"
+            }
+          ]
+        },
+        {
+          "id": "kalimat-4",
+          "title": "Siti bawa pita",
+          "goal": "Mengikuti urutan kata di kalimat pendek.",
+          "prerequisite": "kalimat-3",
+          "steps": [
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Ini Siti.",
+              "target_voice": "v0208",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Ini Siti.",
+                  "voice": "v0208",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "Siti.",
+                      "voice": "v0206"
+                    }
+                  ]
+                }
+              ],
+              "art": "siti"
+            },
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Siti bawa pita.",
+              "target_voice": "v0205",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Siti bawa pita.",
+                  "voice": "v0205",
+                  "words": [
+                    {
+                      "text": "Siti",
+                      "voice": "v0206"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "pita.",
+                      "voice": "v0142"
+                    }
+                  ]
+                }
+              ],
+              "art": "siti"
+            },
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Siti bawa sepeda.",
+              "target_voice": "v0209",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Siti bawa sepeda.",
+                  "voice": "v0209",
+                  "words": [
+                    {
+                      "text": "Siti",
+                      "voice": "v0206"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "sepeda.",
+                      "voice": "v0124"
+                    }
+                  ]
+                }
+              ],
+              "art": "siti"
+            },
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Itu pita Siti.",
+              "target_voice": "v0210",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Itu pita Siti.",
+                  "voice": "v0210",
+                  "words": [
+                    {
+                      "text": "Itu",
+                      "voice": "v0190"
+                    },
+                    {
+                      "text": "pita",
+                      "voice": "v0142"
+                    },
+                    {
+                      "text": "Siti.",
+                      "voice": "v0206"
+                    }
+                  ]
+                }
+              ],
+              "art": "siti"
+            },
+            {
+              "kind": "story",
+              "prompt": "Pilih gambar yang cocok.",
+              "voice": "v0184",
+              "target": "pita",
+              "target_voice": "v0142",
+              "options": [
+                {
+                  "id": "pita",
+                  "label": "pita",
+                  "voice": "v0142",
+                  "art": "pita"
+                },
+                {
+                  "id": "sepeda",
+                  "label": "sepeda",
+                  "voice": "v0124",
+                  "art": "sepeda"
+                }
+              ],
+              "answer": "pita",
+              "hint": "Kalimatnya tentang pita.",
+              "hint_voice": "v0207",
+              "lines": [
+                {
+                  "text": "Siti bawa pita.",
+                  "voice": "v0205",
+                  "words": [
+                    {
+                      "text": "Siti",
+                      "voice": "v0206"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "pita.",
+                      "voice": "v0142"
+                    }
+                  ]
+                }
+              ],
+              "art": "siti"
+            }
+          ]
+        },
+        {
+          "id": "kalimat-5",
+          "title": "Ibu bawa susu",
+          "goal": "Mengikuti urutan kata di kalimat pendek.",
+          "prerequisite": "kalimat-4",
+          "steps": [
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Ini Ibu.",
+              "target_voice": "v0214",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Ini Ibu.",
+                  "voice": "v0214",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "Ibu.",
+                      "voice": "v0212"
+                    }
+                  ]
+                }
+              ],
+              "art": "ibu"
+            },
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Ibu bawa susu.",
+              "target_voice": "v0211",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Ibu bawa susu.",
+                  "voice": "v0211",
+                  "words": [
+                    {
+                      "text": "Ibu",
+                      "voice": "v0212"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "susu.",
+                      "voice": "v0154"
+                    }
+                  ]
+                }
+              ],
+              "art": "ibu"
+            },
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Ibu bawa roti.",
+              "target_voice": "v0215",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Ibu bawa roti.",
+                  "voice": "v0215",
+                  "words": [
+                    {
+                      "text": "Ibu",
+                      "voice": "v0212"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "roti.",
+                      "voice": "v0155"
+                    }
+                  ]
+                }
+              ],
+              "art": "ibu"
+            },
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Ini susu Ibu.",
+              "target_voice": "v0216",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Ini susu Ibu.",
+                  "voice": "v0216",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "susu",
+                      "voice": "v0154"
+                    },
+                    {
+                      "text": "Ibu.",
+                      "voice": "v0212"
+                    }
+                  ]
+                }
+              ],
+              "art": "ibu"
+            },
+            {
+              "kind": "story",
+              "prompt": "Pilih gambar yang cocok.",
+              "voice": "v0184",
+              "target": "susu",
+              "target_voice": "v0154",
+              "options": [
+                {
+                  "id": "susu",
+                  "label": "susu",
+                  "voice": "v0154",
+                  "art": "susu"
+                },
+                {
+                  "id": "roti",
+                  "label": "roti",
+                  "voice": "v0155",
+                  "art": "roti"
+                }
+              ],
+              "answer": "susu",
+              "hint": "Kalimatnya tentang susu.",
+              "hint_voice": "v0213",
+              "lines": [
+                {
+                  "text": "Ibu bawa susu.",
+                  "voice": "v0211",
+                  "words": [
+                    {
+                      "text": "Ibu",
+                      "voice": "v0212"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "susu.",
+                      "voice": "v0154"
+                    }
+                  ]
+                }
+              ],
+              "art": "ibu"
+            }
+          ]
+        },
+        {
+          "id": "kalimat-6",
+          "title": "Budi dan Siti",
+          "goal": "Mengikuti urutan kata di kalimat pendek.",
+          "prerequisite": "kalimat-5",
+          "steps": [
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Budi bawa sapu.",
+              "target_voice": "v0217",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Budi bawa sapu.",
+                  "voice": "v0217",
+                  "words": [
+                    {
+                      "text": "Budi",
+                      "voice": "v0198"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "sapu.",
+                      "voice": "v0169"
+                    }
+                  ]
+                }
+              ],
+              "art": "budi"
+            },
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Siti bawa topi.",
+              "target_voice": "v0219",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Siti bawa topi.",
+                  "voice": "v0219",
+                  "words": [
+                    {
+                      "text": "Siti",
+                      "voice": "v0206"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "topi.",
+                      "voice": "v0095"
+                    }
+                  ]
+                }
+              ],
+              "art": "budi"
+            },
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Ibu lihat padi.",
+              "target_voice": "v0220",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Ibu lihat padi.",
+                  "voice": "v0220",
+                  "words": [
+                    {
+                      "text": "Ibu",
+                      "voice": "v0212"
+                    },
+                    {
+                      "text": "lihat",
+                      "voice": "v0221"
+                    },
+                    {
+                      "text": "padi.",
+                      "voice": "v0123"
+                    }
+                  ]
+                }
+              ],
+              "art": "budi"
+            },
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0186",
+              "target": "Itu batu.",
+              "target_voice": "v0222",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Itu batu.",
+                  "voice": "v0222",
+                  "words": [
+                    {
+                      "text": "Itu",
+                      "voice": "v0190"
+                    },
+                    {
+                      "text": "batu.",
+                      "voice": "v0170"
+                    }
+                  ]
+                }
+              ],
+              "art": "budi"
+            },
+            {
+              "kind": "story",
+              "prompt": "Pilih gambar yang cocok.",
+              "voice": "v0184",
+              "target": "sapu",
+              "target_voice": "v0169",
+              "options": [
+                {
+                  "id": "sapu",
+                  "label": "sapu",
+                  "voice": "v0169",
+                  "art": "sapu"
+                },
+                {
+                  "id": "topi",
+                  "label": "topi",
+                  "voice": "v0095",
+                  "art": "topi"
+                }
+              ],
+              "answer": "sapu",
+              "hint": "Kalimatnya tentang sapu.",
+              "hint_voice": "v0218",
+              "lines": [
+                {
+                  "text": "Budi bawa sapu.",
+                  "voice": "v0217",
+                  "words": [
+                    {
+                      "text": "Budi",
+                      "voice": "v0198"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "sapu.",
+                      "voice": "v0169"
+                    }
+                  ]
+                }
+              ],
+              "art": "budi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rumah",
+      "title": "Rumah Cerita",
+      "subtitle": "Dengar cerita mini dan temukan jawabannya lewat gambar.",
+      "art": "rumah",
+      "lessons": [
+        {
+          "id": "cerita-1",
+          "title": "Buku Budi",
+          "goal": "Memahami isi cerita melalui gambar.",
+          "prerequisite": "kalimat-6",
+          "steps": [
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0224",
+              "target": "Ini Budi. Budi baca buku. Ini buku Budi.",
+              "target_voice": "v0223",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Ini Budi.",
+                  "voice": "v0201",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "Budi.",
+                      "voice": "v0198"
+                    }
+                  ]
+                },
+                {
+                  "text": "Budi baca buku.",
+                  "voice": "v0197",
+                  "words": [
+                    {
+                      "text": "Budi",
+                      "voice": "v0198"
+                    },
+                    {
+                      "text": "baca",
+                      "voice": "v0199"
+                    },
+                    {
+                      "text": "buku.",
+                      "voice": "v0093"
+                    }
+                  ]
+                },
+                {
+                  "text": "Ini buku Budi.",
+                  "voice": "v0204",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "buku",
+                      "voice": "v0093"
+                    },
+                    {
+                      "text": "Budi.",
+                      "voice": "v0198"
+                    }
+                  ]
+                }
+              ],
+              "art": "buku"
+            },
+            {
+              "kind": "story",
+              "prompt": "Siapa yang membaca?",
+              "voice": "v0225",
+              "target": "budi",
+              "target_voice": "v0226",
+              "options": [
+                {
+                  "id": "budi",
+                  "label": "budi",
+                  "voice": "v0226",
+                  "art": "budi"
+                },
+                {
+                  "id": "siti",
+                  "label": "siti",
+                  "voice": "v0227",
+                  "art": "siti"
+                },
+                {
+                  "id": "ibu",
+                  "label": "ibu",
+                  "voice": "v0228",
+                  "art": "ibu"
+                }
+              ],
+              "answer": "budi",
+              "hint": "Dengar ceritanya lagi. Cari gambar budi.",
+              "hint_voice": "v0229",
+              "lines": [
+                {
+                  "text": "Ini Budi.",
+                  "voice": "v0201",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "Budi.",
+                      "voice": "v0198"
+                    }
+                  ]
+                },
+                {
+                  "text": "Budi baca buku.",
+                  "voice": "v0197",
+                  "words": [
+                    {
+                      "text": "Budi",
+                      "voice": "v0198"
+                    },
+                    {
+                      "text": "baca",
+                      "voice": "v0199"
+                    },
+                    {
+                      "text": "buku.",
+                      "voice": "v0093"
+                    }
+                  ]
+                },
+                {
+                  "text": "Ini buku Budi.",
+                  "voice": "v0204",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "buku",
+                      "voice": "v0093"
+                    },
+                    {
+                      "text": "Budi.",
+                      "voice": "v0198"
+                    }
+                  ]
+                }
+              ],
+              "art": "buku"
+            },
+            {
+              "kind": "story",
+              "prompt": "Apa yang dibaca Budi?",
+              "voice": "v0230",
+              "target": "buku",
+              "target_voice": "v0093",
+              "options": [
+                {
+                  "id": "buku",
+                  "label": "buku",
+                  "voice": "v0093",
+                  "art": "buku"
+                },
+                {
+                  "id": "bola",
+                  "label": "bola",
+                  "voice": "v0094",
+                  "art": "bola"
+                },
+                {
+                  "id": "sapu",
+                  "label": "sapu",
+                  "voice": "v0169",
+                  "art": "sapu"
+                }
+              ],
+              "answer": "buku",
+              "hint": "Dengar ceritanya lagi. Cari gambar buku.",
+              "hint_voice": "v0231",
+              "lines": [
+                {
+                  "text": "Ini Budi.",
+                  "voice": "v0201",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "Budi.",
+                      "voice": "v0198"
+                    }
+                  ]
+                },
+                {
+                  "text": "Budi baca buku.",
+                  "voice": "v0197",
+                  "words": [
+                    {
+                      "text": "Budi",
+                      "voice": "v0198"
+                    },
+                    {
+                      "text": "baca",
+                      "voice": "v0199"
+                    },
+                    {
+                      "text": "buku.",
+                      "voice": "v0093"
+                    }
+                  ]
+                },
+                {
+                  "text": "Ini buku Budi.",
+                  "voice": "v0204",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "buku",
+                      "voice": "v0093"
+                    },
+                    {
+                      "text": "Budi.",
+                      "voice": "v0198"
+                    }
+                  ]
+                }
+              ],
+              "art": "buku"
+            },
+            {
+              "kind": "story",
+              "prompt": "Buku siapa ini?",
+              "voice": "v0232",
+              "target": "budi",
+              "target_voice": "v0226",
+              "options": [
+                {
+                  "id": "budi",
+                  "label": "budi",
+                  "voice": "v0226",
+                  "art": "budi"
+                },
+                {
+                  "id": "ibu",
+                  "label": "ibu",
+                  "voice": "v0228",
+                  "art": "ibu"
+                },
+                {
+                  "id": "siti",
+                  "label": "siti",
+                  "voice": "v0227",
+                  "art": "siti"
+                }
+              ],
+              "answer": "budi",
+              "hint": "Dengar ceritanya lagi. Cari gambar budi.",
+              "hint_voice": "v0229",
+              "lines": [
+                {
+                  "text": "Ini Budi.",
+                  "voice": "v0201",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "Budi.",
+                      "voice": "v0198"
+                    }
+                  ]
+                },
+                {
+                  "text": "Budi baca buku.",
+                  "voice": "v0197",
+                  "words": [
+                    {
+                      "text": "Budi",
+                      "voice": "v0198"
+                    },
+                    {
+                      "text": "baca",
+                      "voice": "v0199"
+                    },
+                    {
+                      "text": "buku.",
+                      "voice": "v0093"
+                    }
+                  ]
+                },
+                {
+                  "text": "Ini buku Budi.",
+                  "voice": "v0204",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "buku",
+                      "voice": "v0093"
+                    },
+                    {
+                      "text": "Budi.",
+                      "voice": "v0198"
+                    }
+                  ]
+                }
+              ],
+              "art": "buku"
+            }
+          ]
+        },
+        {
+          "id": "cerita-2",
+          "title": "Bola dan topi",
+          "goal": "Memahami isi cerita melalui gambar.",
+          "prerequisite": "cerita-1",
+          "steps": [
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0224",
+              "target": "Ini bola. Itu topi. Siti bawa topi. Budi bawa bola.",
+              "target_voice": "v0233",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Ini bola.",
+                  "voice": "v0182",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "bola.",
+                      "voice": "v0094"
+                    }
+                  ]
+                },
+                {
+                  "text": "Itu topi.",
+                  "voice": "v0195",
+                  "words": [
+                    {
+                      "text": "Itu",
+                      "voice": "v0190"
+                    },
+                    {
+                      "text": "topi.",
+                      "voice": "v0095"
+                    }
+                  ]
+                },
+                {
+                  "text": "Siti bawa topi.",
+                  "voice": "v0219",
+                  "words": [
+                    {
+                      "text": "Siti",
+                      "voice": "v0206"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "topi.",
+                      "voice": "v0095"
+                    }
+                  ]
+                },
+                {
+                  "text": "Budi bawa bola.",
+                  "voice": "v0202",
+                  "words": [
+                    {
+                      "text": "Budi",
+                      "voice": "v0198"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "bola.",
+                      "voice": "v0094"
+                    }
+                  ]
+                }
+              ],
+              "art": "bola"
+            },
+            {
+              "kind": "story",
+              "prompt": "Apa yang dibawa Siti?",
+              "voice": "v0234",
+              "target": "topi",
+              "target_voice": "v0095",
+              "options": [
+                {
+                  "id": "topi",
+                  "label": "topi",
+                  "voice": "v0095",
+                  "art": "topi"
+                },
+                {
+                  "id": "bola",
+                  "label": "bola",
+                  "voice": "v0094",
+                  "art": "bola"
+                },
+                {
+                  "id": "pita",
+                  "label": "pita",
+                  "voice": "v0142",
+                  "art": "pita"
+                }
+              ],
+              "answer": "topi",
+              "hint": "Dengar ceritanya lagi. Cari gambar topi.",
+              "hint_voice": "v0235",
+              "lines": [
+                {
+                  "text": "Ini bola.",
+                  "voice": "v0182",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "bola.",
+                      "voice": "v0094"
+                    }
+                  ]
+                },
+                {
+                  "text": "Itu topi.",
+                  "voice": "v0195",
+                  "words": [
+                    {
+                      "text": "Itu",
+                      "voice": "v0190"
+                    },
+                    {
+                      "text": "topi.",
+                      "voice": "v0095"
+                    }
+                  ]
+                },
+                {
+                  "text": "Siti bawa topi.",
+                  "voice": "v0219",
+                  "words": [
+                    {
+                      "text": "Siti",
+                      "voice": "v0206"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "topi.",
+                      "voice": "v0095"
+                    }
+                  ]
+                },
+                {
+                  "text": "Budi bawa bola.",
+                  "voice": "v0202",
+                  "words": [
+                    {
+                      "text": "Budi",
+                      "voice": "v0198"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "bola.",
+                      "voice": "v0094"
+                    }
+                  ]
+                }
+              ],
+              "art": "bola"
+            },
+            {
+              "kind": "story",
+              "prompt": "Siapa yang membawa bola?",
+              "voice": "v0236",
+              "target": "budi",
+              "target_voice": "v0226",
+              "options": [
+                {
+                  "id": "budi",
+                  "label": "budi",
+                  "voice": "v0226",
+                  "art": "budi"
+                },
+                {
+                  "id": "siti",
+                  "label": "siti",
+                  "voice": "v0227",
+                  "art": "siti"
+                },
+                {
+                  "id": "ibu",
+                  "label": "ibu",
+                  "voice": "v0228",
+                  "art": "ibu"
+                }
+              ],
+              "answer": "budi",
+              "hint": "Dengar ceritanya lagi. Cari gambar budi.",
+              "hint_voice": "v0229",
+              "lines": [
+                {
+                  "text": "Ini bola.",
+                  "voice": "v0182",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "bola.",
+                      "voice": "v0094"
+                    }
+                  ]
+                },
+                {
+                  "text": "Itu topi.",
+                  "voice": "v0195",
+                  "words": [
+                    {
+                      "text": "Itu",
+                      "voice": "v0190"
+                    },
+                    {
+                      "text": "topi.",
+                      "voice": "v0095"
+                    }
+                  ]
+                },
+                {
+                  "text": "Siti bawa topi.",
+                  "voice": "v0219",
+                  "words": [
+                    {
+                      "text": "Siti",
+                      "voice": "v0206"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "topi.",
+                      "voice": "v0095"
+                    }
+                  ]
+                },
+                {
+                  "text": "Budi bawa bola.",
+                  "voice": "v0202",
+                  "words": [
+                    {
+                      "text": "Budi",
+                      "voice": "v0198"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "bola.",
+                      "voice": "v0094"
+                    }
+                  ]
+                }
+              ],
+              "art": "bola"
+            },
+            {
+              "kind": "story",
+              "prompt": "Apa yang dibawa Budi?",
+              "voice": "v0237",
+              "target": "bola",
+              "target_voice": "v0094",
+              "options": [
+                {
+                  "id": "bola",
+                  "label": "bola",
+                  "voice": "v0094",
+                  "art": "bola"
+                },
+                {
+                  "id": "topi",
+                  "label": "topi",
+                  "voice": "v0095",
+                  "art": "topi"
+                },
+                {
+                  "id": "buku",
+                  "label": "buku",
+                  "voice": "v0093",
+                  "art": "buku"
+                }
+              ],
+              "answer": "bola",
+              "hint": "Dengar ceritanya lagi. Cari gambar bola.",
+              "hint_voice": "v0238",
+              "lines": [
+                {
+                  "text": "Ini bola.",
+                  "voice": "v0182",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "bola.",
+                      "voice": "v0094"
+                    }
+                  ]
+                },
+                {
+                  "text": "Itu topi.",
+                  "voice": "v0195",
+                  "words": [
+                    {
+                      "text": "Itu",
+                      "voice": "v0190"
+                    },
+                    {
+                      "text": "topi.",
+                      "voice": "v0095"
+                    }
+                  ]
+                },
+                {
+                  "text": "Siti bawa topi.",
+                  "voice": "v0219",
+                  "words": [
+                    {
+                      "text": "Siti",
+                      "voice": "v0206"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "topi.",
+                      "voice": "v0095"
+                    }
+                  ]
+                },
+                {
+                  "text": "Budi bawa bola.",
+                  "voice": "v0202",
+                  "words": [
+                    {
+                      "text": "Budi",
+                      "voice": "v0198"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "bola.",
+                      "voice": "v0094"
+                    }
+                  ]
+                }
+              ],
+              "art": "bola"
+            }
+          ]
+        },
+        {
+          "id": "cerita-3",
+          "title": "Pita di sepeda",
+          "goal": "Memahami isi cerita melalui gambar.",
+          "prerequisite": "cerita-2",
+          "steps": [
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0224",
+              "target": "Siti bawa pita. Siti bawa sepeda. Itu pita Siti.",
+              "target_voice": "v0239",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Siti bawa pita.",
+                  "voice": "v0205",
+                  "words": [
+                    {
+                      "text": "Siti",
+                      "voice": "v0206"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "pita.",
+                      "voice": "v0142"
+                    }
+                  ]
+                },
+                {
+                  "text": "Siti bawa sepeda.",
+                  "voice": "v0209",
+                  "words": [
+                    {
+                      "text": "Siti",
+                      "voice": "v0206"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "sepeda.",
+                      "voice": "v0124"
+                    }
+                  ]
+                },
+                {
+                  "text": "Itu pita Siti.",
+                  "voice": "v0210",
+                  "words": [
+                    {
+                      "text": "Itu",
+                      "voice": "v0190"
+                    },
+                    {
+                      "text": "pita",
+                      "voice": "v0142"
+                    },
+                    {
+                      "text": "Siti.",
+                      "voice": "v0206"
+                    }
+                  ]
+                }
+              ],
+              "art": "sepeda"
+            },
+            {
+              "kind": "story",
+              "prompt": "Siapa yang membawa pita?",
+              "voice": "v0240",
+              "target": "siti",
+              "target_voice": "v0227",
+              "options": [
+                {
+                  "id": "siti",
+                  "label": "siti",
+                  "voice": "v0227",
+                  "art": "siti"
+                },
+                {
+                  "id": "budi",
+                  "label": "budi",
+                  "voice": "v0226",
+                  "art": "budi"
+                },
+                {
+                  "id": "ibu",
+                  "label": "ibu",
+                  "voice": "v0228",
+                  "art": "ibu"
+                }
+              ],
+              "answer": "siti",
+              "hint": "Dengar ceritanya lagi. Cari gambar siti.",
+              "hint_voice": "v0241",
+              "lines": [
+                {
+                  "text": "Siti bawa pita.",
+                  "voice": "v0205",
+                  "words": [
+                    {
+                      "text": "Siti",
+                      "voice": "v0206"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "pita.",
+                      "voice": "v0142"
+                    }
+                  ]
+                },
+                {
+                  "text": "Siti bawa sepeda.",
+                  "voice": "v0209",
+                  "words": [
+                    {
+                      "text": "Siti",
+                      "voice": "v0206"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "sepeda.",
+                      "voice": "v0124"
+                    }
+                  ]
+                },
+                {
+                  "text": "Itu pita Siti.",
+                  "voice": "v0210",
+                  "words": [
+                    {
+                      "text": "Itu",
+                      "voice": "v0190"
+                    },
+                    {
+                      "text": "pita",
+                      "voice": "v0142"
+                    },
+                    {
+                      "text": "Siti.",
+                      "voice": "v0206"
+                    }
+                  ]
+                }
+              ],
+              "art": "sepeda"
+            },
+            {
+              "kind": "story",
+              "prompt": "Apa yang dibawa Siti selain pita?",
+              "voice": "v0242",
+              "target": "sepeda",
+              "target_voice": "v0124",
+              "options": [
+                {
+                  "id": "sepeda",
+                  "label": "sepeda",
+                  "voice": "v0124",
+                  "art": "sepeda"
+                },
+                {
+                  "id": "sapu",
+                  "label": "sapu",
+                  "voice": "v0169",
+                  "art": "sapu"
+                },
+                {
+                  "id": "roti",
+                  "label": "roti",
+                  "voice": "v0155",
+                  "art": "roti"
+                }
+              ],
+              "answer": "sepeda",
+              "hint": "Dengar ceritanya lagi. Cari gambar sepeda.",
+              "hint_voice": "v0243",
+              "lines": [
+                {
+                  "text": "Siti bawa pita.",
+                  "voice": "v0205",
+                  "words": [
+                    {
+                      "text": "Siti",
+                      "voice": "v0206"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "pita.",
+                      "voice": "v0142"
+                    }
+                  ]
+                },
+                {
+                  "text": "Siti bawa sepeda.",
+                  "voice": "v0209",
+                  "words": [
+                    {
+                      "text": "Siti",
+                      "voice": "v0206"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "sepeda.",
+                      "voice": "v0124"
+                    }
+                  ]
+                },
+                {
+                  "text": "Itu pita Siti.",
+                  "voice": "v0210",
+                  "words": [
+                    {
+                      "text": "Itu",
+                      "voice": "v0190"
+                    },
+                    {
+                      "text": "pita",
+                      "voice": "v0142"
+                    },
+                    {
+                      "text": "Siti.",
+                      "voice": "v0206"
+                    }
+                  ]
+                }
+              ],
+              "art": "sepeda"
+            },
+            {
+              "kind": "story",
+              "prompt": "Pita siapa itu?",
+              "voice": "v0244",
+              "target": "siti",
+              "target_voice": "v0227",
+              "options": [
+                {
+                  "id": "siti",
+                  "label": "siti",
+                  "voice": "v0227",
+                  "art": "siti"
+                },
+                {
+                  "id": "ibu",
+                  "label": "ibu",
+                  "voice": "v0228",
+                  "art": "ibu"
+                },
+                {
+                  "id": "budi",
+                  "label": "budi",
+                  "voice": "v0226",
+                  "art": "budi"
+                }
+              ],
+              "answer": "siti",
+              "hint": "Dengar ceritanya lagi. Cari gambar siti.",
+              "hint_voice": "v0241",
+              "lines": [
+                {
+                  "text": "Siti bawa pita.",
+                  "voice": "v0205",
+                  "words": [
+                    {
+                      "text": "Siti",
+                      "voice": "v0206"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "pita.",
+                      "voice": "v0142"
+                    }
+                  ]
+                },
+                {
+                  "text": "Siti bawa sepeda.",
+                  "voice": "v0209",
+                  "words": [
+                    {
+                      "text": "Siti",
+                      "voice": "v0206"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "sepeda.",
+                      "voice": "v0124"
+                    }
+                  ]
+                },
+                {
+                  "text": "Itu pita Siti.",
+                  "voice": "v0210",
+                  "words": [
+                    {
+                      "text": "Itu",
+                      "voice": "v0190"
+                    },
+                    {
+                      "text": "pita",
+                      "voice": "v0142"
+                    },
+                    {
+                      "text": "Siti.",
+                      "voice": "v0206"
+                    }
+                  ]
+                }
+              ],
+              "art": "sepeda"
+            }
+          ]
+        },
+        {
+          "id": "cerita-4",
+          "title": "Bekal dari Ibu",
+          "goal": "Memahami isi cerita melalui gambar.",
+          "prerequisite": "cerita-3",
+          "steps": [
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0224",
+              "target": "Ini Ibu. Ibu bawa roti. Ibu bawa susu. Ini susu Ibu.",
+              "target_voice": "v0245",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Ini Ibu.",
+                  "voice": "v0214",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "Ibu.",
+                      "voice": "v0212"
+                    }
+                  ]
+                },
+                {
+                  "text": "Ibu bawa roti.",
+                  "voice": "v0215",
+                  "words": [
+                    {
+                      "text": "Ibu",
+                      "voice": "v0212"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "roti.",
+                      "voice": "v0155"
+                    }
+                  ]
+                },
+                {
+                  "text": "Ibu bawa susu.",
+                  "voice": "v0211",
+                  "words": [
+                    {
+                      "text": "Ibu",
+                      "voice": "v0212"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "susu.",
+                      "voice": "v0154"
+                    }
+                  ]
+                },
+                {
+                  "text": "Ini susu Ibu.",
+                  "voice": "v0216",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "susu",
+                      "voice": "v0154"
+                    },
+                    {
+                      "text": "Ibu.",
+                      "voice": "v0212"
+                    }
+                  ]
+                }
+              ],
+              "art": "susu"
+            },
+            {
+              "kind": "story",
+              "prompt": "Siapa yang membawa roti?",
+              "voice": "v0246",
+              "target": "ibu",
+              "target_voice": "v0228",
+              "options": [
+                {
+                  "id": "ibu",
+                  "label": "ibu",
+                  "voice": "v0228",
+                  "art": "ibu"
+                },
+                {
+                  "id": "siti",
+                  "label": "siti",
+                  "voice": "v0227",
+                  "art": "siti"
+                },
+                {
+                  "id": "budi",
+                  "label": "budi",
+                  "voice": "v0226",
+                  "art": "budi"
+                }
+              ],
+              "answer": "ibu",
+              "hint": "Dengar ceritanya lagi. Cari gambar ibu.",
+              "hint_voice": "v0247",
+              "lines": [
+                {
+                  "text": "Ini Ibu.",
+                  "voice": "v0214",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "Ibu.",
+                      "voice": "v0212"
+                    }
+                  ]
+                },
+                {
+                  "text": "Ibu bawa roti.",
+                  "voice": "v0215",
+                  "words": [
+                    {
+                      "text": "Ibu",
+                      "voice": "v0212"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "roti.",
+                      "voice": "v0155"
+                    }
+                  ]
+                },
+                {
+                  "text": "Ibu bawa susu.",
+                  "voice": "v0211",
+                  "words": [
+                    {
+                      "text": "Ibu",
+                      "voice": "v0212"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "susu.",
+                      "voice": "v0154"
+                    }
+                  ]
+                },
+                {
+                  "text": "Ini susu Ibu.",
+                  "voice": "v0216",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "susu",
+                      "voice": "v0154"
+                    },
+                    {
+                      "text": "Ibu.",
+                      "voice": "v0212"
+                    }
+                  ]
+                }
+              ],
+              "art": "susu"
+            },
+            {
+              "kind": "story",
+              "prompt": "Apa minumannya?",
+              "voice": "v0248",
+              "target": "susu",
+              "target_voice": "v0154",
+              "options": [
+                {
+                  "id": "susu",
+                  "label": "susu",
+                  "voice": "v0154",
+                  "art": "susu"
+                },
+                {
+                  "id": "roti",
+                  "label": "roti",
+                  "voice": "v0155",
+                  "art": "roti"
+                },
+                {
+                  "id": "padi",
+                  "label": "padi",
+                  "voice": "v0123",
+                  "art": "padi"
+                }
+              ],
+              "answer": "susu",
+              "hint": "Dengar ceritanya lagi. Cari gambar susu.",
+              "hint_voice": "v0249",
+              "lines": [
+                {
+                  "text": "Ini Ibu.",
+                  "voice": "v0214",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "Ibu.",
+                      "voice": "v0212"
+                    }
+                  ]
+                },
+                {
+                  "text": "Ibu bawa roti.",
+                  "voice": "v0215",
+                  "words": [
+                    {
+                      "text": "Ibu",
+                      "voice": "v0212"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "roti.",
+                      "voice": "v0155"
+                    }
+                  ]
+                },
+                {
+                  "text": "Ibu bawa susu.",
+                  "voice": "v0211",
+                  "words": [
+                    {
+                      "text": "Ibu",
+                      "voice": "v0212"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "susu.",
+                      "voice": "v0154"
+                    }
+                  ]
+                },
+                {
+                  "text": "Ini susu Ibu.",
+                  "voice": "v0216",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "susu",
+                      "voice": "v0154"
+                    },
+                    {
+                      "text": "Ibu.",
+                      "voice": "v0212"
+                    }
+                  ]
+                }
+              ],
+              "art": "susu"
+            },
+            {
+              "kind": "story",
+              "prompt": "Apa makanannya?",
+              "voice": "v0250",
+              "target": "roti",
+              "target_voice": "v0155",
+              "options": [
+                {
+                  "id": "roti",
+                  "label": "roti",
+                  "voice": "v0155",
+                  "art": "roti"
+                },
+                {
+                  "id": "batu",
+                  "label": "batu",
+                  "voice": "v0170",
+                  "art": "batu"
+                },
+                {
+                  "id": "sapu",
+                  "label": "sapu",
+                  "voice": "v0169",
+                  "art": "sapu"
+                }
+              ],
+              "answer": "roti",
+              "hint": "Dengar ceritanya lagi. Cari gambar roti.",
+              "hint_voice": "v0251",
+              "lines": [
+                {
+                  "text": "Ini Ibu.",
+                  "voice": "v0214",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "Ibu.",
+                      "voice": "v0212"
+                    }
+                  ]
+                },
+                {
+                  "text": "Ibu bawa roti.",
+                  "voice": "v0215",
+                  "words": [
+                    {
+                      "text": "Ibu",
+                      "voice": "v0212"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "roti.",
+                      "voice": "v0155"
+                    }
+                  ]
+                },
+                {
+                  "text": "Ibu bawa susu.",
+                  "voice": "v0211",
+                  "words": [
+                    {
+                      "text": "Ibu",
+                      "voice": "v0212"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "susu.",
+                      "voice": "v0154"
+                    }
+                  ]
+                },
+                {
+                  "text": "Ini susu Ibu.",
+                  "voice": "v0216",
+                  "words": [
+                    {
+                      "text": "Ini",
+                      "voice": "v0183"
+                    },
+                    {
+                      "text": "susu",
+                      "voice": "v0154"
+                    },
+                    {
+                      "text": "Ibu.",
+                      "voice": "v0212"
+                    }
+                  ]
+                }
+              ],
+              "art": "susu"
+            }
+          ]
+        },
+        {
+          "id": "cerita-5",
+          "title": "Di dekat padi",
+          "goal": "Memahami isi cerita melalui gambar.",
+          "prerequisite": "cerita-4",
+          "steps": [
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0224",
+              "target": "Ibu lihat padi. Itu batu. Budi bawa sapu.",
+              "target_voice": "v0252",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Ibu lihat padi.",
+                  "voice": "v0220",
+                  "words": [
+                    {
+                      "text": "Ibu",
+                      "voice": "v0212"
+                    },
+                    {
+                      "text": "lihat",
+                      "voice": "v0221"
+                    },
+                    {
+                      "text": "padi.",
+                      "voice": "v0123"
+                    }
+                  ]
+                },
+                {
+                  "text": "Itu batu.",
+                  "voice": "v0222",
+                  "words": [
+                    {
+                      "text": "Itu",
+                      "voice": "v0190"
+                    },
+                    {
+                      "text": "batu.",
+                      "voice": "v0170"
+                    }
+                  ]
+                },
+                {
+                  "text": "Budi bawa sapu.",
+                  "voice": "v0217",
+                  "words": [
+                    {
+                      "text": "Budi",
+                      "voice": "v0198"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "sapu.",
+                      "voice": "v0169"
+                    }
+                  ]
+                }
+              ],
+              "art": "padi"
+            },
+            {
+              "kind": "story",
+              "prompt": "Apa yang dilihat Ibu?",
+              "voice": "v0253",
+              "target": "padi",
+              "target_voice": "v0123",
+              "options": [
+                {
+                  "id": "padi",
+                  "label": "padi",
+                  "voice": "v0123",
+                  "art": "padi"
+                },
+                {
+                  "id": "roti",
+                  "label": "roti",
+                  "voice": "v0155",
+                  "art": "roti"
+                },
+                {
+                  "id": "buku",
+                  "label": "buku",
+                  "voice": "v0093",
+                  "art": "buku"
+                }
+              ],
+              "answer": "padi",
+              "hint": "Dengar ceritanya lagi. Cari gambar padi.",
+              "hint_voice": "v0254",
+              "lines": [
+                {
+                  "text": "Ibu lihat padi.",
+                  "voice": "v0220",
+                  "words": [
+                    {
+                      "text": "Ibu",
+                      "voice": "v0212"
+                    },
+                    {
+                      "text": "lihat",
+                      "voice": "v0221"
+                    },
+                    {
+                      "text": "padi.",
+                      "voice": "v0123"
+                    }
+                  ]
+                },
+                {
+                  "text": "Itu batu.",
+                  "voice": "v0222",
+                  "words": [
+                    {
+                      "text": "Itu",
+                      "voice": "v0190"
+                    },
+                    {
+                      "text": "batu.",
+                      "voice": "v0170"
+                    }
+                  ]
+                },
+                {
+                  "text": "Budi bawa sapu.",
+                  "voice": "v0217",
+                  "words": [
+                    {
+                      "text": "Budi",
+                      "voice": "v0198"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "sapu.",
+                      "voice": "v0169"
+                    }
+                  ]
+                }
+              ],
+              "art": "padi"
+            },
+            {
+              "kind": "story",
+              "prompt": "Apa yang dibawa Budi?",
+              "voice": "v0237",
+              "target": "sapu",
+              "target_voice": "v0169",
+              "options": [
+                {
+                  "id": "sapu",
+                  "label": "sapu",
+                  "voice": "v0169",
+                  "art": "sapu"
+                },
+                {
+                  "id": "bola",
+                  "label": "bola",
+                  "voice": "v0094",
+                  "art": "bola"
+                },
+                {
+                  "id": "pita",
+                  "label": "pita",
+                  "voice": "v0142",
+                  "art": "pita"
+                }
+              ],
+              "answer": "sapu",
+              "hint": "Dengar ceritanya lagi. Cari gambar sapu.",
+              "hint_voice": "v0255",
+              "lines": [
+                {
+                  "text": "Ibu lihat padi.",
+                  "voice": "v0220",
+                  "words": [
+                    {
+                      "text": "Ibu",
+                      "voice": "v0212"
+                    },
+                    {
+                      "text": "lihat",
+                      "voice": "v0221"
+                    },
+                    {
+                      "text": "padi.",
+                      "voice": "v0123"
+                    }
+                  ]
+                },
+                {
+                  "text": "Itu batu.",
+                  "voice": "v0222",
+                  "words": [
+                    {
+                      "text": "Itu",
+                      "voice": "v0190"
+                    },
+                    {
+                      "text": "batu.",
+                      "voice": "v0170"
+                    }
+                  ]
+                },
+                {
+                  "text": "Budi bawa sapu.",
+                  "voice": "v0217",
+                  "words": [
+                    {
+                      "text": "Budi",
+                      "voice": "v0198"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "sapu.",
+                      "voice": "v0169"
+                    }
+                  ]
+                }
+              ],
+              "art": "padi"
+            },
+            {
+              "kind": "story",
+              "prompt": "Benda apa yang disebut setelah padi?",
+              "voice": "v0256",
+              "target": "batu",
+              "target_voice": "v0170",
+              "options": [
+                {
+                  "id": "batu",
+                  "label": "batu",
+                  "voice": "v0170",
+                  "art": "batu"
+                },
+                {
+                  "id": "buku",
+                  "label": "buku",
+                  "voice": "v0093",
+                  "art": "buku"
+                },
+                {
+                  "id": "sepeda",
+                  "label": "sepeda",
+                  "voice": "v0124",
+                  "art": "sepeda"
+                }
+              ],
+              "answer": "batu",
+              "hint": "Dengar ceritanya lagi. Cari gambar batu.",
+              "hint_voice": "v0257",
+              "lines": [
+                {
+                  "text": "Ibu lihat padi.",
+                  "voice": "v0220",
+                  "words": [
+                    {
+                      "text": "Ibu",
+                      "voice": "v0212"
+                    },
+                    {
+                      "text": "lihat",
+                      "voice": "v0221"
+                    },
+                    {
+                      "text": "padi.",
+                      "voice": "v0123"
+                    }
+                  ]
+                },
+                {
+                  "text": "Itu batu.",
+                  "voice": "v0222",
+                  "words": [
+                    {
+                      "text": "Itu",
+                      "voice": "v0190"
+                    },
+                    {
+                      "text": "batu.",
+                      "voice": "v0170"
+                    }
+                  ]
+                },
+                {
+                  "text": "Budi bawa sapu.",
+                  "voice": "v0217",
+                  "words": [
+                    {
+                      "text": "Budi",
+                      "voice": "v0198"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "sapu.",
+                      "voice": "v0169"
+                    }
+                  ]
+                }
+              ],
+              "art": "padi"
+            }
+          ]
+        },
+        {
+          "id": "cerita-6",
+          "title": "Kawan di kampung",
+          "goal": "Memahami isi cerita melalui gambar.",
+          "prerequisite": "cerita-5",
+          "steps": [
+            {
+              "kind": "read",
+              "prompt": "Baca bersama Giga.",
+              "voice": "v0224",
+              "target": "Itu sapi. Budi bawa bola. Siti bawa topi. Ibu bawa roti.",
+              "target_voice": "v0258",
+              "options": [],
+              "answer": "",
+              "hint": "Sentuh kata untuk mendengar ulang.",
+              "hint_voice": "v0187",
+              "lines": [
+                {
+                  "text": "Itu sapi.",
+                  "voice": "v0192",
+                  "words": [
+                    {
+                      "text": "Itu",
+                      "voice": "v0190"
+                    },
+                    {
+                      "text": "sapi.",
+                      "voice": "v0110"
+                    }
+                  ]
+                },
+                {
+                  "text": "Budi bawa bola.",
+                  "voice": "v0202",
+                  "words": [
+                    {
+                      "text": "Budi",
+                      "voice": "v0198"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "bola.",
+                      "voice": "v0094"
+                    }
+                  ]
+                },
+                {
+                  "text": "Siti bawa topi.",
+                  "voice": "v0219",
+                  "words": [
+                    {
+                      "text": "Siti",
+                      "voice": "v0206"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "topi.",
+                      "voice": "v0095"
+                    }
+                  ]
+                },
+                {
+                  "text": "Ibu bawa roti.",
+                  "voice": "v0215",
+                  "words": [
+                    {
+                      "text": "Ibu",
+                      "voice": "v0212"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "roti.",
+                      "voice": "v0155"
+                    }
+                  ]
+                }
+              ],
+              "art": "sapi"
+            },
+            {
+              "kind": "story",
+              "prompt": "Hewan apa yang ada di cerita?",
+              "voice": "v0259",
+              "target": "sapi",
+              "target_voice": "v0110",
+              "options": [
+                {
+                  "id": "sapi",
+                  "label": "sapi",
+                  "voice": "v0110",
+                  "art": "sapi"
+                },
+                {
+                  "id": "ular",
+                  "label": "ular",
+                  "voice": "v0260",
+                  "art": "ular"
+                },
+                {
+                  "id": "ikan",
+                  "label": "ikan",
+                  "voice": "v0261",
+                  "art": "ikan"
+                }
+              ],
+              "answer": "sapi",
+              "hint": "Dengar ceritanya lagi. Cari gambar sapi.",
+              "hint_voice": "v0262",
+              "lines": [
+                {
+                  "text": "Itu sapi.",
+                  "voice": "v0192",
+                  "words": [
+                    {
+                      "text": "Itu",
+                      "voice": "v0190"
+                    },
+                    {
+                      "text": "sapi.",
+                      "voice": "v0110"
+                    }
+                  ]
+                },
+                {
+                  "text": "Budi bawa bola.",
+                  "voice": "v0202",
+                  "words": [
+                    {
+                      "text": "Budi",
+                      "voice": "v0198"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "bola.",
+                      "voice": "v0094"
+                    }
+                  ]
+                },
+                {
+                  "text": "Siti bawa topi.",
+                  "voice": "v0219",
+                  "words": [
+                    {
+                      "text": "Siti",
+                      "voice": "v0206"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "topi.",
+                      "voice": "v0095"
+                    }
+                  ]
+                },
+                {
+                  "text": "Ibu bawa roti.",
+                  "voice": "v0215",
+                  "words": [
+                    {
+                      "text": "Ibu",
+                      "voice": "v0212"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "roti.",
+                      "voice": "v0155"
+                    }
+                  ]
+                }
+              ],
+              "art": "sapi"
+            },
+            {
+              "kind": "story",
+              "prompt": "Apa yang dibawa Siti?",
+              "voice": "v0234",
+              "target": "topi",
+              "target_voice": "v0095",
+              "options": [
+                {
+                  "id": "topi",
+                  "label": "topi",
+                  "voice": "v0095",
+                  "art": "topi"
+                },
+                {
+                  "id": "batu",
+                  "label": "batu",
+                  "voice": "v0170",
+                  "art": "batu"
+                },
+                {
+                  "id": "roti",
+                  "label": "roti",
+                  "voice": "v0155",
+                  "art": "roti"
+                }
+              ],
+              "answer": "topi",
+              "hint": "Dengar ceritanya lagi. Cari gambar topi.",
+              "hint_voice": "v0235",
+              "lines": [
+                {
+                  "text": "Itu sapi.",
+                  "voice": "v0192",
+                  "words": [
+                    {
+                      "text": "Itu",
+                      "voice": "v0190"
+                    },
+                    {
+                      "text": "sapi.",
+                      "voice": "v0110"
+                    }
+                  ]
+                },
+                {
+                  "text": "Budi bawa bola.",
+                  "voice": "v0202",
+                  "words": [
+                    {
+                      "text": "Budi",
+                      "voice": "v0198"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "bola.",
+                      "voice": "v0094"
+                    }
+                  ]
+                },
+                {
+                  "text": "Siti bawa topi.",
+                  "voice": "v0219",
+                  "words": [
+                    {
+                      "text": "Siti",
+                      "voice": "v0206"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "topi.",
+                      "voice": "v0095"
+                    }
+                  ]
+                },
+                {
+                  "text": "Ibu bawa roti.",
+                  "voice": "v0215",
+                  "words": [
+                    {
+                      "text": "Ibu",
+                      "voice": "v0212"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "roti.",
+                      "voice": "v0155"
+                    }
+                  ]
+                }
+              ],
+              "art": "sapi"
+            },
+            {
+              "kind": "story",
+              "prompt": "Apa yang dibawa Ibu?",
+              "voice": "v0263",
+              "target": "roti",
+              "target_voice": "v0155",
+              "options": [
+                {
+                  "id": "roti",
+                  "label": "roti",
+                  "voice": "v0155",
+                  "art": "roti"
+                },
+                {
+                  "id": "bola",
+                  "label": "bola",
+                  "voice": "v0094",
+                  "art": "bola"
+                },
+                {
+                  "id": "topi",
+                  "label": "topi",
+                  "voice": "v0095",
+                  "art": "topi"
+                }
+              ],
+              "answer": "roti",
+              "hint": "Dengar ceritanya lagi. Cari gambar roti.",
+              "hint_voice": "v0251",
+              "lines": [
+                {
+                  "text": "Itu sapi.",
+                  "voice": "v0192",
+                  "words": [
+                    {
+                      "text": "Itu",
+                      "voice": "v0190"
+                    },
+                    {
+                      "text": "sapi.",
+                      "voice": "v0110"
+                    }
+                  ]
+                },
+                {
+                  "text": "Budi bawa bola.",
+                  "voice": "v0202",
+                  "words": [
+                    {
+                      "text": "Budi",
+                      "voice": "v0198"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "bola.",
+                      "voice": "v0094"
+                    }
+                  ]
+                },
+                {
+                  "text": "Siti bawa topi.",
+                  "voice": "v0219",
+                  "words": [
+                    {
+                      "text": "Siti",
+                      "voice": "v0206"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "topi.",
+                      "voice": "v0095"
+                    }
+                  ]
+                },
+                {
+                  "text": "Ibu bawa roti.",
+                  "voice": "v0215",
+                  "words": [
+                    {
+                      "text": "Ibu",
+                      "voice": "v0212"
+                    },
+                    {
+                      "text": "bawa",
+                      "voice": "v0203"
+                    },
+                    {
+                      "text": "roti.",
+                      "voice": "v0155"
+                    }
+                  ]
+                }
+              ],
+              "art": "sapi"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "common": {
+    "welcome": "halo_giga",
+    "retry": "v0265",
+    "correct": "v0266",
+    "finish": "v0267",
+    "break": "v0268"
+  },
+  "song": [
+    {
+      "start": 1.2,
+      "text": "Ba, bi, bu!",
+      "voice": "v0269"
+    },
+    {
+      "start": 6.0,
+      "text": "Giliranmu!",
+      "voice": "v0270"
+    },
+    {
+      "start": 10.799999999999999,
+      "text": "Bu-ku, buku!",
+      "voice": "v0271"
+    },
+    {
+      "start": 15.599999999999998,
+      "text": "Coba tirukan!",
+      "voice": "v0272"
+    },
+    {
+      "start": 20.4,
+      "text": "Sa, si, su!",
+      "voice": "v0273"
+    },
+    {
+      "start": 25.2,
+      "text": "Giliranmu!",
+      "voice": "v0270"
+    },
+    {
+      "start": 29.999999999999996,
+      "text": "Sa-pi, sapi!",
+      "voice": "v0274"
+    },
+    {
+      "start": 34.800000000000004,
+      "text": "Coba tirukan!",
+      "voice": "v0272"
+    },
+    {
+      "start": 39.6,
+      "text": "Ayo baca bersama!",
+      "voice": "v0275"
+    },
+    {
+      "start": 44.4,
+      "text": "Hebat, sampai jumpa!",
+      "voice": "v0276"
+    }
+  ]
+}
