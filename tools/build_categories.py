@@ -267,6 +267,8 @@ def extend_categories(catalog, voice, sound):
         assert len(scored) == QUESTION_COUNT, category["id"]
         number = 0
         for step in steps:
+            if identifier in {"suku2", "suku3"}:
+                step["art"] = step["target"]
             if step["kind"] != "guided":
                 number += 1
                 step["question_number"] = number

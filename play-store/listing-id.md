@@ -6,12 +6,12 @@ Abacagah: Belajar membaca anak
 
 ## Nama rilis
 
-1.0.2 · 600 Soal Bersama Giga
+1.0.3 · Rangkai Suku Kata
 
 ## Catatan rilis
 
 <id-ID>
-Giga menyapa dan menyemangati anak saat aplikasi dibuka. Ada 50 soal di setiap kategori Pilih Belajar, dari huruf hingga warna. Ketukan pada pilihan suku kata seperti bi kini memperdengarkan bunyi pilihan itu. Semua latihan bisa dimainkan offline.
+Di latihan rangkai kata, satu ketukan langsung memasang suku kata ke slot atas. Gambar mengikuti kata yang sedang dirangkai, seperti sepeda untuk se–pe–da. Ketuk atau seret suku kata untuk menyusun jawabannya. Semua latihan bisa dimainkan offline.
 </id-ID>
 
 ## Deskripsi singkat

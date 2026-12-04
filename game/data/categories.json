@@ -7299,7 +7299,7 @@
           {
             "kind": "train",
             "prompt": "Rangkai kata bola.",
-            "voice": "v0103",
+            "voice": "rangkai_ketuk",
             "target": "bola",
             "target_voice": "v0094",
             "options": [
@@ -7332,12 +7332,14 @@
             ],
             "feedback": "✓ bo + la = bola",
             "feedback_voice": "v0105",
-            "question_number": 1
+            "art": "bola",
+            "question_number": 1,
+            "stimulus": "v0094"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata buku.",
-            "voice": "v0098",
+            "voice": "rangkai_ketuk",
             "target": "buku",
             "target_voice": "v0093",
             "options": [
@@ -7370,12 +7372,14 @@
             ],
             "feedback": "✓ bu + ku = buku",
             "feedback_voice": "v0100",
-            "question_number": 2
+            "art": "buku",
+            "question_number": 2,
+            "stimulus": "v0093"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata sapi.",
-            "voice": "v0112",
+            "voice": "rangkai_ketuk",
             "target": "sapi",
             "target_voice": "v0110",
             "options": [
@@ -7408,12 +7412,14 @@
             ],
             "feedback": "✓ sa + pi = sapi",
             "feedback_voice": "v0114",
-            "question_number": 3
+            "art": "sapi",
+            "question_number": 3,
+            "stimulus": "v0110"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata buku.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "buku",
             "target_voice": "v0093",
             "options": [
@@ -7445,12 +7451,14 @@
               "v0051",
               "v0097"
             ],
-            "question_number": 4
+            "art": "buku",
+            "question_number": 4,
+            "feedback": "✓ bu + ku = buku"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata sapi.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "sapi",
             "target_voice": "v0110",
             "options": [
@@ -7482,12 +7490,14 @@
               "v0069",
               "v0058"
             ],
-            "question_number": 5
+            "art": "sapi",
+            "question_number": 5,
+            "feedback": "✓ sa + pi = sapi"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata topi.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "topi",
             "target_voice": "v0095",
             "options": [
@@ -7519,12 +7529,14 @@
               "v0115",
               "v0058"
             ],
-            "question_number": 6
+            "art": "topi",
+            "question_number": 6,
+            "feedback": "✓ to + pi = topi"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata padi.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "padi",
             "target_voice": "v0123",
             "options": [
@@ -7556,12 +7568,14 @@
               "v0057",
               "v0126"
             ],
-            "question_number": 7
+            "art": "padi",
+            "question_number": 7,
+            "feedback": "✓ pa + di = padi"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata roti.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "roti",
             "target_voice": "v0155",
             "options": [
@@ -7593,12 +7607,14 @@
               "v0160",
               "v0082"
             ],
-            "question_number": 8
+            "art": "roti",
+            "question_number": 8,
+            "feedback": "✓ ro + ti = roti"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata susu.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "susu",
             "target_voice": "v0154",
             "options": [
@@ -7625,12 +7641,14 @@
               "v0075",
               "v0075"
             ],
-            "question_number": 9
+            "art": "susu",
+            "question_number": 9,
+            "feedback": "✓ su + su = susu"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata kuda.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "kuda",
             "target_voice": "v0485",
             "options": [
@@ -7662,12 +7680,14 @@
               "v0097",
               "v0132"
             ],
-            "question_number": 10
+            "art": "kuda",
+            "question_number": 10,
+            "feedback": "✓ ku + da = kuda"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata ikan.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "ikan",
             "target_voice": "v0261",
             "options": [
@@ -7699,12 +7719,14 @@
               "bunyi_i",
               "v0486"
             ],
-            "question_number": 11
+            "art": "ikan",
+            "question_number": 11,
+            "feedback": "✓ i + kan = ikan"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata ular.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "ular",
             "target_voice": "v0260",
             "options": [
@@ -7736,12 +7758,14 @@
               "bunyi_u",
               "v0487"
             ],
-            "question_number": 12
+            "art": "ular",
+            "question_number": 12,
+            "feedback": "✓ u + lar = ular"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata apel.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "apel",
             "target_voice": "v0376",
             "options": [
@@ -7773,12 +7797,14 @@
               "bunyi_a",
               "v0488"
             ],
-            "question_number": 13
+            "art": "apel",
+            "question_number": 13,
+            "feedback": "✓ a + pel = apel"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata meja.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "meja",
             "target_voice": "v0489",
             "options": [
@@ -7810,12 +7836,14 @@
               "v0480",
               "v0461"
             ],
-            "question_number": 14
+            "art": "meja",
+            "question_number": 14,
+            "feedback": "✓ me + ja = meja"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata sapu.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "sapu",
             "target_voice": "v0169",
             "options": [
@@ -7847,12 +7875,14 @@
               "v0069",
               "v0063"
             ],
-            "question_number": 15
+            "art": "sapu",
+            "question_number": 15,
+            "feedback": "✓ sa + pu = sapu"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata batu.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "batu",
             "target_voice": "v0170",
             "options": [
@@ -7884,12 +7914,14 @@
               "v0045",
               "v0087"
             ],
-            "question_number": 16
+            "art": "batu",
+            "question_number": 16,
+            "feedback": "✓ ba + tu = batu"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata pita.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "pita",
             "target_voice": "v0142",
             "options": [
@@ -7921,12 +7953,14 @@
               "v0058",
               "v0081"
             ],
-            "question_number": 17
+            "art": "pita",
+            "question_number": 17,
+            "feedback": "✓ pi + ta = pita"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata bunga.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "bunga",
             "target_voice": "v0340",
             "options": [
@@ -7958,12 +7992,14 @@
               "v0051",
               "v0490"
             ],
-            "question_number": 18
+            "art": "bunga",
+            "question_number": 18,
+            "feedback": "✓ bu + nga = bunga"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata singa.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "singa",
             "target_voice": "v0342",
             "options": [
@@ -7995,12 +8031,14 @@
               "v0070",
               "v0490"
             ],
-            "question_number": 19
+            "art": "singa",
+            "question_number": 19,
+            "feedback": "✓ si + nga = singa"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata penyu.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "penyu",
             "target_voice": "v0346",
             "options": [
@@ -8032,12 +8070,14 @@
               "v0131",
               "v0491"
             ],
-            "question_number": 20
+            "art": "penyu",
+            "question_number": 20,
+            "feedback": "✓ pe + nyu = penyu"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata daun.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "daun",
             "target_voice": "v0493",
             "options": [
@@ -8069,12 +8109,14 @@
               "v0132",
               "v0492"
             ],
-            "question_number": 21
+            "art": "daun",
+            "question_number": 21,
+            "feedback": "✓ da + un = daun"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata bebek.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "bebek",
             "target_voice": "v0441",
             "options": [
@@ -8106,12 +8148,14 @@
               "v0475",
               "v0494"
             ],
-            "question_number": 22
+            "art": "bebek",
+            "question_number": 22,
+            "feedback": "✓ be + bek = bebek"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata mata.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "mata",
             "target_voice": "v0141",
             "options": [
@@ -8143,12 +8187,14 @@
               "v0033",
               "v0081"
             ],
-            "question_number": 23
+            "art": "mata",
+            "question_number": 23,
+            "feedback": "✓ ma + ta = mata"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata bulan.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "bulan",
             "target_voice": "v0497",
             "options": [
@@ -8180,12 +8226,14 @@
               "v0051",
               "v0495"
             ],
-            "question_number": 24
+            "art": "bulan",
+            "question_number": 24,
+            "feedback": "✓ bu + lan = bulan"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata hujan.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "hujan",
             "target_voice": "v0435",
             "options": [
@@ -8217,12 +8265,14 @@
               "v0496",
               "v0498"
             ],
-            "question_number": 25
+            "art": "hujan",
+            "question_number": 25,
+            "feedback": "✓ hu + jan = hujan"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata bibi.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "bibi",
             "target_voice": "v0499",
             "options": [
@@ -8249,12 +8299,14 @@
               "v0046",
               "v0046"
             ],
-            "question_number": 26
+            "art": "bibi",
+            "question_number": 26,
+            "feedback": "✓ bi + bi = bibi"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata gula.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "gula",
             "target_voice": "v0500",
             "options": [
@@ -8286,12 +8338,14 @@
               "v0470",
               "v0102"
             ],
-            "question_number": 27
+            "art": "gula",
+            "question_number": 27,
+            "feedback": "✓ gu + la = gula"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata duku.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "duku",
             "target_voice": "v0501",
             "options": [
@@ -8323,12 +8377,14 @@
               "v0307",
               "v0097"
             ],
-            "question_number": 28
+            "art": "duku",
+            "question_number": 28,
+            "feedback": "✓ du + ku = duku"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata jamur.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "jamur",
             "target_voice": "v0503",
             "options": [
@@ -8360,12 +8416,14 @@
               "v0461",
               "v0502"
             ],
-            "question_number": 29
+            "art": "jamur",
+            "question_number": 29,
+            "feedback": "✓ ja + mur = jamur"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata kapal.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "kapal",
             "target_voice": "v0314",
             "options": [
@@ -8397,12 +8455,14 @@
               "v0462",
               "v0504"
             ],
-            "question_number": 30
+            "art": "kapal",
+            "question_number": 30,
+            "feedback": "✓ ka + pal = kapal"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata pagar.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "pagar",
             "target_voice": "v0422",
             "options": [
@@ -8434,12 +8494,14 @@
               "v0057",
               "v0505"
             ],
-            "question_number": 31
+            "art": "pagar",
+            "question_number": 31,
+            "feedback": "✓ pa + gar = pagar"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata pasir.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "pasir",
             "target_voice": "v0431",
             "options": [
@@ -8471,12 +8533,14 @@
               "v0057",
               "v0506"
             ],
-            "question_number": 32
+            "art": "pasir",
+            "question_number": 32,
+            "feedback": "✓ pa + sir = pasir"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata kucing.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "kucing",
             "target_voice": "v0508",
             "options": [
@@ -8508,12 +8572,14 @@
               "v0097",
               "v0507"
             ],
-            "question_number": 33
+            "art": "kucing",
+            "question_number": 33,
+            "feedback": "✓ ku + cing = kucing"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata tikus.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "tikus",
             "target_voice": "v0510",
             "options": [
@@ -8545,7 +8611,9 @@
               "v0082",
               "v0509"
             ],
-            "question_number": 34
+            "art": "tikus",
+            "question_number": 34,
+            "feedback": "✓ ti + kus = tikus"
           },
           {
             "kind": "missing",
@@ -8571,6 +8639,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0094",
+            "art": "bola",
             "question_number": 35
           },
           {
@@ -8597,6 +8666,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0093",
+            "art": "buku",
             "question_number": 36
           },
           {
@@ -8623,6 +8693,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0110",
+            "art": "sapi",
             "question_number": 37
           },
           {
@@ -8649,6 +8720,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0095",
+            "art": "topi",
             "question_number": 38
           },
           {
@@ -8675,6 +8747,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0123",
+            "art": "padi",
             "question_number": 39
           },
           {
@@ -8701,6 +8774,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0155",
+            "art": "roti",
             "question_number": 40
           },
           {
@@ -8727,6 +8801,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0154",
+            "art": "susu",
             "question_number": 41
           },
           {
@@ -8753,6 +8828,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0485",
+            "art": "kuda",
             "question_number": 42
           },
           {
@@ -8779,6 +8855,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0261",
+            "art": "ikan",
             "question_number": 43
           },
           {
@@ -8805,6 +8882,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0260",
+            "art": "ular",
             "question_number": 44
           },
           {
@@ -8831,6 +8909,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0376",
+            "art": "apel",
             "question_number": 45
           },
           {
@@ -8857,6 +8936,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0489",
+            "art": "meja",
             "question_number": 46
           },
           {
@@ -8883,6 +8963,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0169",
+            "art": "sapu",
             "question_number": 47
           },
           {
@@ -8909,6 +8990,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0170",
+            "art": "batu",
             "question_number": 48
           },
           {
@@ -8935,6 +9017,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0142",
+            "art": "pita",
             "question_number": 49
           },
           {
@@ -8961,6 +9044,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0340",
+            "art": "bunga",
             "question_number": 50
           }
         ],
@@ -9088,7 +9172,7 @@
           {
             "kind": "train",
             "prompt": "Rangkai kata sepeda.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "sepeda",
             "target_voice": "v0124",
             "options": [
@@ -9127,12 +9211,14 @@
               "v0131",
               "v0132"
             ],
-            "question_number": 1
+            "art": "sepeda",
+            "question_number": 1,
+            "feedback": "✓ se + pe + da = sepeda"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata kelapa.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "kelapa",
             "target_voice": "v0333",
             "options": [
@@ -9171,12 +9257,14 @@
               "v0102",
               "v0057"
             ],
-            "question_number": 2
+            "art": "kelapa",
+            "question_number": 2,
+            "feedback": "✓ ke + la + pa = kelapa"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata lemari.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "lemari",
             "target_voice": "v0338",
             "options": [
@@ -9215,12 +9303,14 @@
               "v0033",
               "v0162"
             ],
-            "question_number": 3
+            "art": "lemari",
+            "question_number": 3,
+            "feedback": "✓ le + ma + ri = lemari"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata kelinci.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "kelinci",
             "target_voice": "v0514",
             "options": [
@@ -9259,12 +9349,14 @@
               "v0512",
               "v0513"
             ],
-            "question_number": 4
+            "art": "kelinci",
+            "question_number": 4,
+            "feedback": "✓ ke + lin + ci = kelinci"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata pepaya.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "pepaya",
             "target_voice": "v0516",
             "options": [
@@ -9303,12 +9395,14 @@
               "v0057",
               "v0515"
             ],
-            "question_number": 5
+            "art": "pepaya",
+            "question_number": 5,
+            "feedback": "✓ pe + pa + ya = pepaya"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata jerapah.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "jerapah",
             "target_voice": "v0518",
             "options": [
@@ -9347,12 +9441,14 @@
               "v0464",
               "v0517"
             ],
-            "question_number": 6
+            "art": "jerapah",
+            "question_number": 6,
+            "feedback": "✓ je + ra + pah = jerapah"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata binatang.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "binatang",
             "target_voice": "v0520",
             "options": [
@@ -9391,12 +9487,14 @@
               "v0463",
               "v0519"
             ],
-            "question_number": 7
+            "art": "binatang",
+            "question_number": 7,
+            "feedback": "✓ bi + na + tang = binatang"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata bahasa.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "bahasa",
             "target_voice": "v0523",
             "options": [
@@ -9435,12 +9533,14 @@
               "v0521",
               "v0069"
             ],
-            "question_number": 8
+            "art": "bahasa",
+            "question_number": 8,
+            "feedback": "✓ ba + ha + sa = bahasa"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata cerita.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "cerita",
             "target_voice": "v0525",
             "options": [
@@ -9479,12 +9579,14 @@
               "v0162",
               "v0081"
             ],
-            "question_number": 9
+            "art": "cerita",
+            "question_number": 9,
+            "feedback": "✓ ce + ri + ta = cerita"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata bendera.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "bendera",
             "target_voice": "v0527",
             "options": [
@@ -9523,12 +9625,14 @@
               "v0134",
               "v0464"
             ],
-            "question_number": 10
+            "art": "bendera",
+            "question_number": 10,
+            "feedback": "✓ ben + de + ra = bendera"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata mentega.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "mentega",
             "target_voice": "v0528",
             "options": [
@@ -9567,12 +9671,14 @@
               "v0483",
               "v0459"
             ],
-            "question_number": 11
+            "art": "mentega",
+            "question_number": 11,
+            "feedback": "✓ men + te + ga = mentega"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata biola.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "biola",
             "target_voice": "v0529",
             "options": [
@@ -9611,12 +9717,14 @@
               "bunyi_o",
               "v0102"
             ],
-            "question_number": 12
+            "art": "biola",
+            "question_number": 12,
+            "feedback": "✓ bi + o + la = biola"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata pelangi.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "pelangi",
             "target_voice": "v0531",
             "options": [
@@ -9655,12 +9763,14 @@
               "v0102",
               "v0530"
             ],
-            "question_number": 13
+            "art": "pelangi",
+            "question_number": 13,
+            "feedback": "✓ pe + la + ngi = pelangi"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata telaga.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "telaga",
             "target_voice": "v0532",
             "options": [
@@ -9699,12 +9809,14 @@
               "v0102",
               "v0459"
             ],
-            "question_number": 14
+            "art": "telaga",
+            "question_number": 14,
+            "feedback": "✓ te + la + ga = telaga"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata kemudi.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "kemudi",
             "target_voice": "v0533",
             "options": [
@@ -9743,12 +9855,14 @@
               "v0039",
               "v0126"
             ],
-            "question_number": 15
+            "art": "kemudi",
+            "question_number": 15,
+            "feedback": "✓ ke + mu + di = kemudi"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata sepatu.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "sepatu",
             "target_voice": "v0535",
             "options": [
@@ -9787,12 +9901,14 @@
               "v0057",
               "v0087"
             ],
-            "question_number": 16
+            "art": "sepatu",
+            "question_number": 16,
+            "feedback": "✓ se + pa + tu = sepatu"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata sekolah.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "sekolah",
             "target_voice": "v0537",
             "options": [
@@ -9831,12 +9947,14 @@
               "v0534",
               "v0536"
             ],
-            "question_number": 17
+            "art": "sekolah",
+            "question_number": 17,
+            "feedback": "✓ se + ko + lah = sekolah"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata selimut.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "selimut",
             "target_voice": "v0539",
             "options": [
@@ -9875,12 +9993,14 @@
               "v0468",
               "v0538"
             ],
-            "question_number": 18
+            "art": "selimut",
+            "question_number": 18,
+            "feedback": "✓ se + li + mut = selimut"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata celana.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "celana",
             "target_voice": "v0540",
             "options": [
@@ -9919,12 +10039,14 @@
               "v0102",
               "v0463"
             ],
-            "question_number": 19
+            "art": "celana",
+            "question_number": 19,
+            "feedback": "✓ ce + la + na = celana"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata kereta.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "kereta",
             "target_voice": "v0541",
             "options": [
@@ -9963,12 +10085,14 @@
               "v0482",
               "v0081"
             ],
-            "question_number": 20
+            "art": "kereta",
+            "question_number": 20,
+            "feedback": "✓ ke + re + ta = kereta"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata melati.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "melati",
             "target_voice": "v0542",
             "options": [
@@ -10007,12 +10131,14 @@
               "v0102",
               "v0082"
             ],
-            "question_number": 21
+            "art": "melati",
+            "question_number": 21,
+            "feedback": "✓ me + la + ti = melati"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata kelawar.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "kelawar",
             "target_voice": "v0544",
             "options": [
@@ -10051,12 +10177,14 @@
               "v0102",
               "v0543"
             ],
-            "question_number": 22
+            "art": "kelawar",
+            "question_number": 22,
+            "feedback": "✓ ke + la + war = kelawar"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata kenari.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "kenari",
             "target_voice": "v0545",
             "options": [
@@ -10095,12 +10223,14 @@
               "v0463",
               "v0162"
             ],
-            "question_number": 23
+            "art": "kenari",
+            "question_number": 23,
+            "feedback": "✓ ke + na + ri = kenari"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata ketupat.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "ketupat",
             "target_voice": "v0547",
             "options": [
@@ -10139,12 +10269,14 @@
               "v0087",
               "v0546"
             ],
-            "question_number": 24
+            "art": "ketupat",
+            "question_number": 24,
+            "feedback": "✓ ke + tu + pat = ketupat"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata kalimat.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "kalimat",
             "target_voice": "v0549",
             "options": [
@@ -10183,12 +10315,14 @@
               "v0468",
               "v0548"
             ],
-            "question_number": 25
+            "art": "kalimat",
+            "question_number": 25,
+            "feedback": "✓ ka + li + mat = kalimat"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata pedati.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "pedati",
             "target_voice": "v0550",
             "options": [
@@ -10227,12 +10361,14 @@
               "v0132",
               "v0082"
             ],
-            "question_number": 26
+            "art": "pedati",
+            "question_number": 26,
+            "feedback": "✓ pe + da + ti = pedati"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata pelita.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "pelita",
             "target_voice": "v0551",
             "options": [
@@ -10271,12 +10407,14 @@
               "v0468",
               "v0081"
             ],
-            "question_number": 27
+            "art": "pelita",
+            "question_number": 27,
+            "feedback": "✓ pe + li + ta = pelita"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata keripik.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "keripik",
             "target_voice": "v0553",
             "options": [
@@ -10315,12 +10453,14 @@
               "v0162",
               "v0552"
             ],
-            "question_number": 28
+            "art": "keripik",
+            "question_number": 28,
+            "feedback": "✓ ke + ri + pik = keripik"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata selada.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "selada",
             "target_voice": "v0555",
             "options": [
@@ -10359,12 +10499,14 @@
               "v0102",
               "v0132"
             ],
-            "question_number": 29
+            "art": "selada",
+            "question_number": 29,
+            "feedback": "✓ se + la + da = selada"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata jendela.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "jendela",
             "target_voice": "v0556",
             "options": [
@@ -10403,12 +10545,14 @@
               "v0134",
               "v0102"
             ],
-            "question_number": 30
+            "art": "jendela",
+            "question_number": 30,
+            "feedback": "✓ jen + de + la = jendela"
           },
           {
             "kind": "train",
             "prompt": "Rangkai kata gurita.",
-            "voice": "v0484",
+            "voice": "rangkai_ketuk",
             "target": "gurita",
             "target_voice": "v0557",
             "options": [
@@ -10447,7 +10591,9 @@
               "v0162",
               "v0081"
             ],
-            "question_number": 31
+            "art": "gurita",
+            "question_number": 31,
+            "feedback": "✓ gu + ri + ta = gurita"
           },
           {
             "kind": "missing",
@@ -10473,6 +10619,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0124",
+            "art": "sepeda",
             "question_number": 32
           },
           {
@@ -10499,6 +10646,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0333",
+            "art": "kelapa",
             "question_number": 33
           },
           {
@@ -10525,6 +10673,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0338",
+            "art": "lemari",
             "question_number": 34
           },
           {
@@ -10551,6 +10700,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0514",
+            "art": "kelinci",
             "question_number": 35
           },
           {
@@ -10577,6 +10727,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0516",
+            "art": "pepaya",
             "question_number": 36
           },
           {
@@ -10603,6 +10754,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0518",
+            "art": "jerapah",
             "question_number": 37
           },
           {
@@ -10629,6 +10781,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0520",
+            "art": "binatang",
             "question_number": 38
           },
           {
@@ -10655,6 +10808,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0523",
+            "art": "bahasa",
             "question_number": 39
           },
           {
@@ -10681,6 +10835,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0525",
+            "art": "cerita",
             "question_number": 40
           },
           {
@@ -10707,6 +10862,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0527",
+            "art": "bendera",
             "question_number": 41
           },
           {
@@ -10733,6 +10889,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0528",
+            "art": "mentega",
             "question_number": 42
           },
           {
@@ -10759,6 +10916,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0529",
+            "art": "biola",
             "question_number": 43
           },
           {
@@ -10785,6 +10943,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0531",
+            "art": "pelangi",
             "question_number": 44
           },
           {
@@ -10811,6 +10970,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0532",
+            "art": "telaga",
             "question_number": 45
           },
           {
@@ -10837,6 +10997,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0533",
+            "art": "kemudi",
             "question_number": 46
           },
           {
@@ -10863,6 +11024,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0535",
+            "art": "sepatu",
             "question_number": 47
           },
           {
@@ -10889,6 +11051,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0537",
+            "art": "sekolah",
             "question_number": 48
           },
           {
@@ -10915,6 +11078,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0539",
+            "art": "selimut",
             "question_number": 49
           },
           {
@@ -10941,6 +11105,7 @@
             "hint": "Yuk, dengarkan sekali lagi.",
             "hint_voice": "catalog_retry",
             "stimulus": "v0540",
+            "art": "celana",
             "question_number": 50
           }
         ],

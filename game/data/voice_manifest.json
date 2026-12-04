@@ -4111,6 +4111,13 @@
       "file": "res://assets/voice/giga_pembuka.ogg",
       "kind": "greeting",
       "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "rangkai_ketuk",
+      "text": "Ketuk suku kata sesuai urutan bunyinya.",
+      "file": "res://assets/voice/rangkai_ketuk.ogg",
+      "kind": "instruction",
+      "status": "perlu_uji_dengar_penutur_indonesia"
     }
   ]
 }

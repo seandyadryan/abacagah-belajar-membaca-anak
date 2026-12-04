@@ -41,6 +41,18 @@ func _run() -> void:
 	game.store.settings.music = false
 	game.store.settings.effects = false
 	game.store.settings.motion = false
+	if "--train-only" in OS.get_cmdline_user_args():
+		game._start_category(6)
+		game.step_index = 3
+		game.prepare_step()
+		game.open_screen("activity")
+		for option in game.options:
+			if option.label == "se":
+				game._place_part(option)
+				break
+		await _save("Abacagah-rangkai-sepeda")
+		get_tree().quit()
+		return
 	if "--catalog-only" in OS.get_cmdline_user_args():
 		game._open_catalog(false)
 		await _save("01-pilih-belajar-awal")
@@ -57,11 +69,9 @@ func _run() -> void:
 	await _save("03b-listen-correct")
 	_show(12)
 	await _save("04-train")
-	game._select_part(game.options[0])
-	game._place_part()
+	game._place_part(game.options[0])
 	await _save("04b-train-first")
-	game._select_part(game.options[1])
-	game._place_part()
+	game._place_part(game.options[1])
 	await _save("04c-train-correct")
 	_show(12, 4)
 	await _save("05-match")

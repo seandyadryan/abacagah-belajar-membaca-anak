@@ -1858,7 +1858,7 @@
             {
               "kind": "train",
               "prompt": "Rangkai kata buku.",
-              "voice": "v0098",
+              "voice": "rangkai_ketuk",
               "target": "buku",
               "target_voice": "v0093",
               "options": [
@@ -1890,12 +1890,13 @@
                 "v0097"
               ],
               "feedback": "✓ bu + ku = buku",
-              "feedback_voice": "v0100"
+              "feedback_voice": "v0100",
+              "stimulus": "v0093"
             },
             {
               "kind": "train",
               "prompt": "Rangkai kata bola.",
-              "voice": "v0103",
+              "voice": "rangkai_ketuk",
               "target": "bola",
               "target_voice": "v0094",
               "options": [
@@ -1927,7 +1928,8 @@
                 "v0102"
               ],
               "feedback": "✓ bo + la = bola",
-              "feedback_voice": "v0105"
+              "feedback_voice": "v0105",
+              "stimulus": "v0094"
             },
             {
               "kind": "missing",
@@ -2029,7 +2031,7 @@
             {
               "kind": "train",
               "prompt": "Rangkai kata sapi.",
-              "voice": "v0112",
+              "voice": "rangkai_ketuk",
               "target": "sapi",
               "target_voice": "v0110",
               "options": [
@@ -2061,12 +2063,13 @@
                 "v0058"
               ],
               "feedback": "✓ sa + pi = sapi",
-              "feedback_voice": "v0114"
+              "feedback_voice": "v0114",
+              "stimulus": "v0110"
             },
             {
               "kind": "train",
               "prompt": "Rangkai kata topi.",
-              "voice": "v0116",
+              "voice": "rangkai_ketuk",
               "target": "topi",
               "target_voice": "v0095",
               "options": [
@@ -2098,7 +2101,8 @@
                 "v0058"
               ],
               "feedback": "✓ to + pi = topi",
-              "feedback_voice": "v0118"
+              "feedback_voice": "v0118",
+              "stimulus": "v0095"
             },
             {
               "kind": "missing",
@@ -2200,7 +2204,7 @@
             {
               "kind": "train",
               "prompt": "Rangkai kata padi.",
-              "voice": "v0127",
+              "voice": "rangkai_ketuk",
               "target": "padi",
               "target_voice": "v0123",
               "options": [
@@ -2232,12 +2236,13 @@
                 "v0126"
               ],
               "feedback": "✓ pa + di = padi",
-              "feedback_voice": "v0129"
+              "feedback_voice": "v0129",
+              "stimulus": "v0123"
             },
             {
               "kind": "train",
               "prompt": "Rangkai kata sepeda.",
-              "voice": "v0133",
+              "voice": "rangkai_ketuk",
               "target": "sepeda",
               "target_voice": "v0124",
               "options": [
@@ -2276,7 +2281,8 @@
                 "v0132"
               ],
               "feedback": "✓ se + pe + da = sepeda",
-              "feedback_voice": "v0136"
+              "feedback_voice": "v0136",
+              "stimulus": "v0124"
             },
             {
               "kind": "missing",
@@ -2378,7 +2384,7 @@
             {
               "kind": "train",
               "prompt": "Rangkai kata mata.",
-              "voice": "v0144",
+              "voice": "rangkai_ketuk",
               "target": "mata",
               "target_voice": "v0141",
               "options": [
@@ -2410,12 +2416,13 @@
                 "v0081"
               ],
               "feedback": "✓ ma + ta = mata",
-              "feedback_voice": "v0146"
+              "feedback_voice": "v0146",
+              "stimulus": "v0141"
             },
             {
               "kind": "train",
               "prompt": "Rangkai kata pita.",
-              "voice": "v0147",
+              "voice": "rangkai_ketuk",
               "target": "pita",
               "target_voice": "v0142",
               "options": [
@@ -2447,7 +2454,8 @@
                 "v0081"
               ],
               "feedback": "✓ pi + ta = pita",
-              "feedback_voice": "v0149"
+              "feedback_voice": "v0149",
+              "stimulus": "v0142"
             },
             {
               "kind": "missing",
@@ -2549,7 +2557,7 @@
             {
               "kind": "train",
               "prompt": "Rangkai kata susu.",
-              "voice": "v0157",
+              "voice": "rangkai_ketuk",
               "target": "susu",
               "target_voice": "v0154",
               "options": [
@@ -2576,12 +2584,13 @@
                 "v0075"
               ],
               "feedback": "✓ su + su = susu",
-              "feedback_voice": "v0159"
+              "feedback_voice": "v0159",
+              "stimulus": "v0154"
             },
             {
               "kind": "train",
               "prompt": "Rangkai kata roti.",
-              "voice": "v0161",
+              "voice": "rangkai_ketuk",
               "target": "roti",
               "target_voice": "v0155",
               "options": [
@@ -2613,7 +2622,8 @@
                 "v0082"
               ],
               "feedback": "✓ ro + ti = roti",
-              "feedback_voice": "v0164"
+              "feedback_voice": "v0164",
+              "stimulus": "v0155"
             },
             {
               "kind": "missing",
@@ -2715,7 +2725,7 @@
             {
               "kind": "train",
               "prompt": "Rangkai kata sapu.",
-              "voice": "v0172",
+              "voice": "rangkai_ketuk",
               "target": "sapu",
               "target_voice": "v0169",
               "options": [
@@ -2747,12 +2757,13 @@
                 "v0063"
               ],
               "feedback": "✓ sa + pu = sapu",
-              "feedback_voice": "v0174"
+              "feedback_voice": "v0174",
+              "stimulus": "v0169"
             },
             {
               "kind": "train",
               "prompt": "Rangkai kata batu.",
-              "voice": "v0175",
+              "voice": "rangkai_ketuk",
               "target": "batu",
               "target_voice": "v0170",
               "options": [
@@ -2784,7 +2795,8 @@
                 "v0087"
               ],
               "feedback": "✓ ba + tu = batu",
-              "feedback_voice": "v0177"
+              "feedback_voice": "v0177",
+              "stimulus": "v0170"
             },
             {
               "kind": "missing",

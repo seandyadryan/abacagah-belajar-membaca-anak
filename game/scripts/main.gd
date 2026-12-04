@@ -31,10 +31,12 @@ var attempt_mistakes := 0
 var options: Array = []
 var alternate: Dictionary = {}
 var phrase_parts: Array = []
-var selected_part := ""
-var drag_part := ""
+var drag_option: Dictionary = {}
 var drag_origin := Vector2.ZERO
-var train_destination: Button
+var train_destination: Control
+var train_wagons: Dictionary = {}
+var train_touch_index := -1
+var train_touch_dragged := false
 var word_nodes: Array[Button] = []
 var mascot: TextureRect
 var mascot_tween: Tween
@@ -161,15 +163,59 @@ func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("ui_cancel") and not event.is_echo():
 		_go_back()
 		get_viewport().set_input_as_handled()
-	if drag_part.is_empty():
+		return
+	if not is_instance_valid(train_destination):
+		return
+	if event is InputEventScreenTouch:
+		_train_touch(event)
+		return
+	if event is InputEventScreenDrag and event.index == train_touch_index:
+		train_touch_dragged = train_touch_dragged or drag_origin.distance_to(event.position) > 18
+		get_viewport().set_input_as_handled()
+		return
+	if event is InputEventMouse and event.device == InputEvent.DEVICE_ID_EMULATION:
+		if train_touch_index != -1 or not _train_option_at(event.position).is_empty() or train_destination.get_global_rect().has_point(event.position):
+			get_viewport().set_input_as_handled()
+			return
+	if drag_option.is_empty():
 		return
 	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and not event.pressed:
-		var drop: String = drag_part
-		drag_part = ""
-		if is_instance_valid(train_destination) and train_destination.get_global_rect().has_point(get_global_mouse_position()) and drag_origin.distance_to(get_global_mouse_position()) > 18:
-			selected_part = drop
-			_place_part()
+		var drop := drag_option
+		drag_option = {}
+		var release: Vector2 = event.position
+		if not event.canceled and is_instance_valid(train_destination) and train_destination.get_global_rect().has_point(release) and drag_origin.distance_to(release) > 18:
 			get_viewport().set_input_as_handled()
+			_place_part(drop)
+
+
+func _train_option_at(point: Vector2) -> Dictionary:
+	for wagon in train_wagons:
+		if not wagon.disabled and wagon.get_global_rect().has_point(point):
+			return train_wagons[wagon]
+	return {}
+
+
+func _train_touch(event: InputEventScreenTouch) -> void:
+	if event.pressed:
+		var option := _train_option_at(event.position)
+		if train_touch_index == -1 and not block_input and not option.is_empty():
+			train_touch_index = event.index
+			train_touch_dragged = false
+			drag_option = option
+			drag_origin = event.position
+			get_viewport().set_input_as_handled()
+	elif event.index == train_touch_index:
+		var option := drag_option
+		drag_option = {}
+		train_touch_index = -1
+		get_viewport().set_input_as_handled()
+		if event.canceled or option.is_empty():
+			return
+		var moved := train_touch_dragged or drag_origin.distance_to(event.position) > 18
+		var tapped := not moved and _train_option_at(event.position) == option
+		var dropped := moved and train_destination.get_global_rect().has_point(event.position)
+		if tapped or dropped:
+			_place_part(option)
 
 
 func _go_back() -> void:
@@ -185,7 +231,8 @@ func _go_back() -> void:
 
 func open_screen(page: String) -> void:
 	audio.stop_voice()
-	drag_part = ""
+	drag_option = {}
+	train_touch_index = -1
 	block_input = false
 	if screen == "song" and page != "song":
 		_stop_song()
@@ -215,6 +262,7 @@ func render() -> void:
 	mascot = null
 	word_nodes.clear()
 	train_destination = null
+	train_wagons.clear()
 	match screen:
 		"loading": _loading_view()
 		"home": _home()
@@ -513,8 +561,8 @@ func _reset_options() -> void:
 	if not is_demo:
 		options.shuffle()
 	phrase_parts.clear()
-	selected_part = ""
-	drag_part = ""
+	drag_option = {}
+	train_touch_index = -1
 
 
 func _pose(id: String, animate := false) -> void:
@@ -753,56 +801,59 @@ func _draw_options(data: Dictionary, rect: Rect2) -> void:
 
 func _train(data: Dictionary, rect: Rect2) -> void:
 	var parts: Array = data.get("parts", [])
-	var target := Rect2(rect.position.x, rect.position.y, rect.size.x, minf(rect.size.y * 0.37, 106))
-	var remaining := parts.size() - phrase_parts.size()
-	var assembled := "  +  ".join(phrase_parts)
-	if remaining > 0:
-		if not assembled.is_empty():
-			assembled += "  +  "
-		assembled += "  +  ".join(Array(["___", "___", "___"]).slice(0, remaining))
-	train_destination = action(stage, assembled, target, _place_part, GREEN, 34)
-	var wagon := minf(114, target.size.x * 0.18)
-	image(train_destination, "gerbong", Rect2(12, 7, wagon, target.size.y - 14))
-	image(train_destination, "gerbong", Rect2(target.size.x - wagon - 12, 7, wagon, target.size.y - 14))
-	var slot := Rect2(rect.position.x, target.end.y + 14, rect.size.x, rect.end.y - target.end.y - 23)
+	if parts.is_empty():
+		return
+	var board := rect
+	var artwork := str(data.get("art", ""))
+	if not artwork.is_empty():
+		var picture_width := rect.size.x * 0.24
+		var picture := Rect2(rect.end.x - picture_width, rect.position.y, picture_width, rect.size.y - 10)
+		panel(stage, picture, CREAM, 28)
+		image(stage, artwork, picture.grow(-10))
+		board.size.x -= picture_width + 14
+	var target := Rect2(board.position, Vector2(board.size.x, minf(board.size.y * 0.37, 106)))
+	train_destination = panel(stage, target, GREEN, 22)
+	var slot_gap := 9.0
+	var slot_width := (target.size.x - 20 - slot_gap * (parts.size() - 1)) / parts.size()
+	for index in range(parts.size()):
+		var placed := index < phrase_parts.size()
+		var tile := Rect2(10 + index * (slot_width + slot_gap), 9, slot_width, target.size.y - 18)
+		panel(train_destination, tile, DEEP_GREEN if placed else PAPER, 16,
+			DEEP_GREEN if index == phrase_parts.size() else Color.TRANSPARENT, 2)
+		words(train_destination, str(phrase_parts[index]) if placed else "___", tile, 35,
+			WHITE if placed else MUTED, true, HORIZONTAL_ALIGNMENT_CENTER)
+	var slot := Rect2(board.position.x, target.end.y + 14, board.size.x, board.end.y - target.end.y - 23)
 	var gap := 12.0
 	var w := (slot.size.x - gap * (options.size() - 1)) / maxf(1, options.size())
 	for i in range(options.size()):
 		var option: Dictionary = options[i]
-		var card := learner_button(stage, str(option.label), "", Rect2(slot.position.x + i * (w + gap), slot.position.y, w, slot.size.y),
-			GOLD if str(option.label) == selected_part else LILAC, _select_part.bind(option))
-		card.gui_input.connect(_start_drag.bind(str(option.label)))
+		var label := str(option.label)
+		var measured := heavy.get_string_size(label, HORIZONTAL_ALIGNMENT_LEFT, -1, 64).x
+		var font_size := clampi(floori((w - 18.0) * 64.0 / maxf(measured, 1.0)), 20, 64)
+		var card := action(stage, label, Rect2(slot.position.x + i * (w + gap), slot.position.y, w, slot.size.y),
+			_place_part.bind(option), LILAC, font_size, INK, result == "correct")
+		card.set_meta("label", label)
+		train_wagons[card] = option
+		card.gui_input.connect(_start_drag.bind(option, card))
 
 
-func _start_drag(event: InputEvent, part: String) -> void:
+func _start_drag(event: InputEvent, option: Dictionary, card: Button) -> void:
 	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
 		if result != "correct" and not block_input:
-			drag_part = part
-			drag_origin = get_global_mouse_position()
+			drag_option = option
+			drag_origin = card.get_global_transform_with_canvas() * event.position
 
 
-func _select_part(option: Dictionary) -> void:
-	if result == "correct" or block_input:
-		return
-	result = ""
-	selected_part = str(option.label)
-	audio.effect("tap")
-	audio.speak([option.get("voice", "")])
-	_pose("giga_show", true)
-	render()
-
-
-func _place_part() -> void:
-	if selected_part.is_empty() or result == "correct" or block_input:
+func _place_part(option: Dictionary) -> void:
+	if screen != "activity" or result == "correct" or block_input:
 		return
 	var data := current_step()
 	var parts: Array = data.parts
-	var addition := selected_part
-	selected_part = ""
+	var addition := str(option.label)
 	if phrase_parts.size() >= parts.size():
 		return
 	if addition != str(parts[phrase_parts.size()]):
-		_wrong(addition)
+		_wrong(addition, str(option.get("voice", "")))
 		return
 	phrase_parts.append(addition)
 	audio.effect("connect")
@@ -894,7 +945,7 @@ func _wrong(id: String, choice_voice := "") -> void:
 	mascot_pose = "giga_show" if tries >= 2 else "giga_think"
 	render()
 	_pose(mascot_pose, true)
-	if tries >= 2 and alternate.is_empty():
+	if tries >= 2 and alternate.is_empty() and not (category_index >= 0 and item.kind == "train"):
 		block_input = true
 		var lesson_before := lesson_index
 		var step_before := step_index

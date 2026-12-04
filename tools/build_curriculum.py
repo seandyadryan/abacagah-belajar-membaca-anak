@@ -263,6 +263,14 @@ extend_categories(categories, voice, sound)
 CLIPS[sound("bi")]["synthesis_text"] = "Bi!"
 common["opening"] = voice("Hai, aku Giga! Kita belajar satu bunyi dulu. Kalau belum bisa, kita coba lagi bersama.",
                           "greeting", nickname="giga_pembuka")
+assemble = voice("Ketuk suku kata sesuai urutan bunyinya.", nickname="rangkai_ketuk")
+for chapter in [*(lesson for world in WORLDS for lesson in world["lessons"]),
+                *(category["lesson"] for category in categories["categories"])]:
+    for step in chapter["steps"]:
+        if step["kind"] == "train":
+            step["voice"] = assemble
+            step["stimulus"] = step["target_voice"]
+            step["feedback"] = f"✓ {' + '.join(step['parts'])} = {step['target']}"
 (ROOT / "data").mkdir(parents=True, exist_ok=True)
 for filename, data in (
     ("curriculum.json", dict(schema=1, worlds=WORLDS, common=common, song=song)),

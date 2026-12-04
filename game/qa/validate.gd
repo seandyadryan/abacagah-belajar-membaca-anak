@@ -151,9 +151,8 @@ func _run() -> void:
 	for part in train_step.parts:
 		for option in game.options:
 			if option.label == part:
-				game._select_part(option)
+				game._place_part(option)
 				break
-		game._place_part()
 	check(game.result == "correct", "Gerbong tidak bisa dirakit dengan ketukan")
 	for exercise_index in [2, 4]:
 		game.step_index = exercise_index
@@ -231,6 +230,67 @@ func _touch_button(down: bool, at: Vector2) -> InputEventScreenTouch:
 	return event
 
 
+func _wagon_position(game, label: String) -> Vector2:
+	for child in game.stage.get_children():
+		if child is Button and child.get_meta("label", "") == label:
+			return child.get_global_rect().get_center()
+	check(false, "Tombol suku kata hilang: " + label)
+	return Vector2.ZERO
+
+
+func _tap_wagon(game, label: String) -> void:
+	var point := _wagon_position(game, label)
+	root.push_input(_mouse_button(true, point), true)
+	root.push_input(_mouse_button(false, point), true)
+
+
+func _touch_wagon(game, label: String) -> void:
+	var point := _wagon_position(game, label)
+	var emulated_press := _mouse_button(true, point)
+	emulated_press.device = InputEvent.DEVICE_ID_EMULATION
+	root.push_input(emulated_press, true)
+	root.push_input(_touch_button(true, point), true)
+	root.push_input(_touch_button(false, point), true)
+	var emulated_release := _mouse_button(false, point)
+	emulated_release.device = InputEvent.DEVICE_ID_EMULATION
+	root.push_input(emulated_release, true)
+
+
+func _check_train_taps(game) -> void:
+	game._start_category(5)
+	game.step_index = 1
+	game.prepare_step()
+	game.open_screen("activity")
+	_touch_wagon(game, "bo")
+	check(game.phrase_parts == ["bo"], "Ketukan pertama tidak langsung masuk ke slot")
+	_tap_wagon(game, "bu")
+	check(game.result == "retry" and game.phrase_parts == ["bo"], "Pilihan keliru mengubah suku kata yang benar")
+	_tap_wagon(game, "la")
+	check(game.result == "correct" and game.phrase_parts == ["bo", "la"], "Dua ketukan tidak merangkai bola")
+
+	game._start_category(6)
+	game.step_index = 3
+	game.prepare_step()
+	game.open_screen("activity")
+	var bicycle := false
+	for child in game.stage.get_children():
+		if child is TextureRect and child.texture and child.texture.resource_path == "res://assets/art/sepeda.svg":
+			bicycle = true
+	check(bicycle, "Latihan sepeda tidak menampilkan ilustrasi sepeda")
+	_tap_wagon(game, "se")
+	var wagon := _wagon_position(game, "pe")
+	var destination: Vector2 = game.train_destination.get_global_rect().get_center()
+	root.push_input(_mouse_button(true, wagon), true)
+	var motion := InputEventMouseMotion.new()
+	motion.position = destination
+	motion.button_mask = MOUSE_BUTTON_MASK_LEFT
+	root.push_input(motion, true)
+	root.push_input(_mouse_button(false, destination), true)
+	check(game.phrase_parts == ["se", "pe"], "Seret ke papan memasang suku kata lebih atau kurang dari sekali")
+	_tap_wagon(game, "da")
+	check(game.result == "correct" and game.phrase_parts == ["se", "pe", "da"], "Latihan tidak merangkai sepeda")
+
+
 func _test_catalog(game) -> void:
 	var expected := ["huruf", "vokal", "konsonan", "akhir", "suku1", "suku2",
 		"suku3", "ngny", "hewan", "sayur", "buah", "warna"]
@@ -243,6 +303,8 @@ func _test_catalog(game) -> void:
 		var scored := 0
 		for step in entry.lesson.steps:
 			_validate_steps(game, entry.lesson.id, step)
+			if entry.id in ["suku2", "suku3"]:
+				check(step.get("art") == step.target, "Ilustrasi suku kata tidak mengikuti kata sasaran")
 			if step.kind != "guided":
 				scored += 1
 				check(int(step.question_number) == scored, "Nomor soal tidak berurutan")
@@ -329,6 +391,7 @@ func _test_catalog(game) -> void:
 	check(game.audio.voice_revision > old_revision and game.audio.queue.size() == 1,
 		"Ketukan cepat tidak membatalkan antrean lama")
 	game._set_setting("voice", false)
+	_check_train_taps(game)
 	for index in range(game.categories.size()):
 		game._start_category(index)
 		check(game.screen == "activity", "Kategori tidak terbuka")
@@ -340,9 +403,8 @@ func _test_catalog(game) -> void:
 				for part in active.parts:
 					for option in game.options:
 						if option.label == part:
-							game._select_part(option)
+							game._place_part(option)
 							break
-					game._place_part()
 			else:
 				game._choose(str(active.answer))
 			if game.result != "correct":

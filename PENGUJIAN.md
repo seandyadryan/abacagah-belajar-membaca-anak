@@ -59,3 +59,11 @@ Empat klip sampel dibuat sebelum paket lengkap. Semua klip bisa dibuka sebagai s
 - Uji layar pembuka memeriksa keadaan pemuatan, sapaan lokal Giga, tombol **Ayo mulai**, dan penghentian sapaan saat beralih ke beranda. Tangkapan layar pembuka diambil dari Godot Compatibility pada resolusi 1280 × 720.
 - APK versi 1.0.2 (kode 3) mencantumkan label `Abacagah : Belajar membaca anak`. Tanda tangan APK dan AAB serta struktur AAB lulus verifikasi. Skrip utama pada kedua paket identik dan kedua paket memuat 600 soal serta 585 klip lokal.
 - Android 16 menerima pemasangan APK. Uji sentuhan Android terhenti setelah emulator melaporkan beberapa proses sistem tidak merespons. Uji pemutaran dan interaksi 1.0.2 diverifikasi di Godot.
+
+## Pembaruan 1.0.3 · 4 Desember 2026
+
+- Uji Godot mengirim ketukan layar sentuh beserta event mouse hasil emulasi untuk mengisi slot **bo** tepat sekali. Uji juga memeriksa bahwa pilihan salah tidak memindahkan **bo**, lalu ketukan **la** menyelesaikan **bola**.
+- Uji berikutnya mengetuk **se**, menyeret **pe** ke papan atas, dan mengetuk **da** untuk menyelesaikan **sepeda**. Layar memuat tekstur sepeda dari aset yang sesuai.
+- Sebanyak 104 kegiatan di kategori 2 dan 3 Suku Kata memakai ilustrasi sesuai kata sasaran, dengan 63 gambar berbeda termasuk 38 ilustrasi baru. Semua 613 kegiatan kategori dan 139 aktivitas Kampung Kata lulus uji bersama 586 klip.
+- Tanda tangan APK dan AAB 1.0.3 (kode 4) serta struktur AAB lulus verifikasi. Kedua paket memuat 63 ilustrasi sasaran, petunjuk lokal baru, dan skrip utama yang identik.
+- APK dipasang pada emulator Android 15. Dalam mode pesawat dengan Wi-Fi mati, ketukan pada **se**, **pe**, dan **da** mengisi slot atas satu per satu. Layar menampilkan gambar sepeda dan progres tersimpan ke soal berikutnya.
