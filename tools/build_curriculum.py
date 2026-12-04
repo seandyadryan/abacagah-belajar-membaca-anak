@@ -2,7 +2,7 @@
 from pathlib import Path
 import json
 import re
-from build_categories import make_categories
+from build_categories import extend_categories, make_categories
 
 ROOT = Path(__file__).resolve().parents[1] / "game"
 CLIPS = {}
@@ -74,6 +74,8 @@ def listen(target, distractors, context="", art="", fallback=None, first=False):
     result = ask("listen", shown, spoken, target, map(item, (target, *distractors)), target, hint, art=art)
     result["stimulus"] = sound(target)
     result["feedback"] = f"✓ Betul! Kamu menemukan {target}."
+    if re.fullmatch(r"[bcdfghjklmnpqrstvwxyz][aiueo]", target):
+        result["speak_choice"] = True
     if fallback:
         result["retry"] = fallback
     return result
@@ -257,6 +259,10 @@ voice("buku", "sample", nickname="sampel_buku")
 voice("Ini buku.", "sample", nickname="sampel_ini_buku")
 voice("Dari bunyi pertama sampai cerita pendek. Ayo belajar membaca bersama Giga!", "video", nickname="narasi_video")
 categories = make_categories(voice, sound, listen, train)
+extend_categories(categories, voice, sound)
+CLIPS[sound("bi")]["synthesis_text"] = "Bi!"
+common["opening"] = voice("Hai, aku Giga! Kita belajar satu bunyi dulu. Kalau belum bisa, kita coba lagi bersama.",
+                          "greeting", nickname="giga_pembuka")
 (ROOT / "data").mkdir(parents=True, exist_ok=True)
 for filename, data in (
     ("curriculum.json", dict(schema=1, worlds=WORLDS, common=common, song=song)),

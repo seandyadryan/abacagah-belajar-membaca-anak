@@ -56,8 +56,10 @@ func _validate_steps(game, chapter_id: String, step: Dictionary) -> void:
 
 
 func _run() -> void:
+	await _test_intro()
 	var game = Main.instantiate()
 	game.store.path = "user://abacagah-qa-%s.json" % Time.get_ticks_usec()
+	game.skip_intro = true
 	root.add_child(game)
 	await process_frame
 	game.audio.stop_all()
@@ -190,6 +192,30 @@ func _run() -> void:
 	quit(0 if failures.is_empty() else 1)
 
 
+func _test_intro() -> void:
+	var intro = Main.instantiate()
+	intro.store.path = "user://abacagah-intro-qa-%s.json" % Time.get_ticks_usec()
+	root.add_child(intro)
+	check(intro.screen == "loading" and intro.intro_progress.value < 100, "Pembuka belum tampil sebelum pemuatan")
+	for frame in range(12):
+		if intro.intro_ready:
+			break
+		await process_frame
+	check(intro.intro_ready and intro.intro_progress.value == 100, "Pembuka tidak menyelesaikan pemuatan")
+	check(intro.audio.queue == ["giga_pembuka"] and intro.audio.narrator.playing, "Narasi pembuka Giga tidak diputar")
+	var begin: Button
+	for child in intro.stage.get_children():
+		if child is Button and child.text.contains("Ayo mulai"):
+			begin = child
+			break
+	check(begin != null, "Tombol Ayo mulai pembuka hilang")
+	if begin:
+		begin.pressed.emit()
+	check(intro.screen == "home" and not intro.audio.narrator.playing, "Pembuka tidak berhenti saat masuk beranda")
+	intro.queue_free()
+	await process_frame
+
+
 func _mouse_button(down: bool, at: Vector2) -> InputEventMouseButton:
 	var event := InputEventMouseButton.new()
 	event.button_index = MOUSE_BUTTON_LEFT
@@ -214,9 +240,14 @@ func _test_catalog(game) -> void:
 		check_voice(game, entry.voice, entry.id)
 		for identifier in entry.art:
 			check(game.texture(identifier) != null, "Ilustrasi katalog hilang: " + identifier)
+		var scored := 0
 		for step in entry.lesson.steps:
 			_validate_steps(game, entry.lesson.id, step)
+			if step.kind != "guided":
+				scored += 1
+				check(int(step.question_number) == scored, "Nomor soal tidak berurutan")
 			number += 1
+		check(scored == 50 and int(entry.lesson.question_count) == scored, "Kategori tidak punya 50 soal: " + str(entry.id))
 	game.store.profiles = [game.store.new_profile(0), game.store.new_profile(1)]
 	game.store.active = 0
 	game.open_screen("home")
@@ -278,6 +309,15 @@ func _test_catalog(game) -> void:
 	check(restored.profile().favorites.has("huruf") and int(restored.profile().category_steps.warna) == 1
 		and int(restored.profile().catalog_scroll) > 400, "Favorit, progres kategori, atau posisi gagal dipulihkan")
 	check(restored.profiles[1].favorites.is_empty(), "Favorit bocor ke profil lain")
+	game._start_category(4)
+	game.word_nodes[1].pressed.emit()
+	check(game.audio.queue == ["v0046"] and game.audio.narrator.stream == game.audio.clip("v0046"),
+		"Ketukan bi pada pengenalan memainkan klip lain")
+	game.step_index = 2
+	game.prepare_step()
+	game.open_screen("activity")
+	game._choose("bi")
+	check(game.result == "retry" and game.audio.queue.front() == "v0046", "Pilihan bi memutar bunyi jawaban lain terlebih dahulu")
 	game._start_category(5)
 	check(game.current_step().sequence.size() == 3 and game.word_nodes.size() == 3,
 		"Bo, la, dan bola belum berupa tiga klip dan tiga sorotan")
@@ -311,4 +351,5 @@ func _test_catalog(game) -> void:
 			game._after_correct()
 		check(game.screen == "reward", "Kategori tidak mencapai layar selesai")
 		game._leave_activity()
+		await process_frame
 	print("Katalog: %d kategori dan %d kegiatan diperiksa." % [game.categories.size(), number])

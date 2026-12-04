@@ -1,15 +1,15 @@
 # Abacagah
 
-Game edukasi membaca bahasa Indonesia untuk anak sekitar usia lima tahun. Giga mengajak anak bermain di Kampung Kata melalui 5 dunia, 30 pelajaran, 139 aktivitas, dan 6 cerita mini. Pilih Belajar menambah 12 kategori dengan 51 kegiatan yang bisa dimulai langsung. Godot 4.7.2 Standard, GDScript, dan renderer Compatibility.
+Game edukasi membaca bahasa Indonesia untuk anak sekitar usia lima tahun. Giga menyambut anak sebelum mengajak bermain di Kampung Kata melalui 5 dunia, 30 pelajaran, 139 aktivitas, dan 6 cerita mini. Pilih Belajar berisi 50 soal di setiap kategori, dengan 12 kategori dan latihan pengenalan. Godot 4.7.2 Standard, GDScript, dan renderer Compatibility.
 
-- **Nama Android** Abacagah : Belajar Membaca Anank
+- **Nama Android** Abacagah : Belajar membaca anak
 - **Application ID** `com.deploydulupulangnanti.abacagal`
 - **Developer** PT Deploy Dulu Pulang Nanti
 - **Dukungan** seandyadryan2@gmail.com
 
 ## Coba di HP
 
-1. Pasang `dist/Abacagah-v1.0.1-debug.apk` di perangkat Android. Izinkan pemasangan dari sumber tepercaya yang Anda gunakan untuk membuka APK bila Android menanyakannya.
+1. Pasang `dist/Abacagah-v1.0.2-debug.apk` di perangkat Android. Izinkan pemasangan dari sumber tepercaya yang Anda gunakan untuk membuka APK bila Android menanyakannya.
 2. Buka Abacagah. Ketuk **Mulai Belajar**, geser deretan kartu, lalu buka kategori. Gunakan **Dengar ulang** untuk mengulang instruksi atau ketuk hati untuk menyimpan favorit.
 3. Ketuk **Jelajahi Kampung** dari layar utama untuk membuka lima dunia, pelajaran berurutan, cerita, lagu, dan Buku Stiker. Gunakan **Lanjutkan Pelajaran** untuk meneruskan posisi terakhir di Kampung Kata.
 4. Area **Orang Tua** menyediakan pengaturan narasi, musik, efek, serta pilihan titik awal. Setiap profil menyimpan favorit dan progresnya sendiri.
@@ -20,7 +20,7 @@ Di latihan kereta, ketuk gerbong dan tempatnya atau seret gerbong ke tempatnya. 
 
 Scene [Pilih Belajar](game/ui/pilih_belajar.tscn) memakai [scene kartu kategori](game/ui/category_card.tscn). Urutan, palet, ilustrasi, kegiatan, dan ID instruksi tersedia di [categories.json](game/data/categories.json). Sumber data yang dapat disunting ada di [tools/build_categories.py](tools/build_categories.py).
 
-[Manifest narasi](game/data/voice_manifest.json) memuat 401 naskah, ID aset, preset Supertonic 3, dan lokasi berkas. Audio Ogg diputar langsung dari `game/assets/voice/`. [Panduan pembuatan ulang audio](AUDIO_CREDITS.md).
+[Manifest narasi](game/data/voice_manifest.json) memuat 585 naskah, ID aset, preset Supertonic 3, dan lokasi berkas. Audio Ogg diputar langsung dari `game/assets/voice/`. [Panduan pembuatan ulang audio](AUDIO_CREDITS.md).
 
 ## Proyek dan rilis
 

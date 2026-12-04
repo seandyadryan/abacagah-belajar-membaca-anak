@@ -155,14 +155,21 @@ def main():
     parser.add_argument("--output", type=Path, default=ROOT / "assets" / "voice")
     parser.add_argument("--samples", action="store_true")
     parser.add_argument("--only-new", action="store_true", help="Hanya render berkas yang belum ada.")
+    parser.add_argument("--clip", action="append", default=[], help="Render ulang ID klip yang dipilih.")
     parser.add_argument("--music", action="store_true", help="Juga buat ulang musik dan efek suara.")
     args = parser.parse_args()
     manifest = json.loads((ROOT / "data/voice_manifest.json").read_text(encoding="utf-8"))
     clips = manifest["clips"]
+    if args.clip:
+        missing = set(args.clip) - {c["id"] for c in clips}
+        if missing:
+            parser.error("ID klip tidak dikenal: " + ", ".join(sorted(missing)))
+        if not args.only_new:
+            clips = [c for c in clips if c["id"] in args.clip]
     if args.samples:
         clips = [c for c in clips if c["kind"] in {"sample", "vowel_sound", "greeting"}]
     if args.only_new:
-        clips = [c for c in clips if not (args.output / Path(c["file"]).name).is_file()]
+        clips = [c for c in clips if c["id"] in args.clip or not (args.output / Path(c["file"]).name).is_file()]
     tts = TTS(model_dir=args.model_dir, auto_download=False, intra_op_num_threads=3,
               inter_op_num_threads=1)
     style = tts.get_voice_style(voice_name=manifest["voice_profile"]["style"])

@@ -787,7 +787,8 @@
               "hint_voice": "v0035",
               "art": "",
               "stimulus": "v0033",
-              "feedback": "✓ Betul! Kamu menemukan ma."
+              "feedback": "✓ Betul! Kamu menemukan ma.",
+              "speak_choice": true
             },
             {
               "kind": "listen",
@@ -812,7 +813,8 @@
               "hint_voice": "v0037",
               "art": "",
               "stimulus": "v0034",
-              "feedback": "✓ Betul! Kamu menemukan mi."
+              "feedback": "✓ Betul! Kamu menemukan mi.",
+              "speak_choice": true
             },
             {
               "kind": "listen",
@@ -842,7 +844,8 @@
               "hint_voice": "v0040",
               "art": "",
               "stimulus": "v0039",
-              "feedback": "✓ Betul! Kamu menemukan mu."
+              "feedback": "✓ Betul! Kamu menemukan mu.",
+              "speak_choice": true
             },
             {
               "kind": "listen",
@@ -873,6 +876,7 @@
               "art": "",
               "stimulus": "v0034",
               "feedback": "✓ Betul! Kamu menemukan mi.",
+              "speak_choice": true,
               "retry": {
                 "kind": "listen",
                 "prompt": "Sentuh yang kamu dengar.",
@@ -901,7 +905,8 @@
                 "hint_voice": "v0035",
                 "art": "",
                 "stimulus": "v0033",
-                "feedback": "✓ Betul! Kamu menemukan ma."
+                "feedback": "✓ Betul! Kamu menemukan ma.",
+                "speak_choice": true
               }
             },
             {
@@ -932,7 +937,8 @@
               "hint_voice": "v0040",
               "art": "",
               "stimulus": "v0039",
-              "feedback": "✓ Betul! Kamu menemukan mu."
+              "feedback": "✓ Betul! Kamu menemukan mu.",
+              "speak_choice": true
             }
           ]
         },
@@ -965,7 +971,8 @@
               "hint_voice": "v0047",
               "art": "",
               "stimulus": "v0045",
-              "feedback": "✓ Betul! Kamu menemukan ba."
+              "feedback": "✓ Betul! Kamu menemukan ba.",
+              "speak_choice": true
             },
             {
               "kind": "listen",
@@ -990,7 +997,8 @@
               "hint_voice": "v0049",
               "art": "",
               "stimulus": "v0046",
-              "feedback": "✓ Betul! Kamu menemukan bi."
+              "feedback": "✓ Betul! Kamu menemukan bi.",
+              "speak_choice": true
             },
             {
               "kind": "listen",
@@ -1020,7 +1028,8 @@
               "hint_voice": "v0052",
               "art": "",
               "stimulus": "v0051",
-              "feedback": "✓ Betul! Kamu menemukan bu."
+              "feedback": "✓ Betul! Kamu menemukan bu.",
+              "speak_choice": true
             },
             {
               "kind": "listen",
@@ -1051,6 +1060,7 @@
               "art": "",
               "stimulus": "v0046",
               "feedback": "✓ Betul! Kamu menemukan bi.",
+              "speak_choice": true,
               "retry": {
                 "kind": "listen",
                 "prompt": "Sentuh yang kamu dengar.",
@@ -1079,7 +1089,8 @@
                 "hint_voice": "v0047",
                 "art": "",
                 "stimulus": "v0045",
-                "feedback": "✓ Betul! Kamu menemukan ba."
+                "feedback": "✓ Betul! Kamu menemukan ba.",
+                "speak_choice": true
               }
             },
             {
@@ -1110,7 +1121,8 @@
               "hint_voice": "v0052",
               "art": "",
               "stimulus": "v0051",
-              "feedback": "✓ Betul! Kamu menemukan bu."
+              "feedback": "✓ Betul! Kamu menemukan bu.",
+              "speak_choice": true
             }
           ]
         },
@@ -1143,7 +1155,8 @@
               "hint_voice": "v0059",
               "art": "",
               "stimulus": "v0057",
-              "feedback": "✓ Betul! Kamu menemukan pa."
+              "feedback": "✓ Betul! Kamu menemukan pa.",
+              "speak_choice": true
             },
             {
               "kind": "listen",
@@ -1168,7 +1181,8 @@
               "hint_voice": "v0061",
               "art": "",
               "stimulus": "v0058",
-              "feedback": "✓ Betul! Kamu menemukan pi."
+              "feedback": "✓ Betul! Kamu menemukan pi.",
+              "speak_choice": true
             },
             {
               "kind": "listen",
@@ -1198,7 +1212,8 @@
               "hint_voice": "v0064",
               "art": "",
               "stimulus": "v0063",
-              "feedback": "✓ Betul! Kamu menemukan pu."
+              "feedback": "✓ Betul! Kamu menemukan pu.",
+              "speak_choice": true
             },
             {
               "kind": "listen",
@@ -1229,6 +1244,7 @@
               "art": "",
               "stimulus": "v0058",
               "feedback": "✓ Betul! Kamu menemukan pi.",
+              "speak_choice": true,
               "retry": {
                 "kind": "listen",
                 "prompt": "Sentuh yang kamu dengar.",
@@ -1257,7 +1273,8 @@
                 "hint_voice": "v0059",
                 "art": "",
                 "stimulus": "v0057",
-                "feedback": "✓ Betul! Kamu menemukan pa."
+                "feedback": "✓ Betul! Kamu menemukan pa.",
+                "speak_choice": true
               }
             },
             {
@@ -1288,7 +1305,8 @@
               "hint_voice": "v0064",
               "art": "",
               "stimulus": "v0063",
-              "feedback": "✓ Betul! Kamu menemukan pu."
+              "feedback": "✓ Betul! Kamu menemukan pu.",
+              "speak_choice": true
             }
           ]
         },
@@ -1321,7 +1339,8 @@
               "hint_voice": "v0071",
               "art": "",
               "stimulus": "v0069",
-              "feedback": "✓ Betul! Kamu menemukan sa."
+              "feedback": "✓ Betul! Kamu menemukan sa.",
+              "speak_choice": true
             },
             {
               "kind": "listen",
@@ -1346,7 +1365,8 @@
               "hint_voice": "v0073",
               "art": "",
               "stimulus": "v0070",
-              "feedback": "✓ Betul! Kamu menemukan si."
+              "feedback": "✓ Betul! Kamu menemukan si.",
+              "speak_choice": true
             },
             {
               "kind": "listen",
@@ -1376,7 +1396,8 @@
               "hint_voice": "v0076",
               "art": "",
               "stimulus": "v0075",
-              "feedback": "✓ Betul! Kamu menemukan su."
+              "feedback": "✓ Betul! Kamu menemukan su.",
+              "speak_choice": true
             },
             {
               "kind": "listen",
@@ -1407,6 +1428,7 @@
               "art": "",
               "stimulus": "v0070",
               "feedback": "✓ Betul! Kamu menemukan si.",
+              "speak_choice": true,
               "retry": {
                 "kind": "listen",
                 "prompt": "Sentuh yang kamu dengar.",
@@ -1435,7 +1457,8 @@
                 "hint_voice": "v0071",
                 "art": "",
                 "stimulus": "v0069",
-                "feedback": "✓ Betul! Kamu menemukan sa."
+                "feedback": "✓ Betul! Kamu menemukan sa.",
+                "speak_choice": true
               }
             },
             {
@@ -1466,7 +1489,8 @@
               "hint_voice": "v0076",
               "art": "",
               "stimulus": "v0075",
-              "feedback": "✓ Betul! Kamu menemukan su."
+              "feedback": "✓ Betul! Kamu menemukan su.",
+              "speak_choice": true
             }
           ]
         },
@@ -1499,7 +1523,8 @@
               "hint_voice": "v0083",
               "art": "",
               "stimulus": "v0081",
-              "feedback": "✓ Betul! Kamu menemukan ta."
+              "feedback": "✓ Betul! Kamu menemukan ta.",
+              "speak_choice": true
             },
             {
               "kind": "listen",
@@ -1524,7 +1549,8 @@
               "hint_voice": "v0085",
               "art": "",
               "stimulus": "v0082",
-              "feedback": "✓ Betul! Kamu menemukan ti."
+              "feedback": "✓ Betul! Kamu menemukan ti.",
+              "speak_choice": true
             },
             {
               "kind": "listen",
@@ -1554,7 +1580,8 @@
               "hint_voice": "v0088",
               "art": "",
               "stimulus": "v0087",
-              "feedback": "✓ Betul! Kamu menemukan tu."
+              "feedback": "✓ Betul! Kamu menemukan tu.",
+              "speak_choice": true
             },
             {
               "kind": "listen",
@@ -1585,6 +1612,7 @@
               "art": "",
               "stimulus": "v0082",
               "feedback": "✓ Betul! Kamu menemukan ti.",
+              "speak_choice": true,
               "retry": {
                 "kind": "listen",
                 "prompt": "Sentuh yang kamu dengar.",
@@ -1613,7 +1641,8 @@
                 "hint_voice": "v0083",
                 "art": "",
                 "stimulus": "v0081",
-                "feedback": "✓ Betul! Kamu menemukan ta."
+                "feedback": "✓ Betul! Kamu menemukan ta.",
+                "speak_choice": true
               }
             },
             {
@@ -1644,7 +1673,8 @@
               "hint_voice": "v0088",
               "art": "",
               "stimulus": "v0087",
-              "feedback": "✓ Betul! Kamu menemukan tu."
+              "feedback": "✓ Betul! Kamu menemukan tu.",
+              "speak_choice": true
             }
           ]
         },
@@ -1682,7 +1712,8 @@
               "hint_voice": "v0047",
               "art": "",
               "stimulus": "v0045",
-              "feedback": "✓ Betul! Kamu menemukan ba."
+              "feedback": "✓ Betul! Kamu menemukan ba.",
+              "speak_choice": true
             },
             {
               "kind": "listen",
@@ -1712,7 +1743,8 @@
               "hint_voice": "v0049",
               "art": "",
               "stimulus": "v0046",
-              "feedback": "✓ Betul! Kamu menemukan bi."
+              "feedback": "✓ Betul! Kamu menemukan bi.",
+              "speak_choice": true
             },
             {
               "kind": "listen",
@@ -1742,7 +1774,8 @@
               "hint_voice": "v0052",
               "art": "",
               "stimulus": "v0051",
-              "feedback": "✓ Betul! Kamu menemukan bu."
+              "feedback": "✓ Betul! Kamu menemukan bu.",
+              "speak_choice": true
             },
             {
               "kind": "listen",
@@ -1772,7 +1805,8 @@
               "hint_voice": "v0071",
               "art": "",
               "stimulus": "v0069",
-              "feedback": "✓ Betul! Kamu menemukan sa."
+              "feedback": "✓ Betul! Kamu menemukan sa.",
+              "speak_choice": true
             },
             {
               "kind": "listen",
@@ -1802,7 +1836,8 @@
               "hint_voice": "v0088",
               "art": "",
               "stimulus": "v0087",
-              "feedback": "✓ Betul! Kamu menemukan tu."
+              "feedback": "✓ Betul! Kamu menemukan tu.",
+              "speak_choice": true
             }
           ]
         }
@@ -6038,7 +6073,8 @@
     "retry": "v0265",
     "correct": "v0266",
     "finish": "v0267",
-    "break": "v0268"
+    "break": "v0268",
+    "opening": "giga_pembuka"
   },
   "song": [
     {

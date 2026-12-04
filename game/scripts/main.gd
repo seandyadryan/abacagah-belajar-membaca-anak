@@ -51,11 +51,33 @@ var song_lyric := ""
 var lyric_label: Label
 var paused_by_system := false
 var is_demo := false
+var skip_intro := false
+var intro_ready := false
+var intro_progress: ProgressBar
 
 
 func _ready() -> void:
 	setup_theme()
 	add_child(audio)
+	is_demo = OS.has_feature("editor") and "--capture" in OS.get_cmdline_user_args()
+	get_window().size_changed.connect(_on_resize)
+	if not is_demo and not skip_intro:
+		screen = "loading"
+		render()
+		_run_intro.call_deferred()
+		return
+	_load_curriculum()
+	_load_profile_and_audio()
+	_show_home()
+	if is_demo:
+		var driver := load("res://qa/capture.gd") as Script
+		if driver:
+			var capture_node := Node.new()
+			capture_node.set_script(driver)
+			add_child(capture_node)
+
+
+func _load_curriculum() -> void:
 	var parsed = JSON.parse_string(FileAccess.get_file_as_string(CURRICULUM))
 	if parsed is Dictionary:
 		curriculum = parsed
@@ -67,7 +89,9 @@ func _ready() -> void:
 		categories = catalog.get("categories", [])
 	for world in worlds:
 		lessons.append_array(world.lessons)
-	is_demo = OS.has_feature("editor") and "--capture" in OS.get_cmdline_user_args()
+
+
+func _load_profile_and_audio() -> void:
 	if is_demo:
 		store.path = "user://kemajuan-demo.json"
 		store.profiles = [store.new_profile(0)]
@@ -75,16 +99,37 @@ func _ready() -> void:
 		store.load_data()
 	audio.settings = store.settings
 	audio.load_manifest()
-	get_window().size_changed.connect(_on_resize)
-	render()
-	if is_demo:
-		var driver := load("res://qa/capture.gd") as Script
-		if driver:
-			var capture_node := Node.new()
-			capture_node.set_script(driver)
-			add_child(capture_node)
-	elif str(store.profile().lesson).is_empty():
+
+
+func _show_home() -> void:
+	open_screen("home")
+	if not is_demo and not paused_by_system and str(store.profile().lesson).is_empty():
 		audio.set_music("jingle")
+
+
+func _run_intro() -> void:
+	# Let Giga appear before reading the lesson data and saved profile.
+	await get_tree().process_frame
+	await get_tree().process_frame
+	_load_curriculum()
+	intro_progress.value = 65
+	await get_tree().process_frame
+	_load_profile_and_audio()
+	intro_ready = true
+	render()
+	var clip: String = common.get("opening", "")
+	var stream := audio.clip(clip)
+	var duration := 2.8
+	if stream and store.settings.voice and not paused_by_system:
+		duration = maxf(duration, stream.get_length() + 0.25)
+		audio.speak([clip])
+	await get_tree().create_timer(duration).timeout
+	_finish_intro()
+
+
+func _finish_intro() -> void:
+	if screen == "loading" and intro_ready:
+		_show_home()
 
 
 func _on_resize() -> void:
@@ -130,6 +175,7 @@ func _input(event: InputEvent) -> void:
 func _go_back() -> void:
 	match screen:
 		"home": pass
+		"loading": _finish_intro()
 		"activity", "reward": _leave_activity()
 		"catalog": _close_catalog()
 		"break", "world", "collection", "song": open_screen("map")
@@ -170,6 +216,7 @@ func render() -> void:
 	word_nodes.clear()
 	train_destination = null
 	match screen:
+		"loading": _loading_view()
 		"home": _home()
 		"catalog": _catalog_view()
 		"map": _map()
@@ -186,6 +233,47 @@ func render() -> void:
 		"jump_lessons": _world(true)
 		"privacy": _privacy()
 		"erase": _erase()
+
+
+func _loading_view() -> void:
+	var width := ui_size.x
+	var height := ui_size.y
+	var frame := Rect2(maxf(25, width * 0.075), height * 0.125, width * 0.85, height * 0.73)
+	if portrait:
+		frame = Rect2(width * 0.065, height * 0.09, width * 0.87, height * 0.82)
+	panel(stage, frame.grow(7), Color("#28456523"), 50)
+	panel(stage, frame, PAPER, 46, WHITE, 4)
+	var art := Rect2(frame.position + Vector2(30, 28), Vector2(frame.size.x * 0.45 - 34, frame.size.y - 56))
+	var copy := Rect2(frame.position + Vector2(frame.size.x * 0.49, 34),
+		Vector2(frame.size.x * 0.48 - 14, frame.size.y - 68))
+	if portrait:
+		art = Rect2(frame.position + Vector2(24, 24), Vector2(frame.size.x - 48, frame.size.y * 0.44))
+		copy = Rect2(frame.position + Vector2(31, frame.size.y * 0.52), Vector2(frame.size.x - 62, frame.size.y * 0.43))
+	panel(stage, art, Color("#e8dcf6"), 36)
+	var glow := minf(art.size.x, art.size.y) * 0.78
+	panel(stage, Rect2(art.get_center() - Vector2.ONE * glow * 0.5, Vector2.ONE * glow), Color("#fff6dc"), ceili(glow))
+	image(stage, "giga_greet", art.grow(-18))
+	badge(stage, "A a", Rect2(art.position + Vector2(15, 19), Vector2(89, 51)), GOLD, INK, 29)
+	badge(stage, "bi", Rect2(art.end - Vector2(79, 69), Vector2(64, 49)), GREEN, DEEP_GREEN, 29)
+	words(stage, "ABACAGAH", Rect2(copy.position, Vector2(copy.size.x, 35)), 22, DEEP_GREEN, true)
+	words(stage, "Hai, aku Giga!", Rect2(copy.position + Vector2(0, 40), Vector2(copy.size.x, 76)),
+		clampi(int(copy.size.x * .115), 28, 59), INK, true)
+	var message := "Kita belajar satu bunyi dulu.\nKalau belum bisa, kita coba lagi bersama."
+	words(stage, message, Rect2(copy.position + Vector2(0, 125), Vector2(copy.size.x, 105)),
+		clampi(int(copy.size.x * .064), 19, 29), MUTED, false, HORIZONTAL_ALIGNMENT_LEFT, true)
+	var footer := Vector2(copy.position.x, maxf(copy.position.y + 240, copy.end.y - 86))
+	intro_progress = ProgressBar.new()
+	intro_progress.show_percentage = false
+	intro_progress.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	intro_progress.add_theme_stylebox_override("background", box_style(Color("#e1ebea"), 8))
+	intro_progress.add_theme_stylebox_override("fill", box_style(Color("#23867b"), 8))
+	put(stage, intro_progress, Rect2(footer, Vector2(copy.size.x, 13)))
+	intro_progress.value = 100 if intro_ready else 18
+	if intro_ready:
+		action(stage, "Ayo mulai  ›", Rect2(footer + Vector2(0, 21), Vector2(minf(225, copy.size.x), 52)),
+			_finish_intro, DEEP_GREEN, 24, WHITE)
+	else:
+		words(stage, "Menyiapkan Kampung Kata…", Rect2(footer + Vector2(0, 19), Vector2(copy.size.x, 38)), 22, MUTED)
 
 
 func _home() -> void:
@@ -519,7 +607,15 @@ func _play_guided() -> void:
 
 func _tap_segment(index: int) -> void:
 	var data := current_step()
-	var cue: int = maxi(0, data.highlights.find(index))
+	var cue := -1
+	for candidate in range(data.highlights.size()):
+		if int(data.highlights[candidate]) == index:
+			cue = candidate
+			break
+	if cue == -1:
+		if not data.joined:
+			return
+		cue = 0
 	var highlight: int = int(data.highlights[cue])
 	audio.effect("tap")
 	audio.speak([data.sequence[cue]], func(_at: int): _highlight_word(highlight), _reset_word_highlight, true)
@@ -561,7 +657,11 @@ func _activity() -> void:
 	var width := ui_size.x
 	var height := ui_size.y
 	var activity_title := str(categories[category_index].title if category_index >= 0 else worlds[world_index].title)
-	section_header(activity_title, _leave_activity, "%d / %d" % [step_index + 1, current_lesson.steps.size()])
+	var progress := "%d / %d" % [step_index + 1, current_lesson.steps.size()]
+	if category_index >= 0:
+		var number := int(current_lesson.steps[step_index].get("question_number", 0))
+		progress = "%d / %d" % [number, int(current_lesson.question_count)] if number > 0 else "Pengenalan"
+	section_header(activity_title, _leave_activity, progress)
 	var card := Rect2(width * 0.29, 97, width * 0.71 - 31, height - 188)
 	var mascot_rect := Rect2(16, height * 0.36, width * 0.28, height * 0.53)
 	if portrait:
@@ -763,7 +863,13 @@ func _choose(id: String) -> void:
 	if id == str(current_step().answer):
 		_correct(id)
 	else:
-		_wrong(id)
+		var choice_voice := ""
+		if current_step().get("speak_choice", false):
+			for option in options:
+				if option.id == id:
+					choice_voice = str(option.get("voice", ""))
+					break
+		_wrong(id, choice_voice)
 
 
 func _confirm_read() -> void:
@@ -771,7 +877,7 @@ func _confirm_read() -> void:
 		_correct("")
 
 
-func _wrong(id: String) -> void:
+func _wrong(id: String, choice_voice := "") -> void:
 	var item := current_step()
 	tries += 1
 	attempt_mistakes += 1
@@ -793,7 +899,8 @@ func _wrong(id: String) -> void:
 		var lesson_before := lesson_index
 		var step_before := step_index
 		var revision := tries
-		audio.speak([item.get("hint_voice", ""), item.get("target_voice", "")], Callable(), func():
+		var cues: Array = [item.get("hint_voice", ""), item.get("target_voice", "")] if choice_voice.is_empty() else [choice_voice, item.get("hint_voice", "")]
+		audio.speak(cues, Callable(), func():
 			if screen == "activity" and lesson_index == lesson_before and step_index == step_before and tries == revision:
 				alternate = _retry_step(item, id)
 				tries = 0
@@ -804,16 +911,20 @@ func _wrong(id: String) -> void:
 				_narrate_prompt()
 		, item.kind == "listen")
 	else:
-		audio.speak([common.get("retry", ""), item.get("hint_voice", "")], Callable(), Callable(), item.kind == "listen")
+		var cues: Array = [common.get("retry", ""), item.get("hint_voice", "")]
+		if not choice_voice.is_empty():
+			cues.push_front(choice_voice)
+		audio.speak(cues, Callable(), Callable(), item.kind == "listen")
 
 
 func _retry_step(item: Dictionary, missed: String) -> Dictionary:
 	if item.has("retry"):
 		return item.retry
-	for i in range(step_index - 1, -1, -1):
-		var previous: Dictionary = _active_lesson().steps[i]
-		if previous.kind == item.kind and previous.target != item.target:
-			return previous
+	if category_index < 0:
+		for i in range(step_index - 1, -1, -1):
+			var previous: Dictionary = _active_lesson().steps[i]
+			if previous.kind == item.kind and previous.target != item.target:
+				return previous
 	var practice := item.duplicate(true)
 	if item.kind != "train" and practice.options.size() > 2:
 		practice.options = practice.options.filter(func(choice): return str(choice.id) != missed)

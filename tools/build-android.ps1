@@ -20,7 +20,7 @@ if (Test-Path -LiteralPath $generatedResources) {
 }
 & $Godot --headless --path $project --editor --quit
 if ($LASTEXITCODE -ne 0) { throw 'Godot tidak berhasil mengimpor proyek.' }
-& $Godot --headless --path $project --export-debug 'APK Debug' (Join-Path $dist 'Abacagah-v1.0.1-debug.apk')
+& $Godot --headless --path $project --export-debug 'APK Debug' (Join-Path $dist 'Abacagah-v1.0.2-debug.apk')
 if ($LASTEXITCODE -ne 0) { throw 'Ekspor APK debug gagal.' }
 if ($DebugOnly) { exit 0 }
 
@@ -43,7 +43,7 @@ try {
         $secure = Read-Host 'Kata sandi keystore rilis' -AsSecureString
         $env:GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD = [System.Net.NetworkCredential]::new('', $secure).Password
     }
-    & $Godot --headless --path $project --export-release 'AAB Rilis' (Join-Path $dist 'Abacagah-v1.0.1.aab')
+    & $Godot --headless --path $project --export-release 'AAB Rilis' (Join-Path $dist 'Abacagah-v1.0.2.aab')
     if ($LASTEXITCODE -ne 0) { throw 'Ekspor AAB rilis gagal.' }
 }
 finally {

@@ -2,16 +2,16 @@
 
 ## Nama aplikasi di Play Store
 
-Abacagah: Belajar Membaca
+Abacagah: Belajar membaca anak
 
 ## Nama rilis
 
-1.0.1 · Pilih Belajar Bersama Giga
+1.0.2 · 600 Soal Bersama Giga
 
 ## Catatan rilis
 
 <id-ID>
-Geser 12 kartu di menu Pilih Belajar, lalu pilih huruf, suku kata, hewan, buah, warna, dan lainnya. Tandai materi favorit dan lanjutkan latihan dari profil anak. Giga hadir dengan narasi bahasa Indonesia yang baru. Ketuk Dengar ulang kapan saja, termasuk saat bermain offline.
+Giga menyapa dan menyemangati anak saat aplikasi dibuka. Ada 50 soal di setiap kategori Pilih Belajar, dari huruf hingga warna. Ketukan pada pilihan suku kata seperti bi kini memperdengarkan bunyi pilihan itu. Semua latihan bisa dimainkan offline.
 </id-ID>
 
 ## Deskripsi singkat
@@ -22,7 +22,7 @@ Belajar membaca bahasa Indonesia bersama Giga lewat 30 pelajaran interaktif.
 
 Ayo berkunjung ke Kampung Kata! Giga, gajah kecil yang ramah, menemani anak mengenal bunyi huruf, menyatukan suku kata, dan mengikuti cerita pendek dalam bahasa Indonesia.
 
-Gunakan menu Pilih Belajar untuk membuka 12 kategori secara langsung. Geser kartu untuk memilih latihan huruf, suku kata, bunyi ng dan ny, hewan, sayur, buah, atau warna. Ketuk hati untuk menyimpan kategori favorit di profil anak.
+Gunakan menu Pilih Belajar untuk membuka 12 kategori secara langsung. Setiap kategori memiliki 50 soal. Geser kartu untuk memilih latihan huruf, suku kata, bunyi ng dan ny, hewan, sayur, buah, atau warna. Ketuk hati untuk menyimpan kategori favorit di profil anak.
 
 Jelajahi lima dunia dengan 30 pelajaran:
 • Taman Bunyi — dengar dan pilih huruf a, i, u, e, atau o.

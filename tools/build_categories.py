@@ -1,5 +1,7 @@
 """Author the twelve practice categories and their narration references."""
 
+from itertools import combinations
+
 
 def make_categories(voice, sound, listen, train):
     welcome = voice("Halo! Mau belajar apa hari ini?", "greeting", nickname="catalog_welcome")
@@ -121,3 +123,152 @@ def make_categories(voice, sound, listen, train):
         art = [f"warna_{word}" for word in objects] if is_color else objects
         card(identifier, title, title, frame, face, ribbon, pictures(objects, is_color), art=art, world=2)
     return {"welcome": welcome, "finished": finished, "categories": entries}
+
+
+QUESTION_COUNT = 50
+LETTER_NAMES = dict(zip("abcdefghijklmnopqrstuvwxyz", (
+    "a", "bé", "cé", "dé", "é", "ef", "gé", "ha", "i", "jé", "ka", "el", "em", "en",
+    "o", "pé", "ki", "er", "es", "té", "u", "vé", "wé", "eks", "yé", "zét",
+)))
+END_WORDS = """tas ikan kapal ayam apel telur gelas jeruk bantal pagar sisir besar tipis tebal
+    mulut rumput lalat semut pasir mawar langit awan hujan pensil sendok mangkuk piring botol
+    pisang nanas wortel bebek katak gajah badak tukang kosong dingin kertas bubur dapur sumur lilin
+    lipan tikar belut cacing kasur kebun bawang kucing seruling gunung kapur""".split()
+TWO_SYLLABLES = """bo-la bu-ku sa-pi to-pi pa-di ro-ti su-su ku-da i-kan u-lar a-pel
+    me-ja sa-pu ba-tu pi-ta bu-nga si-nga pe-nyu da-un be-bek ma-ta bu-lan hu-jan
+    bi-bi gu-la du-ku ja-mur ka-pal pa-gar pa-sir ku-cing ti-kus""".split()
+THREE_SYLLABLES = """se-pe-da ke-la-pa le-ma-ri ke-lin-ci pe-pa-ya je-ra-pah bi-na-tang
+    ba-ha-sa ce-ri-ta ben-de-ra men-te-ga bi-o-la pe-la-ngi te-la-ga ke-mu-di se-pa-tu se-ko-lah
+    se-li-mut ce-la-na ke-re-ta me-la-ti ke-la-war ke-na-ri ke-tu-pat ka-li-mat pe-da-ti pe-li-ta
+    ke-ri-pik se-la-da jen-de-la gu-ri-ta""".split()
+DIGRAPH_WORDS = """bunga singa burung pisang piring gunung tangan mangga tongkat
+    udang cacing langit gelang payung nyamuk penyu nyanyi kunyit minyak nyala banyak
+    bunyi tanya senyap senyum nyonya anyam nyaring penyanyi""".split()
+
+
+def extend_categories(catalog, voice, sound):
+    """Keep published step indices, then append distinct scored exercises."""
+    retry = "catalog_retry"
+
+    def option(text, *, label=None, art=None):
+        return {"id": text, "label": text if label is None else label, **({"art": art} if art else {})}
+
+    def question(kind, prompt, spoken, word, answer, choices, stimulus=None, **extras):
+        return {
+            "kind": kind, "prompt": prompt, "voice": voice(spoken), "target": word,
+            "target_voice": stimulus or sound(word), "options": choices, "answer": answer,
+            "hint": "Yuk, dengarkan sekali lagi.", "hint_voice": retry,
+            **({"stimulus": stimulus} if stimulus else {}), **extras,
+        }
+
+    def listening_targets(targets, alphabet=False, upper=False):
+        # Work through all targets before varying their answer sets.
+        shown = "Sentuh huruf yang Giga sebut." if alphabet else "Sentuh suku kata yang Giga sebut."
+        spoken = "Dengarkan, lalu pilih hurufnya." if alphabet else "Dengarkan, lalu pilih suku katanya."
+        pools = [[v for v in targets if v != t] for t in targets]
+        for count in (2, 3, 1):
+            variants = [list(combinations(p, count)) if len(p) < 7 else
+                        [tuple((p + p)[i:i + count]) for i in range(len(p))] for p in pools]
+            for offset in range(len(variants[0])):
+                for index, target in enumerate(targets):
+                    decoys = variants[index][offset]
+                    choices = [option(t, label=f"{t.upper()} {t}" if upper else t) for t in (target, *decoys)]
+                    cue = voice(f"{LETTER_NAMES[target]}.", "letter_name") if alphabet and target not in "aiueo" else sound(target)
+                    if not alphabet:
+                        choices = [dict(choice, voice=sound(choice["id"])) for choice in choices]
+                    yield question("listen", shown, spoken, target, target, choices, cue, speak_choice=not alphabet)
+
+    def final_consonants():
+        endings = "s n l m r k t h g".split()
+        for index, word in enumerate(END_WORDS):
+            # Here the answer is the last written letter, even in words ending in ng.
+            target = word[-1]
+            pool = [c for c in endings if c != target]
+            distractors = [pool[(index + i) % len(pool)] for i in (0, 1)]
+            yield question("listen", f"Huruf terakhir pada {word}?", "Dengarkan kata ini. Pilih huruf terakhirnya.",
+                           word, target, [option(t) for t in [target, *distractors]], sound(word))
+
+    def build_words(words):
+        split_words = [word.split("-") for word in words]
+        for mode in ("train", "missing"):
+            for index, parts in enumerate(split_words):
+                word = "".join(parts)
+                pool = dict.fromkeys(unit for step in split_words[index + 1:] + split_words[:index] for unit in step)
+                distractors = [unit for unit in pool if unit not in parts][:2]
+                if mode == "train":
+                    opts = list(dict.fromkeys([*parts, *distractors[:1]]))
+                    yield question(mode, f"Rangkai kata {word}.", "Ketuk gerbong, lalu tempatnya. Susun kata ini.", word,
+                                   parts[0], [dict(option(t), voice=sound(t)) for t in opts], sound(word),
+                                   parts=parts, part_voices=[sound(t) for t in parts])
+                else:
+                    blank = index % len(parts)
+                    answer = parts[blank]
+                    display = "".join("___" if i == blank else part for i, part in enumerate(parts))
+                    yield question(mode, f"Lengkapi {display}", "Suku kata mana yang hilang? Dengarkan kata ini.",
+                                   word, answer, [option(t) for t in [answer, *distractors]], sound(word))
+
+    def digraphs():
+        for word in DIGRAPH_WORDS:
+            group = "ng" if "ng" in word else "ny"
+            yield question("listen", f"Mana kelompok huruf pada {word}?", "Cari dua huruf yang dibaca bersama pada kata ini.",
+                           word, group, [option(t) for t in [group, "ny" if group == "ng" else "ng", "nk"]], sound(word))
+        for offset in (1, 2):
+            for word in DIGRAPH_WORDS:
+                group = "ng" if "ng" in word else "ny"
+                same = [w for w in DIGRAPH_WORDS if w != word and group in w]
+                other = [w for w in DIGRAPH_WORDS if group not in w]
+                choices = [word, same[offset], other[offset]]
+                yield question("listen", "Sentuh kata yang Giga sebut.", "Dengarkan kata ini. Cari tulisannya.",
+                               word, word, [option(t) for t in choices], sound(word))
+
+    def picture_questions(art, is_color):
+        tokens = {key.removeprefix("warna_"): key for key in art}
+        noun = "warna" if is_color else "gambar"
+        for count in (2, 1, 3):
+            for reverse in (False, True):
+                decoys = {word: list(combinations([other for other in tokens if other != word], count)) for word in tokens}
+                for index in range(len(next(iter(decoys.values())))):
+                    for word, pairs in decoys.items():
+                        terms = [word, *pairs[index]]
+                        if reverse:
+                            yield question("match", "Pilih kata yang cocok.", f"Lihat {noun} ini. Pilih kata yang cocok.",
+                                           word, word, [option(t) for t in terms], art=tokens[word])
+                        else:
+                            yield question("listen", f"Sentuh {noun} yang Giga sebut.", f"Dengarkan. Sentuh {noun} yang sesuai.",
+                                           word, word, [option(t, art=tokens[t]) for t in terms],
+                                           sound(word), hide_option_labels=True)
+
+    def signature(step):
+        return (step["kind"], step["target"], step["answer"], tuple(sorted(o["id"] for o in step["options"])))
+
+    syllables = [c + v for v in "aiueo" for c in "bdgjklmnprst"]
+    batches = {
+        "huruf": listening_targets(list(LETTER_NAMES), alphabet=True, upper=True),
+        "vokal": listening_targets(list("aiueo"), alphabet=True),
+        "konsonan": listening_targets([t for t in LETTER_NAMES if t not in "aiueo"], alphabet=True),
+        "akhir": final_consonants(), "suku1": listening_targets(syllables),
+        "suku2": build_words(TWO_SYLLABLES), "suku3": build_words(THREE_SYLLABLES), "ngny": digraphs(),
+    }
+    for category in catalog["categories"]:
+        lesson = category["lesson"]
+        steps = lesson["steps"]
+        scored = {signature(step) for step in steps if step["kind"] != "guided"}
+        identifier = category["id"]
+        batch = batches.get(identifier)
+        if batch is None:
+            batch = picture_questions(category["art"], identifier == "warna")
+        for step in batch:
+            key = signature(step)
+            if key not in scored:
+                steps.append(step)
+                scored.add(key)
+            if len(scored) == QUESTION_COUNT:
+                break
+        assert len(scored) == QUESTION_COUNT, category["id"]
+        number = 0
+        for step in steps:
+            if step["kind"] != "guided":
+                number += 1
+                step["question_number"] = number
+        assert number == QUESTION_COUNT, category["id"]
+        lesson["question_count"] = number

@@ -51,3 +51,11 @@ Empat klip sampel dibuat sebelum paket lengkap. Semua klip bisa dibuka sebagai s
 - Kedua paket memuat 401 klip narasi dan konfigurasi kategori. Model dan dependensi Python Supertonic digunakan pada tahap pembuatan audio.
 - APK final diuji melalui sentuhan di emulator Android 16, dalam mode pesawat dengan Wi-Fi mati. Tiga geseran tetap berada di katalog. Pengujian menandai favorit, membuka Warna, mengetuk **Dengar ulang**, memilih jawaban tepat, dan kembali ke posisi kartu yang sama.
 - Setelah aplikasi ditutup paksa dan dibuka ulang, posisi kartu, favorit, langkah latihan Warna, serta progres dan stiker dari versi sebelumnya tetap tersimpan. Uji pemutaran dengan sinyal audio dilakukan pada mixer Godot di komputer pengembangan.
+
+## Pembaruan 1.0.2 · 4 Desember 2026
+
+- Uji Godot menyelesaikan 600 soal dan 13 pengenalan dari 12 kategori, serta memeriksa 139 aktivitas lama dan 585 klip. Setiap kategori memiliki 50 soal bernomor dengan target atau pilihan yang berbeda.
+- Uji regresi mengetuk **bi** di layar pengenalan dan saat **bi** menjadi pilihan lain dalam soal. Antrean dan stream pengenalan menunjuk ke klip **bi**. Analisis formant berkas memisahkan bunyi vokal pada **ba**, **bi**, dan **bu**.
+- Uji layar pembuka memeriksa keadaan pemuatan, sapaan lokal Giga, tombol **Ayo mulai**, dan penghentian sapaan saat beralih ke beranda. Tangkapan layar pembuka diambil dari Godot Compatibility pada resolusi 1280 × 720.
+- APK versi 1.0.2 (kode 3) mencantumkan label `Abacagah : Belajar membaca anak`. Tanda tangan APK dan AAB serta struktur AAB lulus verifikasi. Skrip utama pada kedua paket identik dan kedua paket memuat 600 soal serta 585 klip lokal.
+- Android 16 menerima pemasangan APK. Uji sentuhan Android terhenti setelah emulator melaporkan beberapa proses sistem tidak merespons. Uji pemutaran dan interaksi 1.0.2 diverifikasi di Godot.
