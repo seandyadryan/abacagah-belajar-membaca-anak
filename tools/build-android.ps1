@@ -10,9 +10,17 @@ $root = Split-Path -Parent $PSScriptRoot
 $project = Join-Path $root 'game'
 $dist = Join-Path $root 'dist'
 New-Item -ItemType Directory -Force -Path $dist | Out-Null
+$android = Join-Path $project 'android'
+New-Item -ItemType Directory -Force -Path $android | Out-Null
+New-Item -ItemType File -Force -Path (Join-Path $android '.gdignore') | Out-Null
+$generatedResources = Join-Path $android 'build/res'
+if (Test-Path -LiteralPath $generatedResources) {
+    Get-ChildItem -LiteralPath $generatedResources -Filter '*.import' -File -Recurse |
+        ForEach-Object { Remove-Item -LiteralPath $_.FullName }
+}
 & $Godot --headless --path $project --editor --quit
 if ($LASTEXITCODE -ne 0) { throw 'Godot tidak berhasil mengimpor proyek.' }
-& $Godot --headless --path $project --export-debug 'APK Debug' (Join-Path $dist 'Abacagah-debug.apk')
+& $Godot --headless --path $project --export-debug 'APK Debug' (Join-Path $dist 'Abacagah-v1.0.1-debug.apk')
 if ($LASTEXITCODE -ne 0) { throw 'Ekspor APK debug gagal.' }
 if ($DebugOnly) { exit 0 }
 
@@ -35,7 +43,7 @@ try {
         $secure = Read-Host 'Kata sandi keystore rilis' -AsSecureString
         $env:GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD = [System.Net.NetworkCredential]::new('', $secure).Password
     }
-    & $Godot --headless --path $project --export-release 'AAB Rilis' (Join-Path $dist 'Abacagah-v1.0.0.aab')
+    & $Godot --headless --path $project --export-release 'AAB Rilis' (Join-Path $dist 'Abacagah-v1.0.1.aab')
     if ($LASTEXITCODE -ne 0) { throw 'Ekspor AAB rilis gagal.' }
 }
 finally {

@@ -13,6 +13,8 @@ var end_callback: Callable
 var song_timers: Array[SceneTreeTimer] = []
 var song_revision := 0
 var auditioning := false
+var cue_gap := 0.0
+var voice_revision := 0
 
 
 func _ready() -> void:
@@ -22,7 +24,7 @@ func _ready() -> void:
 	add_child(narrator)
 	add_child(music)
 	add_child(sounds)
-	narrator.finished.connect(_advance)
+	narrator.finished.connect(_finish_cue)
 	music.finished.connect(_music_ended)
 	narrator.volume_db = -2.0
 	sounds.volume_db = -11.0
@@ -83,16 +85,30 @@ func effect(id: String) -> void:
 		sounds.play()
 
 
-func speak(ids: Array, on_cue := Callable(), on_end := Callable(), mute_music := false) -> void:
+func speak(ids: Array, on_cue := Callable(), on_end := Callable(), mute_music := false, gap := 0.0) -> void:
 	stop_voice()
 	queue = ids.duplicate()
 	cursor = 0
 	cue_callback = on_cue
 	end_callback = on_end
 	auditioning = mute_music
+	cue_gap = gap
 	if not settings.get("voice", true):
 		queue.clear()
 	_advance()
+
+
+func _finish_cue() -> void:
+	if cue_gap <= 0.0 or cursor >= queue.size():
+		_advance()
+		return
+	if cue_callback.is_valid():
+		cue_callback.call(-1)
+	var revision := voice_revision
+	get_tree().create_timer(cue_gap).timeout.connect(func():
+		if revision == voice_revision:
+			_advance()
+	)
 
 
 func _advance() -> void:
@@ -118,6 +134,7 @@ func _advance() -> void:
 
 
 func stop_voice() -> void:
+	voice_revision += 1
 	narrator.stop()
 	queue.clear()
 	auditioning = false

@@ -3,9 +3,11 @@ extends "res://scripts/interface.gd"
 const Progress := preload("res://scripts/progress.gd")
 const Audio := preload("res://scripts/audio.gd")
 const CURRICULUM := "res://data/curriculum.json"
+const CATALOG := preload("res://ui/pilih_belajar.tscn")
 const TITLES := {
 	"listen": "Dengar dan sentuh", "train": "Kereta suku kata", "match": "Kata dan gambar",
 	"missing": "Isi bagian kosong", "read": "Baca bersama Giga", "story": "Tebak cerita",
+	"guided": "Baca dan tirukan",
 }
 const STICKERS := ["padi", "topi", "sepeda", "buku", "bunga"]
 
@@ -15,6 +17,10 @@ var curriculum: Dictionary = {}
 var worlds: Array = []
 var lessons: Array = []
 var common: Dictionary = {}
+var catalog_data: Dictionary = {}
+var categories: Array = []
+var category_index := -1
+var catalog_menu: Control
 var screen := "home"
 var world_index := 0
 var lesson_index := 0
@@ -55,6 +61,10 @@ func _ready() -> void:
 		curriculum = parsed
 	worlds = curriculum.get("worlds", [])
 	common = curriculum.get("common", {})
+	var catalog = JSON.parse_string(FileAccess.get_file_as_string("res://data/categories.json"))
+	if catalog is Dictionary:
+		catalog_data = catalog
+		categories = catalog.get("categories", [])
 	for world in worlds:
 		lessons.append_array(world.lessons)
 	is_demo = OS.has_feature("editor") and "--capture" in OS.get_cmdline_user_args()
@@ -120,7 +130,9 @@ func _input(event: InputEvent) -> void:
 func _go_back() -> void:
 	match screen:
 		"home": pass
-		"activity", "reward", "break", "world", "collection", "song": open_screen("map")
+		"activity", "reward": _leave_activity()
+		"catalog": _close_catalog()
+		"break", "world", "collection", "song": open_screen("map")
 		"privacy", "jump", "erase", "profiles", "jump_lessons": open_screen("parents")
 		_: open_screen("home")
 
@@ -159,6 +171,7 @@ func render() -> void:
 	train_destination = null
 	match screen:
 		"home": _home()
+		"catalog": _catalog_view()
 		"map": _map()
 		"world": _world(false)
 		"activity": _activity()
@@ -205,9 +218,7 @@ func _home() -> void:
 	words(stage, "Belajar membaca", Rect2(inner, hero_y + safe_top, content_w, 38), 27, DEEP_GREEN, true, alignment)
 	words(stage, "Abacagah", Rect2(inner - 2, hero_y + safe_top + 28, content_w + 4, 115), 86 if left_w >= 610 else 72, INK, true, alignment)
 	words(stage, "Bermain bunyi, merangkai kata,\ndan membaca cerita bersama Giga.", Rect2(inner, hero_y + safe_top + 139, content_w, 73), 29, MUTED, false, alignment, true)
-	var has_progress: bool = not str(store.profile().lesson).is_empty() or not store.profile().completed.is_empty()
-	var start_caption := "▶  Lanjutkan" if has_progress else "▶  Mulai"
-	action(stage, start_caption, Rect2(inner, hero_y + safe_top + 231, content_w, 86), _start_home, DEEP_GREEN, 37, WHITE)
+	action(stage, "▶  Mulai Belajar", Rect2(inner, hero_y + safe_top + 231, content_w, 86), _open_catalog, DEEP_GREEN, 37, WHITE)
 	action(stage, "Jelajahi Kampung", Rect2(inner, hero_y + safe_top + 329, content_w, 61), func(): open_screen("map"), GOLD, 26)
 	mascot = image(stage, "giga_greet", g)
 	var tag := Rect2(g.get_center().x - 98, minf(height - 65, g.end.y - 28), 196, 49)
@@ -218,6 +229,72 @@ func _toggle_home_voice() -> void:
 	_set_setting("voice", not store.settings.voice)
 	if store.settings.voice:
 		audio.speak([common.get("welcome", "")])
+
+
+func _open_catalog(say_hello := true) -> void:
+	category_index = -1
+	open_screen("catalog")
+	if say_hello:
+		audio.speak([catalog_data.get("welcome", "")])
+
+
+func _close_catalog() -> void:
+	if not is_demo:
+		store.save()
+	open_screen("home")
+
+
+func _catalog_view() -> void:
+	var menu = CATALOG.instantiate()
+	menu.selected.connect(_start_category)
+	menu.favorite_toggled.connect(_toggle_category_favorite)
+	menu.moved.connect(_remember_catalog_scroll)
+	menu.back_requested.connect(_close_catalog)
+	menu.scroll_started.connect(func(): audio.effect("tap"))
+	stage.add_child(menu)
+	catalog_menu = menu
+	var profile := store.profile()
+	menu.configure(categories, profile.favorites, float(profile.catalog_scroll), ui_size)
+
+
+func _remember_catalog_scroll(offset: float) -> void:
+	store.profile().catalog_scroll = offset
+
+
+func _toggle_category_favorite(index: int) -> void:
+	var key: String = categories[index].id
+	var favorites: Dictionary = store.profile().favorites
+	var enabled := not favorites.has(key)
+	if enabled:
+		favorites[key] = true
+	else:
+		favorites.erase(key)
+	catalog_menu.set_favorite(index, enabled)
+	audio.effect("tap")
+	if not is_demo:
+		store.save()
+
+
+func _start_category(index: int) -> void:
+	if index < 0 or index >= categories.size():
+		return
+	category_index = index
+	var category: Dictionary = categories[index]
+	var practice: Dictionary = category.lesson
+	world_index = int(category.world)
+	step_index = clampi(int(store.profile().category_steps.get(category.id, 0)), 0, practice.steps.size() - 1)
+	if not is_demo:
+		store.save()
+	prepare_step()
+	open_screen("activity")
+	audio.effect("tap")
+	_narrate_prompt([category.voice])
+
+
+func _active_lesson() -> Dictionary:
+	if category_index >= 0:
+		return categories[category_index].lesson
+	return lessons[lesson_index]
 
 
 func _start_home() -> void:
@@ -257,6 +334,7 @@ func _map() -> void:
 		words(card, str(data.title), Rect2(9, card_h * 0.57, card_w - 18, 50), 28 if portrait else 25, INK, true, HORIZONTAL_ALIGNMENT_CENTER, true)
 		badge(card, "%s / %s" % [completed, data.lessons.size()], Rect2(card_w / 2.0 - 44, card_h - 57, 88, 39), PAPER, DEEP_GREEN, 20)
 	var bottom := ui_size.y - 84
+	action(stage, "Lanjutkan Pelajaran", Rect2((width - 268) * .5, bottom, 268, 62), _start_home, DEEP_GREEN, 24, WHITE)
 	action(stage, "★  Buku Stiker", Rect2(margin, bottom, 235, 62), func(): open_screen("collection"), GOLD)
 	action(stage, "♪  Ayo Bernyanyi", Rect2(width - margin - 272, bottom, 272, 62), func(): open_screen("song"), GREEN)
 
@@ -302,6 +380,7 @@ func _unlocked(index: int) -> bool:
 func start_lesson(index: int, resume: bool = true) -> void:
 	if not _unlocked(index):
 		return
+	category_index = -1
 	var p := store.profile()
 	lesson_index = index
 	var count := 0
@@ -326,7 +405,7 @@ func start_lesson(index: int, resume: bool = true) -> void:
 
 
 func current_step() -> Dictionary:
-	return alternate if not alternate.is_empty() else lessons[lesson_index].steps[step_index]
+	return alternate if not alternate.is_empty() else _active_lesson().steps[step_index]
 
 
 func prepare_step() -> void:
@@ -372,7 +451,10 @@ func _narrate_prompt(prefix: Array = []) -> void:
 	_reset_word_highlight()
 	var ids := prefix.duplicate()
 	ids.append(item.get("voice", ""))
-	if (item.kind == "read" or (item.kind == "story" and item.lines.size() == 1)) and not item.get("lines", []).is_empty():
+	if item.kind == "guided":
+		_pose("giga_listen", true)
+		audio.speak(ids, Callable(), _play_guided)
+	elif (item.kind == "read" or (item.kind == "story" and item.lines.size() == 1)) and not item.get("lines", []).is_empty():
 		_pose("giga_listen", true)
 		audio.speak(ids, Callable(), _read_aloud)
 	else:
@@ -422,13 +504,64 @@ func _tap_word(index: int, id: String) -> void:
 	)
 
 
+func _play_guided() -> void:
+	if screen != "activity" or current_step().kind != "guided":
+		return
+	var item := current_step()
+	_pose("giga_listen", true)
+	audio.speak(item.sequence, func(cue: int):
+		_highlight_word(int(item.highlights[cue]) if cue >= 0 else -1)
+	, func():
+		_reset_word_highlight()
+		_pose("giga")
+	, true, float(item.gap))
+
+
+func _tap_segment(index: int) -> void:
+	var data := current_step()
+	var cue: int = maxi(0, data.highlights.find(index))
+	var highlight: int = int(data.highlights[cue])
+	audio.effect("tap")
+	audio.speak([data.sequence[cue]], func(_at: int): _highlight_word(highlight), _reset_word_highlight, true)
+
+
+func _guided(data: Dictionary, rect: Rect2) -> void:
+	var area := rect
+	if not str(data.get("art", "")).is_empty():
+		var picture_width := rect.size.x * .24
+		image(stage, str(data.art), Rect2(rect.end.x - picture_width, rect.position.y + 12, picture_width, rect.size.y - 24))
+		area.size.x -= picture_width + 12
+	var tiles: Array = data.segments
+	var joined: bool = data.joined
+	var height := minf(133, area.size.y - 20)
+	var y := area.get_center().y - height * .5
+	var font_px := 62 if tiles.size() <= 3 else 43
+	var widths: Array[float] = []
+	var full := 0.0
+	var gap := 0.0 if joined else 12.0
+	for segment in tiles:
+		var measured := heavy.get_string_size(str(segment), HORIZONTAL_ALIGNMENT_LEFT, -1, font_px).x
+		var tile_width := measured + 4 if joined else (area.size.x - gap * (tiles.size() - 1)) / tiles.size()
+		widths.append(tile_width)
+		full += tile_width + gap
+	var x := area.get_center().x - (full - gap) * .5
+	panel(stage, Rect2(area.position.x, y - 13, area.size.x, height + 26), LILAC, 26)
+	for index in range(tiles.size()):
+		var button := action(stage, str(tiles[index]), Rect2(x, y, widths[index], height),
+			_tap_segment.bind(index), Color.TRANSPARENT, font_px)
+		button.add_theme_stylebox_override("normal", box_style(Color.TRANSPARENT, 13))
+		word_nodes.append(button)
+		x += widths[index] + gap
+
+
 func _activity() -> void:
-	var current_lesson: Dictionary = lessons[lesson_index]
+	var current_lesson := _active_lesson()
 	var data := current_step()
 	var accent: Color = WORLD_COLORS[world_index]
 	var width := ui_size.x
 	var height := ui_size.y
-	section_header(str(worlds[world_index].title), func(): open_screen("map"), "%d / %d" % [step_index + 1, current_lesson.steps.size()])
+	var activity_title := str(categories[category_index].title if category_index >= 0 else worlds[world_index].title)
+	section_header(activity_title, _leave_activity, "%d / %d" % [step_index + 1, current_lesson.steps.size()])
 	var card := Rect2(width * 0.29, 97, width * 0.71 - 31, height - 188)
 	var mascot_rect := Rect2(16, height * 0.36, width * 0.28, height * 0.53)
 	if portrait:
@@ -442,8 +575,8 @@ func _activity() -> void:
 	var h := card.size.y - 39
 	var title: String = TITLES.get(data.kind, "")
 	badge(stage, title, Rect2(x, y, minf(243, w * 0.42), 38), accent, INK, 20)
-	var speaker := "▶  Putar bacaan" if data.kind in ["story", "read"] else "▶  Dengar ulang"
-	action(stage, speaker, Rect2(x + w - 188, y - 4, 188, 49), _replay, GREEN, 23)
+	var speaker := "▶  Putar bacaan" if data.kind in ["story", "read", "guided"] else "▶  Dengar ulang"
+	action(stage, speaker, Rect2(x + w - 209, y - 5, 209, 55), _replay, GREEN, 23)
 	var prompt := str(data.prompt)
 	if data.get("reveal_art", false) and tries > 0 and not str(data.get("art", "")).is_empty():
 		image(stage, str(data.art), Rect2(x + w - 146, y + 50, 142, 105))
@@ -451,6 +584,7 @@ func _activity() -> void:
 	var body := Rect2(x, y + 143, w, h - 143)
 	match str(data.kind):
 		"train": _train(data, body)
+		"guided": _guided(data, body)
 		"read", "story": _reading(data, body)
 		_: _choice_layout(data, body)
 	var bottom := height - 76
@@ -463,8 +597,8 @@ func _activity() -> void:
 		words(stage, feedback_text, band.grow(-8), 22, INK, true, HORIZONTAL_ALIGNMENT_CENTER, true)
 	if result == "correct":
 		action(stage, "Lanjut  ›", Rect2(width - 180, bottom, 150, 55), _after_correct, DEEP_GREEN, 27, WHITE)
-	elif data.kind == "read" and options.is_empty():
-		action(stage, "Sudah baca  ✓", Rect2(width - 237, bottom, 207, 55), _confirm_read, DEEP_GREEN, 24, WHITE)
+	elif data.kind in ["read", "guided"] and options.is_empty():
+		action(stage, "Sudah dengar  ✓" if data.kind == "guided" else "Sudah baca  ✓", Rect2(width - 237, bottom, 207, 55), _confirm_read, DEEP_GREEN, 24, WHITE)
 
 
 func _replay() -> void:
@@ -642,8 +776,8 @@ func _wrong(id: String) -> void:
 	tries += 1
 	attempt_mistakes += 1
 	var profile := store.profile()
-	var mistake_key: String = "%s/%d" % [lessons[lesson_index].id, step_index]
-	var row: Dictionary = profile.mistakes.get(mistake_key, {"count": 0, "target": str(item.get("target", item.prompt)), "lesson": str(lessons[lesson_index].title)})
+	var mistake_key: String = "%s/%d" % [_active_lesson().id, step_index]
+	var row: Dictionary = profile.mistakes.get(mistake_key, {"count": 0, "target": str(item.get("target", item.prompt)), "lesson": str(_active_lesson().title)})
 	row.count = int(row.count) + 1
 	profile.mistakes[mistake_key] = row
 	if not is_demo:
@@ -677,7 +811,7 @@ func _retry_step(item: Dictionary, missed: String) -> Dictionary:
 	if item.has("retry"):
 		return item.retry
 	for i in range(step_index - 1, -1, -1):
-		var previous: Dictionary = lessons[lesson_index].steps[i]
+		var previous: Dictionary = _active_lesson().steps[i]
 		if previous.kind == item.kind and previous.target != item.target:
 			return previous
 	var practice := item.duplicate(true)
@@ -693,7 +827,7 @@ func _correct(id: String) -> void:
 	mascot_pose = "giga_celebrate"
 	feedback_text = str(item.get("feedback", "✓  Bagus! Kamu berhasil."))
 	var p := store.profile()
-	var lesson: Dictionary = lessons[lesson_index]
+	var lesson := _active_lesson()
 	var key := "%s/%d" % [lesson.id, step_index]
 	p.done[key] = true
 	p.last_title = lesson.title
@@ -701,15 +835,21 @@ func _correct(id: String) -> void:
 	stats.activities = int(stats.activities) + 1
 	stats.mistakes = int(stats.mistakes) + attempt_mistakes
 	p.stats[lesson.id] = stats
-	p.step = step_index + 1
-	if step_index + 1 == lesson.steps.size():
-		p.completed[lesson.id] = true
-		p.stickers[lesson.id] = STICKERS[world_index]
-		if lesson_index + 1 < lessons.size() and _unlocked(lesson_index + 1):
-			p.lesson = lessons[lesson_index + 1].id
-		else:
-			p.lesson = ""
-		p.step = 0
+	if category_index >= 0:
+		var category: Dictionary = categories[category_index]
+		p.category_steps[category.id] = step_index + 1 if step_index + 1 < lesson.steps.size() else 0
+		if step_index + 1 == lesson.steps.size():
+			p.completed[lesson.id] = true
+	else:
+		p.step = step_index + 1
+		if step_index + 1 == lesson.steps.size():
+			p.completed[lesson.id] = true
+			p.stickers[lesson.id] = STICKERS[world_index]
+			if lesson_index + 1 < lessons.size() and _unlocked(lesson_index + 1):
+				p.lesson = lessons[lesson_index + 1].id
+			else:
+				p.lesson = ""
+			p.step = 0
 	if not is_demo:
 		store.save()
 	render()
@@ -726,15 +866,15 @@ func _correct(id: String) -> void:
 func _after_correct() -> void:
 	if result != "correct":
 		return
-	if step_index + 1 == lessons[lesson_index].steps.size():
+	if step_index + 1 == _active_lesson().steps.size():
 		session_count += 1
 		open_screen("reward")
 		audio.effect("finish")
 		get_tree().create_timer(0.56).timeout.connect(func():
-			if screen == "reward":
+			if screen == "reward" and category_index < 0:
 				audio.effect("sticker")
 		)
-		audio.speak([common.get("finish", "")])
+		audio.speak([catalog_data.get("finished", "") if category_index >= 0 else common.get("finish", "")])
 		return
 	if current_step().kind in ["read", "story"]:
 		audio.effect("page")
@@ -745,11 +885,14 @@ func _after_correct() -> void:
 
 
 func _leave_activity() -> void:
-	open_screen("map")
+	if category_index >= 0:
+		_open_catalog(false)
+	else:
+		open_screen("map")
 
 
 func _reward(rest: bool) -> void:
-	section_header("Saatnya istirahat" if rest else "Pelajaran selesai!", func(): open_screen("map"))
+	section_header("Saatnya istirahat" if rest else "Pelajaran selesai!", _leave_activity)
 	var width := ui_size.x
 	var height := ui_size.y
 	var panel_x := width * 0.45 if not portrait else width * 0.13
@@ -761,17 +904,22 @@ func _reward(rest: bool) -> void:
 		mascot_area = Rect2(width * 0.19, height * 0.055, width * 0.62, height * 0.38)
 	mascot = image(stage, "giga_listen" if rest else "giga_celebrate", mascot_area)
 	panel(stage, card, PAPER, 37, Color("#ffffff"), 3)
-	var art_id: String = "giga" if rest else STICKERS[world_index]
+	var art_id: String = "giga" if rest or category_index >= 0 else STICKERS[world_index]
 	image(stage, art_id, Rect2(panel_x + panel_w / 2.0 - 69, panel_y + 17, 138, 132))
-	var heading := "Rehat sebentar, yuk." if rest else "Stiker baru!"
+	var heading := "Rehat sebentar, yuk." if rest else ("Latihan selesai!" if category_index >= 0 else "Stiker baru!")
 	words(stage, heading, Rect2(panel_x + 18, panel_y + 146, panel_w - 36, 57), 47, INK, true, HORIZONTAL_ALIGNMENT_CENTER)
-	var sub := "Minum air atau regangkan badan." if rest else "%s selesai." % lessons[lesson_index].title
+	var sub := "Minum air atau regangkan badan." if rest else "%s selesai." % _active_lesson().title
 	words(stage, sub, Rect2(panel_x + 22, panel_y + 210, panel_w - 44, 50), 25, MUTED, false, HORIZONTAL_ALIGNMENT_CENTER, true)
 	var primary := "Lanjutkan" if rest else "Pelajaran berikutnya"
 	var callback := _continue_from_break if rest else _next_lesson
-	if lesson_index + 1 >= lessons.size():
+	if category_index >= 0:
+		primary = "Kembali ke Pilih Belajar"
+		callback = _leave_activity
+	elif lesson_index + 1 >= lessons.size():
 		primary = "Kembali ke kampung"
 	action(stage, primary, Rect2(panel_x + 37, panel_y + 274, panel_w - 74, 62), callback, DEEP_GREEN, 28, WHITE)
+	if category_index >= 0:
+		return
 	var second := "Lanjut nanti" if rest else "Buka Buku Stiker"
 	action(stage, second, Rect2(panel_x + 37, panel_y + 349, panel_w - 74, 56), func(): open_screen("home" if rest else "collection"), GOLD, 25)
 
@@ -1039,7 +1187,7 @@ func _parent_start(index: int) -> void:
 func _erase() -> void:
 	var list := _parent_layout("Konfirmasi hapus progres", func(): open_screen("parents"))
 	row_label(list, "Hapus progres %s?" % _profile_name(store.active), 35, true)
-	row_label(list, "Riwayat pelajaran, aktivitas yang selesai, dan stiker profil ini akan dihapus dari perangkat.", 25)
+	row_label(list, "Riwayat pelajaran, aktivitas, favorit, dan stiker profil ini akan dihapus dari perangkat.", 25)
 	row_action(list, "Simpan progres", func(): open_screen("parents"), GREEN)
 	row_action(list, "Ya, hapus progres profil ini", _clear_progress, Color("#f5cec8"))
 
@@ -1053,7 +1201,7 @@ func _clear_progress() -> void:
 func _privacy() -> void:
 	var list := _parent_layout("Privasi dan kredit", func(): open_screen("parents"))
 	row_label(list, "PT Deploy Dulu Pulang Nanti", 31, true)
-	row_label(list, "Abacagah menyimpan nama panggilan opsional, avatar, pengaturan, hasil aktivitas, dan stiker secara lokal di perangkat. Game berjalan tanpa akun, iklan, analitik, kamera, mikrofon, atau pengiriman data lewat jaringan.")
+	row_label(list, "Abacagah menyimpan nama panggilan opsional, avatar, pengaturan, hasil aktivitas, favorit, dan stiker secara lokal di perangkat. Game berjalan tanpa akun, iklan, analitik, kamera, mikrofon, atau pengiriman data lewat jaringan.")
 	row_label(list, "Data belajar tersimpan sampai progres dihapus melalui Area Orang Tua atau data aplikasi dihapus lewat pengaturan Android. Menghapus data aplikasi juga menghapus profil dan pengaturan lokal.")
 	row_label(list, "Dukungan privasi: seandyadryan2@gmail.com")
-	row_label(list, "Ilustrasi dan musik: karya orisinal untuk Abacagah. Narasi: sintesis bahasa Indonesia. Font: Atkinson Hyperlegible Next, SIL Open Font License 1.1.")
+	row_label(list, "Ilustrasi dan musik: karya orisinal untuk Abacagah. Suara Giga dihasilkan oleh AI dalam bahasa Indonesia (Supertonic 3). Font: Atkinson Hyperlegible Next, SIL Open Font License 1.1.")

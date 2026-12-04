@@ -18,6 +18,7 @@ func profile() -> Dictionary:
 func new_profile(avatar: int) -> Dictionary:
 	return {
 		"name": "", "avatar": avatar, "lesson": "", "step": 0, "override": 0,
+		"favorites": {}, "category_steps": {}, "catalog_scroll": 0.0,
 		"last_title": "Belum ada aktivitas selesai", "completed": {}, "stickers": {}, "mistakes": {}, "stats": {}, "done": {},
 	}
 

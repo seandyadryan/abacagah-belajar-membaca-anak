@@ -16,7 +16,9 @@ func check(value: bool, message: String) -> void:
 
 
 func check_voice(game, id: String, context: String) -> void:
-	check(game.audio.clip(id) != null, "%s: klip %s tidak bisa dimuat" % [context, id])
+	var stream: AudioStream = game.audio.clip(id)
+	check(stream is AudioStreamOggVorbis and stream.get_length() > 0.12,
+		"%s: klip Ogg %s kosong atau tidak bisa dimuat" % [context, id])
 
 
 func _validate_steps(game, chapter_id: String, step: Dictionary) -> void:
@@ -29,13 +31,20 @@ func _validate_steps(game, chapter_id: String, step: Dictionary) -> void:
 	for choice in step.options:
 		check(not choices.has(choice.id), "%s: pilihan duplikat %s" % [chapter_id, choice.id])
 		choices[choice.id] = choice.label
-		check_voice(game, choice.voice, chapter_id)
+		if choice.has("voice"):
+			check_voice(game, choice.voice, chapter_id)
 		if choice.has("art"):
 			check(game.texture(choice.art) != null, "%s: gambar %s hilang" % [chapter_id, choice.art])
 	if not choices.is_empty():
 		check(choices.has(step.answer), "%s: jawaban tidak ada dalam pilihan" % chapter_id)
 	for part in step.get("parts", []):
 		check(part in choices.values(), "%s: gerbong %s hilang" % [chapter_id, part])
+	for cue in step.get("sequence", []):
+		check_voice(game, cue, chapter_id)
+	if step.kind == "guided":
+		check(step.sequence.size() == step.highlights.size(), "Sorotan dan klip panduan berbeda jumlahnya")
+		for highlight in step.highlights:
+			check(highlight >= 0 and highlight < step.segments.size(), "Indeks sorotan panduan salah")
 	for cue in step.get("part_voices", []):
 		check_voice(game, cue, chapter_id)
 	for line in step.get("lines", []):
@@ -76,9 +85,21 @@ func _run() -> void:
 				count += 1
 
 	check(not game._unlocked(1), "Pelajaran kedua terbuka sebelum belajar")
+	var capture := AudioEffectCapture.new()
+	var capture_index := AudioServer.get_bus_effect_count(0)
+	AudioServer.add_bus_effect(0, capture)
 	game._start_home()
 	check(game.screen == "activity" and game.step_index == 0, "Satu ketukan Mulai gagal")
 	check(game.audio.narrator.playing, "Sapaan tidak diputar")
+	await create_timer(0.35).timeout
+	check(game.audio.narrator.get_playback_position() > 0.05, "Dekode narasi lokal tidak maju")
+	var peak := 0.0
+	var frames := capture.get_frames_available()
+	if frames > 0:
+		for frame in capture.get_buffer(frames):
+			peak = maxf(peak, maxf(absf(frame.x), absf(frame.y)))
+	AudioServer.remove_bus_effect(0, capture_index)
+	check(peak > 0.005, "Narasi lokal tidak menghasilkan sinyal pada mixer Godot")
 	var first_step: Dictionary = game.current_step()
 	var wrong: String = str(first_step.options[1].id)
 	game._choose(wrong)
@@ -154,6 +175,7 @@ func _run() -> void:
 	cleaned.path = game.store.path
 	cleaned.load_data()
 	check(cleaned.profile().stickers.is_empty() and cleaned.profiles.size() == 3, "Hapus progres mengubah profil lain")
+	await _test_catalog(game)
 	game.audio.stop_all()
 	for suffix in ["", ".bak", ".tmp"]:
 		var local := ProjectSettings.globalize_path(game.store.path + suffix)
@@ -161,4 +183,132 @@ func _run() -> void:
 			DirAccess.remove_absolute(local)
 	print("Diperiksa: %d pelajaran, %d aktivitas, %d klip. Kegagalan: %d." %
 		[game.lessons.size(), count, game.audio.voices.size(), failures.size()])
+	await create_timer(0.65).timeout
+	game.queue_free()
+	await process_frame
+	await process_frame
 	quit(0 if failures.is_empty() else 1)
+
+
+func _mouse_button(down: bool, at: Vector2) -> InputEventMouseButton:
+	var event := InputEventMouseButton.new()
+	event.button_index = MOUSE_BUTTON_LEFT
+	event.pressed = down
+	event.position = at
+	return event
+
+
+func _touch_button(down: bool, at: Vector2) -> InputEventScreenTouch:
+	var event := InputEventScreenTouch.new()
+	event.pressed = down
+	event.position = at
+	return event
+
+
+func _test_catalog(game) -> void:
+	var expected := ["huruf", "vokal", "konsonan", "akhir", "suku1", "suku2",
+		"suku3", "ngny", "hewan", "sayur", "buah", "warna"]
+	check(game.categories.map(func(c): return c.id) == expected, "Urutan 12 kategori keliru")
+	var number := 0
+	for entry in game.categories:
+		check_voice(game, entry.voice, entry.id)
+		for identifier in entry.art:
+			check(game.texture(identifier) != null, "Ilustrasi katalog hilang: " + identifier)
+		for step in entry.lesson.steps:
+			_validate_steps(game, entry.lesson.id, step)
+			number += 1
+	game.store.profiles = [game.store.new_profile(0), game.store.new_profile(1)]
+	game.store.active = 0
+	game.open_screen("home")
+	var launch: Button
+	for child in game.stage.get_children():
+		if child is Button and child.text.contains("Mulai Belajar"):
+			launch = child
+			break
+	check(launch != null, "Mulai Belajar belum tersedia dari homescreen")
+	if launch == null:
+		return
+	launch.pressed.emit()
+	check(game.screen == "catalog" and game.catalog_menu.cards.size() == 12, "Mulai Belajar gagal membuka katalog")
+	var menu = game.catalog_menu
+	check(menu.tally.text.ends_with("0"), "Favorit profil baru bukan nol")
+	var heart_at: Vector2 = menu.cards[0].favorite_rect.get_center()
+	menu.rail.gui_input.emit(_mouse_button(true, heart_at))
+	menu.rail.gui_input.emit(_mouse_button(false, heart_at))
+	check(game.screen == "catalog" and game.store.profile().favorites.has("huruf") and menu.tally.text.ends_with("1"),
+		"Menekan hati tidak memperbarui favorit secara terpisah")
+	var first := Vector2(menu.rail.size.x - 38.0, 210)
+	var last := Vector2(34, 205)
+	var motion := InputEventMouseMotion.new()
+	motion.position = last
+	for index in range(2):
+		menu.rail.gui_input.emit(_mouse_button(true, first))
+		menu.rail.gui_input.emit(motion)
+		menu.rail.gui_input.emit(_mouse_button(false, last))
+	check(game.screen == "catalog" and is_equal_approx(menu.offset, menu.maximum), "Swipe membuka kartu atau tidak mencapai Warna")
+	menu.set_scroll(0)
+	var touch_first: Vector2 = menu.rail.global_position + first
+	var touch_last: Vector2 = menu.rail.global_position + last
+	for index in range(3):
+		menu._input(_touch_button(true, touch_first))
+		if index == 0:
+			var drag := InputEventScreenDrag.new()
+			drag.position = touch_last
+			menu._input(drag)
+		menu._input(_touch_button(false, touch_last))
+	check(game.screen == "catalog" and is_equal_approx(menu.offset, menu.maximum),
+		"Geser layar sentuh membuka kartu atau tidak mencapai Warna")
+	var right: float = 11 * (menu.card_width + menu.GAP) - menu.offset + menu.card_width * .5
+	var choice: Vector2 = menu.rail.global_position + Vector2(right, 211)
+	menu._input(_touch_button(true, choice))
+	menu._input(_touch_button(false, choice))
+	check(game.screen == "activity" and game.category_index == 11, "Kartu Warna tidak bisa dibuka")
+	check(game.audio.narrator.playing, "Nama kategori atau instruksi Warna tidak mulai")
+	game._replay()
+	await create_timer(.35).timeout
+	check(game.audio.narrator.get_playback_position() > .04, "Tombol Dengar ulang tidak memutar audio lokal")
+	game._choose(str(game.current_step().answer))
+	game._after_correct()
+	game._leave_activity()
+	check(game.screen == "catalog" and is_equal_approx(game.catalog_menu.offset, game.catalog_menu.maximum),
+		"Posisi setelah pelajaran tidak dipulihkan")
+	var restored := Progress.new()
+	restored.path = game.store.path
+	restored.load_data()
+	check(restored.profile().favorites.has("huruf") and int(restored.profile().category_steps.warna) == 1
+		and int(restored.profile().catalog_scroll) > 400, "Favorit, progres kategori, atau posisi gagal dipulihkan")
+	check(restored.profiles[1].favorites.is_empty(), "Favorit bocor ke profil lain")
+	game._start_category(5)
+	check(game.current_step().sequence.size() == 3 and game.word_nodes.size() == 3,
+		"Bo, la, dan bola belum berupa tiga klip dan tiga sorotan")
+	game.audio.stop_voice()
+	game._play_guided()
+	check(game.audio.cue_gap == .5, "Jeda suku kata berubah")
+	var old_revision: int = game.audio.voice_revision
+	game._tap_segment(1)
+	check(game.audio.voice_revision > old_revision and game.audio.queue.size() == 1,
+		"Ketukan cepat tidak membatalkan antrean lama")
+	game._set_setting("voice", false)
+	for index in range(game.categories.size()):
+		game._start_category(index)
+		check(game.screen == "activity", "Kategori tidak terbuka")
+		while game.screen == "activity":
+			var active: Dictionary = game.current_step()
+			if active.kind == "guided":
+				game._confirm_read()
+			elif active.kind == "train":
+				for part in active.parts:
+					for option in game.options:
+						if option.label == part:
+							game._select_part(option)
+							break
+					game._place_part()
+			else:
+				game._choose(str(active.answer))
+			if game.result != "correct":
+				check(false, "Kegiatan tidak dapat diselesaikan: " + str(active.prompt))
+				break
+			game._after_correct()
+		check(game.screen == "reward", "Kategori tidak mencapai layar selesai")
+		game._leave_activity()
+	print("Katalog: %d kategori dan %d kegiatan diperiksa." % [game.categories.size(), number])

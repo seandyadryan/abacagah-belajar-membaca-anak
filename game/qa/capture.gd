@@ -41,6 +41,13 @@ func _run() -> void:
 	game.store.settings.music = false
 	game.store.settings.effects = false
 	game.store.settings.motion = false
+	if "--catalog-only" in OS.get_cmdline_user_args():
+		game._open_catalog(false)
+		await _save("01-pilih-belajar-awal")
+		game.catalog_menu.set_scroll(game.catalog_menu.maximum)
+		await _save("02-pilih-belajar-akhir")
+		get_tree().quit()
+		return
 	await _save("01-home")
 	game.open_screen("map")
 	await _save("02-map")

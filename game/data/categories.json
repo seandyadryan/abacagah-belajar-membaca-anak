@@ -1,0 +1,1782 @@
+{
+  "welcome": "catalog_welcome",
+  "finished": "catalog_finished",
+  "categories": [
+    {
+      "id": "huruf",
+      "title": "Huruf",
+      "label": "Huruf",
+      "frame": "#ffc180",
+      "face": "#fff0da",
+      "ribbon": "#a54a20",
+      "tokens": [
+        "A a",
+        "B b",
+        "C c",
+        "D d"
+      ],
+      "art": [],
+      "world": 0,
+      "voice": "catalog_huruf",
+      "lesson": {
+        "id": "praktik-huruf",
+        "title": "Huruf",
+        "steps": [
+          {
+            "kind": "listen",
+            "prompt": "Sentuh huruf yang Giga sebut.",
+            "voice": "v0285",
+            "target": "a",
+            "target_voice": "v0284",
+            "options": [
+              {
+                "id": "a",
+                "label": "A a"
+              },
+              {
+                "id": "b",
+                "label": "B b"
+              },
+              {
+                "id": "c",
+                "label": "C c"
+              },
+              {
+                "id": "d",
+                "label": "D d"
+              }
+            ],
+            "answer": "a",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": false
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh huruf yang Giga sebut.",
+            "voice": "v0287",
+            "target": "b",
+            "target_voice": "v0286",
+            "options": [
+              {
+                "id": "b",
+                "label": "B b"
+              },
+              {
+                "id": "a",
+                "label": "A a"
+              },
+              {
+                "id": "c",
+                "label": "C c"
+              },
+              {
+                "id": "d",
+                "label": "D d"
+              }
+            ],
+            "answer": "b",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": false
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh huruf yang Giga sebut.",
+            "voice": "v0289",
+            "target": "c",
+            "target_voice": "v0288",
+            "options": [
+              {
+                "id": "c",
+                "label": "C c"
+              },
+              {
+                "id": "a",
+                "label": "A a"
+              },
+              {
+                "id": "b",
+                "label": "B b"
+              },
+              {
+                "id": "d",
+                "label": "D d"
+              }
+            ],
+            "answer": "c",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": false
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh huruf yang Giga sebut.",
+            "voice": "v0291",
+            "target": "d",
+            "target_voice": "v0290",
+            "options": [
+              {
+                "id": "d",
+                "label": "D d"
+              },
+              {
+                "id": "a",
+                "label": "A a"
+              },
+              {
+                "id": "b",
+                "label": "B b"
+              },
+              {
+                "id": "c",
+                "label": "C c"
+              }
+            ],
+            "answer": "d",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "vokal",
+      "title": "Huruf Vokal",
+      "label": "Huruf\nVokal",
+      "frame": "#d9e785",
+      "face": "#f4facd",
+      "ribbon": "#526e21",
+      "tokens": [
+        "a",
+        "i",
+        "u",
+        "e",
+        "o"
+      ],
+      "art": [],
+      "world": 0,
+      "voice": "catalog_vokal",
+      "lesson": {
+        "id": "praktik-vokal",
+        "title": "Huruf Vokal",
+        "steps": [
+          {
+            "kind": "listen",
+            "prompt": "Sentuh huruf yang kamu dengar.",
+            "voice": "v0293",
+            "target": "a",
+            "target_voice": "bunyi_a",
+            "options": [
+              {
+                "id": "a",
+                "label": "a",
+                "voice": "bunyi_a"
+              },
+              {
+                "id": "i",
+                "label": "i",
+                "voice": "bunyi_i"
+              },
+              {
+                "id": "u",
+                "label": "u",
+                "voice": "bunyi_u"
+              }
+            ],
+            "answer": "a",
+            "hint": "Dengarkan lagi bunyinya. Cari kartu a.",
+            "hint_voice": "v0004",
+            "art": "",
+            "stimulus": "bunyi_a",
+            "feedback": "✓ Betul! Kamu menemukan a."
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh huruf yang kamu dengar.",
+            "voice": "v0294",
+            "target": "i",
+            "target_voice": "bunyi_i",
+            "options": [
+              {
+                "id": "i",
+                "label": "i",
+                "voice": "bunyi_i"
+              },
+              {
+                "id": "a",
+                "label": "a",
+                "voice": "bunyi_a"
+              },
+              {
+                "id": "u",
+                "label": "u",
+                "voice": "bunyi_u"
+              }
+            ],
+            "answer": "i",
+            "hint": "Dengarkan lagi bunyinya. Cari kartu i.",
+            "hint_voice": "v0012",
+            "art": "",
+            "stimulus": "bunyi_i",
+            "feedback": "✓ Betul! Kamu menemukan i."
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh huruf yang kamu dengar.",
+            "voice": "v0295",
+            "target": "u",
+            "target_voice": "bunyi_u",
+            "options": [
+              {
+                "id": "u",
+                "label": "u",
+                "voice": "bunyi_u"
+              },
+              {
+                "id": "a",
+                "label": "a",
+                "voice": "bunyi_a"
+              },
+              {
+                "id": "i",
+                "label": "i",
+                "voice": "bunyi_i"
+              }
+            ],
+            "answer": "u",
+            "hint": "Dengarkan lagi bunyinya. Cari kartu u.",
+            "hint_voice": "v0015",
+            "art": "",
+            "stimulus": "bunyi_u",
+            "feedback": "✓ Betul! Kamu menemukan u."
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh huruf yang kamu dengar.",
+            "voice": "v0296",
+            "target": "e",
+            "target_voice": "bunyi_e",
+            "options": [
+              {
+                "id": "e",
+                "label": "e",
+                "voice": "bunyi_e"
+              },
+              {
+                "id": "a",
+                "label": "a",
+                "voice": "bunyi_a"
+              },
+              {
+                "id": "i",
+                "label": "i",
+                "voice": "bunyi_i"
+              }
+            ],
+            "answer": "e",
+            "hint": "Dengarkan lagi bunyinya. Cari kartu e.",
+            "hint_voice": "v0019",
+            "art": "",
+            "stimulus": "bunyi_e",
+            "feedback": "✓ Betul! Kamu menemukan e."
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh huruf yang kamu dengar.",
+            "voice": "v0297",
+            "target": "o",
+            "target_voice": "bunyi_o",
+            "options": [
+              {
+                "id": "o",
+                "label": "o",
+                "voice": "bunyi_o"
+              },
+              {
+                "id": "a",
+                "label": "a",
+                "voice": "bunyi_a"
+              },
+              {
+                "id": "i",
+                "label": "i",
+                "voice": "bunyi_i"
+              }
+            ],
+            "answer": "o",
+            "hint": "Dengarkan lagi bunyinya. Cari kartu o.",
+            "hint_voice": "v0029",
+            "art": "",
+            "stimulus": "bunyi_o",
+            "feedback": "✓ Betul! Kamu menemukan o."
+          }
+        ]
+      }
+    },
+    {
+      "id": "konsonan",
+      "title": "Huruf Konsonan",
+      "label": "Huruf\nKonsonan",
+      "frame": "#91d1f0",
+      "face": "#e2f5fc",
+      "ribbon": "#207399",
+      "tokens": [
+        "b",
+        "d",
+        "m",
+        "s",
+        "k"
+      ],
+      "art": [],
+      "world": 1,
+      "voice": "catalog_konsonan",
+      "lesson": {
+        "id": "praktik-konsonan",
+        "title": "Huruf Konsonan",
+        "steps": [
+          {
+            "kind": "listen",
+            "prompt": "Sentuh huruf yang Giga sebut.",
+            "voice": "v0287",
+            "target": "b",
+            "target_voice": "v0286",
+            "options": [
+              {
+                "id": "b",
+                "label": "b"
+              },
+              {
+                "id": "d",
+                "label": "d"
+              },
+              {
+                "id": "m",
+                "label": "m"
+              },
+              {
+                "id": "s",
+                "label": "s"
+              }
+            ],
+            "answer": "b",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": false
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh huruf yang Giga sebut.",
+            "voice": "v0291",
+            "target": "d",
+            "target_voice": "v0290",
+            "options": [
+              {
+                "id": "d",
+                "label": "d"
+              },
+              {
+                "id": "b",
+                "label": "b"
+              },
+              {
+                "id": "m",
+                "label": "m"
+              },
+              {
+                "id": "s",
+                "label": "s"
+              }
+            ],
+            "answer": "d",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": false
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh huruf yang Giga sebut.",
+            "voice": "v0300",
+            "target": "m",
+            "target_voice": "v0299",
+            "options": [
+              {
+                "id": "m",
+                "label": "m"
+              },
+              {
+                "id": "b",
+                "label": "b"
+              },
+              {
+                "id": "d",
+                "label": "d"
+              },
+              {
+                "id": "s",
+                "label": "s"
+              }
+            ],
+            "answer": "m",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": false
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh huruf yang Giga sebut.",
+            "voice": "v0302",
+            "target": "s",
+            "target_voice": "v0301",
+            "options": [
+              {
+                "id": "s",
+                "label": "s"
+              },
+              {
+                "id": "b",
+                "label": "b"
+              },
+              {
+                "id": "d",
+                "label": "d"
+              },
+              {
+                "id": "m",
+                "label": "m"
+              }
+            ],
+            "answer": "s",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": false
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh huruf yang Giga sebut.",
+            "voice": "v0304",
+            "target": "k",
+            "target_voice": "v0303",
+            "options": [
+              {
+                "id": "k",
+                "label": "k"
+              },
+              {
+                "id": "b",
+                "label": "b"
+              },
+              {
+                "id": "d",
+                "label": "d"
+              },
+              {
+                "id": "m",
+                "label": "m"
+              }
+            ],
+            "answer": "k",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": false
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh yang kamu dengar.",
+            "voice": "v0305",
+            "target": "ba",
+            "target_voice": "v0045",
+            "options": [
+              {
+                "id": "ba",
+                "label": "ba",
+                "voice": "v0045"
+              },
+              {
+                "id": "da",
+                "label": "da",
+                "voice": "v0132"
+              },
+              {
+                "id": "ma",
+                "label": "ma",
+                "voice": "v0033"
+              }
+            ],
+            "answer": "ba",
+            "hint": "Dengarkan lagi bunyinya. Cari kartu ba.",
+            "hint_voice": "v0047",
+            "art": "",
+            "stimulus": "v0045",
+            "feedback": "✓ Betul! Kamu menemukan ba."
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh yang kamu dengar.",
+            "voice": "v0306",
+            "target": "du",
+            "target_voice": "v0307",
+            "options": [
+              {
+                "id": "du",
+                "label": "du",
+                "voice": "v0307"
+              },
+              {
+                "id": "bu",
+                "label": "bu",
+                "voice": "v0051"
+              },
+              {
+                "id": "su",
+                "label": "su",
+                "voice": "v0075"
+              }
+            ],
+            "answer": "du",
+            "hint": "Dengarkan lagi bunyinya. Cari kartu du.",
+            "hint_voice": "v0308",
+            "art": "",
+            "stimulus": "v0307",
+            "feedback": "✓ Betul! Kamu menemukan du."
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhir",
+      "title": "Akhir Konsonan",
+      "label": "Akhir\nKonsonan",
+      "frame": "#f7a9c6",
+      "face": "#ffe5ef",
+      "ribbon": "#963f68",
+      "tokens": [
+        "tas",
+        "ikan",
+        "kapal"
+      ],
+      "art": [],
+      "world": 2,
+      "voice": "catalog_akhir",
+      "lesson": {
+        "id": "praktik-akhir",
+        "title": "Akhir Konsonan",
+        "steps": [
+          {
+            "kind": "guided",
+            "prompt": "Perhatikan huruf terakhir pada tas.",
+            "voice": "v0311",
+            "target": "tas",
+            "target_voice": "v0310",
+            "options": [],
+            "answer": "",
+            "hint": "Dengarkan lagi.",
+            "hint_voice": "catalog_retry",
+            "segments": [
+              "ta",
+              "s"
+            ],
+            "sequence": [
+              "v0310"
+            ],
+            "highlights": [
+              1
+            ],
+            "joined": true,
+            "art": "tas",
+            "gap": 0,
+            "feedback_voice": "v0312"
+          },
+          {
+            "kind": "guided",
+            "prompt": "Perhatikan huruf terakhir pada ikan.",
+            "voice": "v0313",
+            "target": "ikan",
+            "target_voice": "v0261",
+            "options": [],
+            "answer": "",
+            "hint": "Dengarkan lagi.",
+            "hint_voice": "catalog_retry",
+            "segments": [
+              "ika",
+              "n"
+            ],
+            "sequence": [
+              "v0261"
+            ],
+            "highlights": [
+              1
+            ],
+            "joined": true,
+            "art": "ikan",
+            "gap": 0,
+            "feedback_voice": "v0312"
+          },
+          {
+            "kind": "guided",
+            "prompt": "Perhatikan huruf terakhir pada kapal.",
+            "voice": "v0315",
+            "target": "kapal",
+            "target_voice": "v0314",
+            "options": [],
+            "answer": "",
+            "hint": "Dengarkan lagi.",
+            "hint_voice": "catalog_retry",
+            "segments": [
+              "kapa",
+              "l"
+            ],
+            "sequence": [
+              "v0314"
+            ],
+            "highlights": [
+              1
+            ],
+            "joined": true,
+            "art": "kapal",
+            "gap": 0,
+            "feedback_voice": "v0312"
+          }
+        ]
+      }
+    },
+    {
+      "id": "suku1",
+      "title": "1 Suku Kata",
+      "label": "1 Suku\nKata",
+      "frame": "#87d8c7",
+      "face": "#ddf8ee",
+      "ribbon": "#1d7466",
+      "tokens": [
+        "ba",
+        "bi",
+        "bu",
+        "da",
+        "du"
+      ],
+      "art": [],
+      "world": 1,
+      "voice": "catalog_suku1",
+      "lesson": {
+        "id": "praktik-suku1",
+        "title": "1 Suku Kata",
+        "steps": [
+          {
+            "kind": "guided",
+            "prompt": "Ketuk ba, bi, atau bu.",
+            "voice": "v0317",
+            "target": "ba",
+            "target_voice": "v0045",
+            "options": [],
+            "answer": "",
+            "hint": "Dengarkan lagi.",
+            "hint_voice": "catalog_retry",
+            "segments": [
+              "ba",
+              "bi",
+              "bu"
+            ],
+            "sequence": [
+              "v0045",
+              "v0046",
+              "v0051"
+            ],
+            "highlights": [
+              0,
+              1,
+              2
+            ],
+            "joined": false,
+            "art": "",
+            "gap": 0.45,
+            "feedback_voice": "v0312"
+          },
+          {
+            "kind": "guided",
+            "prompt": "Ketuk da atau du.",
+            "voice": "v0318",
+            "target": "da",
+            "target_voice": "v0132",
+            "options": [],
+            "answer": "",
+            "hint": "Dengarkan lagi.",
+            "hint_voice": "catalog_retry",
+            "segments": [
+              "da",
+              "du"
+            ],
+            "sequence": [
+              "v0132",
+              "v0307"
+            ],
+            "highlights": [
+              0,
+              1
+            ],
+            "joined": false,
+            "art": "",
+            "gap": 0.45,
+            "feedback_voice": "v0312"
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh yang kamu dengar.",
+            "voice": "v0055",
+            "target": "bu",
+            "target_voice": "v0051",
+            "options": [
+              {
+                "id": "bu",
+                "label": "bu",
+                "voice": "v0051"
+              },
+              {
+                "id": "bi",
+                "label": "bi",
+                "voice": "v0046"
+              },
+              {
+                "id": "du",
+                "label": "du",
+                "voice": "v0307"
+              }
+            ],
+            "answer": "bu",
+            "hint": "Dengarkan lagi bunyinya. Cari kartu bu.",
+            "hint_voice": "v0052",
+            "art": "",
+            "stimulus": "v0051",
+            "feedback": "✓ Betul! Kamu menemukan bu."
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh yang kamu dengar.",
+            "voice": "v0319",
+            "target": "du",
+            "target_voice": "v0307",
+            "options": [
+              {
+                "id": "du",
+                "label": "du",
+                "voice": "v0307"
+              },
+              {
+                "id": "bu",
+                "label": "bu",
+                "voice": "v0051"
+              },
+              {
+                "id": "da",
+                "label": "da",
+                "voice": "v0132"
+              }
+            ],
+            "answer": "du",
+            "hint": "Dengarkan lagi bunyinya. Cari kartu du.",
+            "hint_voice": "v0308",
+            "art": "",
+            "stimulus": "v0307",
+            "feedback": "✓ Betul! Kamu menemukan du."
+          }
+        ]
+      }
+    },
+    {
+      "id": "suku2",
+      "title": "2 Suku Kata",
+      "label": "2 Suku\nKata",
+      "frame": "#c5acec",
+      "face": "#f0e7ff",
+      "ribbon": "#6c4b9d",
+      "tokens": [
+        "bo-la",
+        "bu-ku",
+        "sa-pi"
+      ],
+      "art": [],
+      "world": 2,
+      "voice": "catalog_suku2",
+      "lesson": {
+        "id": "praktik-suku2",
+        "title": "2 Suku Kata",
+        "steps": [
+          {
+            "kind": "guided",
+            "prompt": "Dengar bagian-bagian kata bola.",
+            "voice": "v0324",
+            "target": "bola",
+            "target_voice": "v0094",
+            "options": [],
+            "answer": "",
+            "hint": "Dengarkan lagi.",
+            "hint_voice": "catalog_retry",
+            "segments": [
+              "bo",
+              "la",
+              "bola"
+            ],
+            "sequence": [
+              "v0321",
+              "v0322",
+              "v0323"
+            ],
+            "highlights": [
+              0,
+              1,
+              2
+            ],
+            "joined": false,
+            "art": "bola",
+            "gap": 0.5,
+            "feedback_voice": "v0312"
+          },
+          {
+            "kind": "train",
+            "prompt": "Rangkai kata bola.",
+            "voice": "v0103",
+            "target": "bola",
+            "target_voice": "v0094",
+            "options": [
+              {
+                "id": "bo",
+                "label": "bo",
+                "voice": "v0101"
+              },
+              {
+                "id": "la",
+                "label": "la",
+                "voice": "v0102"
+              },
+              {
+                "id": "bu",
+                "label": "bu",
+                "voice": "v0051"
+              }
+            ],
+            "answer": "bo",
+            "hint": "Mulai dari bo, lalu la. Jadilah bola.",
+            "hint_voice": "v0104",
+            "parts": [
+              "bo",
+              "la"
+            ],
+            "part_voices": [
+              "v0101",
+              "v0102"
+            ],
+            "feedback": "✓ bo + la = bola",
+            "feedback_voice": "v0105"
+          },
+          {
+            "kind": "train",
+            "prompt": "Rangkai kata buku.",
+            "voice": "v0098",
+            "target": "buku",
+            "target_voice": "v0093",
+            "options": [
+              {
+                "id": "bu",
+                "label": "bu",
+                "voice": "v0051"
+              },
+              {
+                "id": "ku",
+                "label": "ku",
+                "voice": "v0097"
+              },
+              {
+                "id": "ba",
+                "label": "ba",
+                "voice": "v0045"
+              }
+            ],
+            "answer": "bu",
+            "hint": "Mulai dari bu, lalu ku. Jadilah buku.",
+            "hint_voice": "v0099",
+            "parts": [
+              "bu",
+              "ku"
+            ],
+            "part_voices": [
+              "v0051",
+              "v0097"
+            ],
+            "feedback": "✓ bu + ku = buku",
+            "feedback_voice": "v0100"
+          },
+          {
+            "kind": "train",
+            "prompt": "Rangkai kata sapi.",
+            "voice": "v0112",
+            "target": "sapi",
+            "target_voice": "v0110",
+            "options": [
+              {
+                "id": "sa",
+                "label": "sa",
+                "voice": "v0069"
+              },
+              {
+                "id": "pi",
+                "label": "pi",
+                "voice": "v0058"
+              },
+              {
+                "id": "su",
+                "label": "su",
+                "voice": "v0075"
+              }
+            ],
+            "answer": "sa",
+            "hint": "Mulai dari sa, lalu pi. Jadilah sapi.",
+            "hint_voice": "v0113",
+            "parts": [
+              "sa",
+              "pi"
+            ],
+            "part_voices": [
+              "v0069",
+              "v0058"
+            ],
+            "feedback": "✓ sa + pi = sapi",
+            "feedback_voice": "v0114"
+          }
+        ]
+      }
+    },
+    {
+      "id": "suku3",
+      "title": "3 Suku Kata",
+      "label": "3 Suku\nKata",
+      "frame": "#ffae9c",
+      "face": "#ffe8df",
+      "ribbon": "#a84835",
+      "tokens": [
+        "se-pe-da",
+        "ke-la-pa",
+        "le-ma-ri"
+      ],
+      "art": [],
+      "world": 2,
+      "voice": "catalog_suku3",
+      "lesson": {
+        "id": "praktik-suku3",
+        "title": "3 Suku Kata",
+        "steps": [
+          {
+            "kind": "guided",
+            "prompt": "Dengar bagian-bagian kata sepeda.",
+            "voice": "v0324",
+            "target": "sepeda",
+            "target_voice": "v0124",
+            "options": [],
+            "answer": "",
+            "hint": "Dengarkan lagi.",
+            "hint_voice": "catalog_retry",
+            "segments": [
+              "se",
+              "pe",
+              "da",
+              "sepeda"
+            ],
+            "sequence": [
+              "v0326",
+              "v0327",
+              "v0328",
+              "v0329"
+            ],
+            "highlights": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "joined": false,
+            "art": "sepeda",
+            "gap": 0.5,
+            "feedback_voice": "v0312"
+          },
+          {
+            "kind": "guided",
+            "prompt": "Dengar bagian-bagian kata kelapa.",
+            "voice": "v0324",
+            "target": "kelapa",
+            "target_voice": "v0333",
+            "options": [],
+            "answer": "",
+            "hint": "Dengarkan lagi.",
+            "hint_voice": "catalog_retry",
+            "segments": [
+              "ke",
+              "la",
+              "pa",
+              "kelapa"
+            ],
+            "sequence": [
+              "v0330",
+              "v0322",
+              "v0331",
+              "v0332"
+            ],
+            "highlights": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "joined": false,
+            "art": "kelapa",
+            "gap": 0.5,
+            "feedback_voice": "v0312"
+          },
+          {
+            "kind": "guided",
+            "prompt": "Dengar bagian-bagian kata lemari.",
+            "voice": "v0324",
+            "target": "lemari",
+            "target_voice": "v0338",
+            "options": [],
+            "answer": "",
+            "hint": "Dengarkan lagi.",
+            "hint_voice": "catalog_retry",
+            "segments": [
+              "le",
+              "ma",
+              "ri",
+              "lemari"
+            ],
+            "sequence": [
+              "v0334",
+              "v0335",
+              "v0336",
+              "v0337"
+            ],
+            "highlights": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "joined": false,
+            "art": "lemari",
+            "gap": 0.5,
+            "feedback_voice": "v0312"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ngny",
+      "title": "NG dan NY",
+      "label": "NG dan\nNY",
+      "frame": "#ffe084",
+      "face": "#fff3ce",
+      "ribbon": "#8f6013",
+      "tokens": [
+        "bu-nga",
+        "si-nga",
+        "nya-muk",
+        "pe-nyu"
+      ],
+      "art": [],
+      "world": 2,
+      "voice": "catalog_ngny",
+      "lesson": {
+        "id": "praktik-ngny",
+        "title": "NG dan NY",
+        "steps": [
+          {
+            "kind": "guided",
+            "prompt": "Lihat ng pada kata bunga.",
+            "voice": "v0341",
+            "target": "bunga",
+            "target_voice": "v0340",
+            "options": [],
+            "answer": "",
+            "hint": "Dengarkan lagi.",
+            "hint_voice": "catalog_retry",
+            "segments": [
+              "bu",
+              "ng",
+              "a"
+            ],
+            "sequence": [
+              "v0340"
+            ],
+            "highlights": [
+              1
+            ],
+            "joined": true,
+            "art": "bunga",
+            "gap": 0,
+            "feedback_voice": "v0312"
+          },
+          {
+            "kind": "guided",
+            "prompt": "Lihat ng pada kata singa.",
+            "voice": "v0343",
+            "target": "singa",
+            "target_voice": "v0342",
+            "options": [],
+            "answer": "",
+            "hint": "Dengarkan lagi.",
+            "hint_voice": "catalog_retry",
+            "segments": [
+              "si",
+              "ng",
+              "a"
+            ],
+            "sequence": [
+              "v0342"
+            ],
+            "highlights": [
+              1
+            ],
+            "joined": true,
+            "art": "singa",
+            "gap": 0,
+            "feedback_voice": "v0312"
+          },
+          {
+            "kind": "guided",
+            "prompt": "Lihat ny pada kata nyamuk.",
+            "voice": "v0345",
+            "target": "nyamuk",
+            "target_voice": "v0344",
+            "options": [],
+            "answer": "",
+            "hint": "Dengarkan lagi.",
+            "hint_voice": "catalog_retry",
+            "segments": [
+              "ny",
+              "amuk"
+            ],
+            "sequence": [
+              "v0344"
+            ],
+            "highlights": [
+              0
+            ],
+            "joined": true,
+            "art": "nyamuk",
+            "gap": 0,
+            "feedback_voice": "v0312"
+          },
+          {
+            "kind": "guided",
+            "prompt": "Lihat ny pada kata penyu.",
+            "voice": "v0347",
+            "target": "penyu",
+            "target_voice": "v0346",
+            "options": [],
+            "answer": "",
+            "hint": "Dengarkan lagi.",
+            "hint_voice": "catalog_retry",
+            "segments": [
+              "pe",
+              "ny",
+              "u"
+            ],
+            "sequence": [
+              "v0346"
+            ],
+            "highlights": [
+              1
+            ],
+            "joined": true,
+            "art": "penyu",
+            "gap": 0,
+            "feedback_voice": "v0312"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hewan",
+      "title": "Hewan",
+      "label": "Hewan",
+      "frame": "#ffc08b",
+      "face": "#fff0dd",
+      "ribbon": "#9a4d21",
+      "tokens": [],
+      "art": [
+        "gajah",
+        "sapi",
+        "ayam",
+        "penyu"
+      ],
+      "world": 2,
+      "voice": "catalog_hewan",
+      "lesson": {
+        "id": "praktik-hewan",
+        "title": "Hewan",
+        "steps": [
+          {
+            "kind": "listen",
+            "prompt": "Sentuh gambar yang Giga sebut.",
+            "voice": "v0350",
+            "target": "gajah",
+            "target_voice": "v0349",
+            "options": [
+              {
+                "id": "gajah",
+                "label": "gajah",
+                "art": "gajah"
+              },
+              {
+                "id": "sapi",
+                "label": "sapi",
+                "art": "sapi"
+              },
+              {
+                "id": "ayam",
+                "label": "ayam",
+                "art": "ayam"
+              }
+            ],
+            "answer": "gajah",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": true,
+            "feedback_voice": "v0351"
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh gambar yang Giga sebut.",
+            "voice": "v0352",
+            "target": "sapi",
+            "target_voice": "v0110",
+            "options": [
+              {
+                "id": "sapi",
+                "label": "sapi",
+                "art": "sapi"
+              },
+              {
+                "id": "ayam",
+                "label": "ayam",
+                "art": "ayam"
+              },
+              {
+                "id": "penyu",
+                "label": "penyu",
+                "art": "penyu"
+              }
+            ],
+            "answer": "sapi",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": true,
+            "feedback_voice": "v0353"
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh gambar yang Giga sebut.",
+            "voice": "v0355",
+            "target": "ayam",
+            "target_voice": "v0354",
+            "options": [
+              {
+                "id": "ayam",
+                "label": "ayam",
+                "art": "ayam"
+              },
+              {
+                "id": "penyu",
+                "label": "penyu",
+                "art": "penyu"
+              },
+              {
+                "id": "gajah",
+                "label": "gajah",
+                "art": "gajah"
+              }
+            ],
+            "answer": "ayam",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": true,
+            "feedback_voice": "v0356"
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh gambar yang Giga sebut.",
+            "voice": "v0357",
+            "target": "penyu",
+            "target_voice": "v0346",
+            "options": [
+              {
+                "id": "penyu",
+                "label": "penyu",
+                "art": "penyu"
+              },
+              {
+                "id": "gajah",
+                "label": "gajah",
+                "art": "gajah"
+              },
+              {
+                "id": "sapi",
+                "label": "sapi",
+                "art": "sapi"
+              }
+            ],
+            "answer": "penyu",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": true,
+            "feedback_voice": "v0358"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sayur",
+      "title": "Sayur",
+      "label": "Sayur",
+      "frame": "#c2b3ef",
+      "face": "#f1eaff",
+      "ribbon": "#634d9d",
+      "tokens": [],
+      "art": [
+        "wortel",
+        "bayam",
+        "terong",
+        "sawi"
+      ],
+      "world": 2,
+      "voice": "catalog_sayur",
+      "lesson": {
+        "id": "praktik-sayur",
+        "title": "Sayur",
+        "steps": [
+          {
+            "kind": "listen",
+            "prompt": "Sentuh gambar yang Giga sebut.",
+            "voice": "v0361",
+            "target": "wortel",
+            "target_voice": "v0360",
+            "options": [
+              {
+                "id": "wortel",
+                "label": "wortel",
+                "art": "wortel"
+              },
+              {
+                "id": "bayam",
+                "label": "bayam",
+                "art": "bayam"
+              },
+              {
+                "id": "terong",
+                "label": "terong",
+                "art": "terong"
+              }
+            ],
+            "answer": "wortel",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": true,
+            "feedback_voice": "v0362"
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh gambar yang Giga sebut.",
+            "voice": "v0364",
+            "target": "bayam",
+            "target_voice": "v0363",
+            "options": [
+              {
+                "id": "bayam",
+                "label": "bayam",
+                "art": "bayam"
+              },
+              {
+                "id": "terong",
+                "label": "terong",
+                "art": "terong"
+              },
+              {
+                "id": "sawi",
+                "label": "sawi",
+                "art": "sawi"
+              }
+            ],
+            "answer": "bayam",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": true,
+            "feedback_voice": "v0365"
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh gambar yang Giga sebut.",
+            "voice": "v0367",
+            "target": "terong",
+            "target_voice": "v0366",
+            "options": [
+              {
+                "id": "terong",
+                "label": "terong",
+                "art": "terong"
+              },
+              {
+                "id": "sawi",
+                "label": "sawi",
+                "art": "sawi"
+              },
+              {
+                "id": "wortel",
+                "label": "wortel",
+                "art": "wortel"
+              }
+            ],
+            "answer": "terong",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": true,
+            "feedback_voice": "v0368"
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh gambar yang Giga sebut.",
+            "voice": "v0370",
+            "target": "sawi",
+            "target_voice": "v0369",
+            "options": [
+              {
+                "id": "sawi",
+                "label": "sawi",
+                "art": "sawi"
+              },
+              {
+                "id": "wortel",
+                "label": "wortel",
+                "art": "wortel"
+              },
+              {
+                "id": "bayam",
+                "label": "bayam",
+                "art": "bayam"
+              }
+            ],
+            "answer": "sawi",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": true,
+            "feedback_voice": "v0371"
+          }
+        ]
+      }
+    },
+    {
+      "id": "buah",
+      "title": "Buah",
+      "label": "Buah",
+      "frame": "#8ccbf5",
+      "face": "#e2f3ff",
+      "ribbon": "#256da2",
+      "tokens": [],
+      "art": [
+        "pisang",
+        "apel",
+        "jeruk",
+        "nanas"
+      ],
+      "world": 2,
+      "voice": "catalog_buah",
+      "lesson": {
+        "id": "praktik-buah",
+        "title": "Buah",
+        "steps": [
+          {
+            "kind": "listen",
+            "prompt": "Sentuh gambar yang Giga sebut.",
+            "voice": "v0374",
+            "target": "pisang",
+            "target_voice": "v0373",
+            "options": [
+              {
+                "id": "pisang",
+                "label": "pisang",
+                "art": "pisang"
+              },
+              {
+                "id": "apel",
+                "label": "apel",
+                "art": "apel"
+              },
+              {
+                "id": "jeruk",
+                "label": "jeruk",
+                "art": "jeruk"
+              }
+            ],
+            "answer": "pisang",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": true,
+            "feedback_voice": "v0375"
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh gambar yang Giga sebut.",
+            "voice": "v0377",
+            "target": "apel",
+            "target_voice": "v0376",
+            "options": [
+              {
+                "id": "apel",
+                "label": "apel",
+                "art": "apel"
+              },
+              {
+                "id": "jeruk",
+                "label": "jeruk",
+                "art": "jeruk"
+              },
+              {
+                "id": "nanas",
+                "label": "nanas",
+                "art": "nanas"
+              }
+            ],
+            "answer": "apel",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": true,
+            "feedback_voice": "v0378"
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh gambar yang Giga sebut.",
+            "voice": "v0380",
+            "target": "jeruk",
+            "target_voice": "v0379",
+            "options": [
+              {
+                "id": "jeruk",
+                "label": "jeruk",
+                "art": "jeruk"
+              },
+              {
+                "id": "nanas",
+                "label": "nanas",
+                "art": "nanas"
+              },
+              {
+                "id": "pisang",
+                "label": "pisang",
+                "art": "pisang"
+              }
+            ],
+            "answer": "jeruk",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": true,
+            "feedback_voice": "v0381"
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh gambar yang Giga sebut.",
+            "voice": "v0383",
+            "target": "nanas",
+            "target_voice": "v0382",
+            "options": [
+              {
+                "id": "nanas",
+                "label": "nanas",
+                "art": "nanas"
+              },
+              {
+                "id": "pisang",
+                "label": "pisang",
+                "art": "pisang"
+              },
+              {
+                "id": "apel",
+                "label": "apel",
+                "art": "apel"
+              }
+            ],
+            "answer": "nanas",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": true,
+            "feedback_voice": "v0384"
+          }
+        ]
+      }
+    },
+    {
+      "id": "warna",
+      "title": "Warna",
+      "label": "Warna",
+      "frame": "#ffdb7a",
+      "face": "#fff2c6",
+      "ribbon": "#8e6018",
+      "tokens": [],
+      "art": [
+        "warna_merah",
+        "warna_biru",
+        "warna_kuning",
+        "warna_hijau",
+        "warna_ungu"
+      ],
+      "world": 2,
+      "voice": "catalog_warna",
+      "lesson": {
+        "id": "praktik-warna",
+        "title": "Warna",
+        "steps": [
+          {
+            "kind": "listen",
+            "prompt": "Sentuh warna yang Giga sebut.",
+            "voice": "v0387",
+            "target": "merah",
+            "target_voice": "v0386",
+            "options": [
+              {
+                "id": "merah",
+                "label": "merah",
+                "art": "warna_merah"
+              },
+              {
+                "id": "biru",
+                "label": "biru",
+                "art": "warna_biru"
+              },
+              {
+                "id": "kuning",
+                "label": "kuning",
+                "art": "warna_kuning"
+              }
+            ],
+            "answer": "merah",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": true,
+            "feedback_voice": "v0388"
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh warna yang Giga sebut.",
+            "voice": "v0390",
+            "target": "biru",
+            "target_voice": "v0389",
+            "options": [
+              {
+                "id": "biru",
+                "label": "biru",
+                "art": "warna_biru"
+              },
+              {
+                "id": "kuning",
+                "label": "kuning",
+                "art": "warna_kuning"
+              },
+              {
+                "id": "hijau",
+                "label": "hijau",
+                "art": "warna_hijau"
+              }
+            ],
+            "answer": "biru",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": true,
+            "feedback_voice": "v0391"
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh warna yang Giga sebut.",
+            "voice": "v0393",
+            "target": "kuning",
+            "target_voice": "v0392",
+            "options": [
+              {
+                "id": "kuning",
+                "label": "kuning",
+                "art": "warna_kuning"
+              },
+              {
+                "id": "hijau",
+                "label": "hijau",
+                "art": "warna_hijau"
+              },
+              {
+                "id": "ungu",
+                "label": "ungu",
+                "art": "warna_ungu"
+              }
+            ],
+            "answer": "kuning",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": true,
+            "feedback_voice": "v0394"
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh warna yang Giga sebut.",
+            "voice": "v0396",
+            "target": "hijau",
+            "target_voice": "v0395",
+            "options": [
+              {
+                "id": "hijau",
+                "label": "hijau",
+                "art": "warna_hijau"
+              },
+              {
+                "id": "ungu",
+                "label": "ungu",
+                "art": "warna_ungu"
+              },
+              {
+                "id": "merah",
+                "label": "merah",
+                "art": "warna_merah"
+              }
+            ],
+            "answer": "hijau",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": true,
+            "feedback_voice": "v0397"
+          },
+          {
+            "kind": "listen",
+            "prompt": "Sentuh warna yang Giga sebut.",
+            "voice": "v0399",
+            "target": "ungu",
+            "target_voice": "v0398",
+            "options": [
+              {
+                "id": "ungu",
+                "label": "ungu",
+                "art": "warna_ungu"
+              },
+              {
+                "id": "merah",
+                "label": "merah",
+                "art": "warna_merah"
+              },
+              {
+                "id": "biru",
+                "label": "biru",
+                "art": "warna_biru"
+              }
+            ],
+            "answer": "ungu",
+            "hint": "Yuk, dengarkan sekali lagi.",
+            "hint_voice": "catalog_retry",
+            "hide_option_labels": true,
+            "feedback_voice": "v0400"
+          }
+        ]
+      }
+    }
+  ]
+}

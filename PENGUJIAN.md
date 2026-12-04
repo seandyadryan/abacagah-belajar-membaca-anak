@@ -21,10 +21,33 @@ Pengujian dilakukan pada 2 Desember 2026 dengan Godot 4.7.2 Standard dan Android
 - Uji lewat sentuhan ADB dalam mode pesawat dengan Wi-Fi mati menyelesaikan Kenalan dengan a sampai stiker padi muncul. Uji mencakup dua ketukan Dengar ulang, respons atas jawaban keliru, dan empat jawaban benar. Sesudah ditutup paksa dan dibuka kembali, Lanjutkan masuk ke Kenalan dengan i dan stiker sebelumnya tetap tersimpan.
 - Tangkapan tablet dan foldable berasal dari layar game pada simulasi rasio. Cakupan perangkat fisik masih perlu diuji.
 
-## Audio
+## Audio versi 1.0.0
 
 Empat klip sampel dibuat sebelum paket lengkap. Semua klip bisa dibuka sebagai stream Godot. Pemeriksaan fonem eSpeak membedakan `a`, `ba`, `bi`, `bu`, `buku`, `Ini buku`, `enak` dan `emas`. Status manifest menandai pelafalan dan kualitas intonasi untuk uji dengar penutur Indonesia. Suara pengajar dan vokal latihan memakai sintesis lokal.
 
 ## Aset Play Store
 
-`tools/verify_store_media.py` memeriksa 21 tangkapan layar, format dan berat berkas, rasio, ikon 512 × 512, gambar fitur 1024 × 500, serta dekode video H.264/AAC 1080p berdurasi 33 detik. Judul Play Store berisi 25 karakter, deskripsi singkat 76, deskripsi lengkap 1.273 dan catatan rilis 322 karakter.
+`tools/verify_store_media.py` memeriksa 21 tangkapan layar, format dan berat berkas, rasio, ikon 512 × 512, gambar fitur 1024 × 500, serta dekode video H.264/AAC 1080p berdurasi 33 detik. Materi 1.0.1 berisi judul 25 karakter, deskripsi singkat 76, deskripsi lengkap 1.505, dan catatan rilis 276 karakter.
+
+
+## Pembaruan 1.0.1 · 4 Desember 2026
+
+### Pilih Belajar
+
+- Jalur dari tombol **Mulai Belajar** membuka satu deretan berisi 12 kategori. Uji adegan menyelesaikan 51 kegiatan kategori melalui pemutar dan alur aktivitas Godot.
+- Uji membedakan geser dan ketuk lewat mouse serta layar sentuh, termasuk saat titik akhir geser baru diterima ketika jari dilepas. Uji juga memeriksa ketukan hati tanpa membuka latihan, jumlah favorit, posisi kembali dari Warna, data favorit antarprofil, dan posisi latihan setelah data lokal dibaca ulang.
+- Dua tangkapan layar 1600 × 900 menampilkan enam kartu pertama dan enam kartu terakhir. Simulasi 720 × 405 memperlihatkan empat kartu dan sebagian tepi kartu lain. Referensi visual pada pekerjaan ini mengikuti deskripsi yang ada di lampiran teks.
+- Godot 4.7.2 Compatibility dijalankan melalui Godot MCP. Uji headless meliputi 30 pelajaran asli, 139 aktivitas asli, dan 401 klip.
+
+### Suara Giga
+
+- F1 dan preset perempuan lainnya dibandingkan sebagai titik awal. F4 dipilih untuk suara Giga. Lima sampel awal berisi sapaan, instruksi pisang, bo–la–bola, bunga, dan nyamuk.
+- Sapaan dan instruksi pisang cocok pada transkripsi otomatis. Kata bunga dan nyamuk juga dikenali sebagai klip tersendiri. Pelafalan suku kata pendek tetap ditandai untuk uji dengar penutur Indonesia.
+- Sebanyak 401 klip Ogg Vorbis mono 24 kHz bisa didekode. Uji Godot memeriksa bahwa playback lokal bergerak setelah sapaan dan setelah menekan **Dengar ulang**. Pada bo–la–bola, tiga klip terpisah menggerakkan tiga sorotan dengan jeda 0,5 detik antarstream. Ketukan baru membatalkan antrean sebelumnya.
+
+### Paket Android
+
+- APK debug dan AAB rilis menggunakan ID aplikasi `com.deploydulupulangnanti.abacagal` dan versi 1.0.1 (kode 2). Tanda tangan APK diperiksa dengan apksigner. AAB diperiksa dengan jarsigner dan bundletool.
+- Kedua paket memuat 401 klip narasi dan konfigurasi kategori. Model dan dependensi Python Supertonic digunakan pada tahap pembuatan audio.
+- APK final diuji melalui sentuhan di emulator Android 16, dalam mode pesawat dengan Wi-Fi mati. Tiga geseran tetap berada di katalog. Pengujian menandai favorit, membuka Warna, mengetuk **Dengar ulang**, memilih jawaban tepat, dan kembali ke posisi kartu yang sama.
+- Setelah aplikasi ditutup paksa dan dibuka ulang, posisi kartu, favorit, langkah latihan Warna, serta progres dan stiker dari versi sebelumnya tetap tersimpan. Uji pemutaran dengan sinyal audio dilakukan pada mixer Godot di komputer pengembangan.

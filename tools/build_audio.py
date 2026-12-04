@@ -1,42 +1,77 @@
 """Build local Indonesian speech, original music and sound effects."""
 from argparse import ArgumentParser
 from array import array
-from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import json
 import math
 import random
-import re
 import subprocess
 import tempfile
-import wave
 
 import imageio_ffmpeg
+import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1] / "game"
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 RATE = 24000
 PI = math.pi
-PREFER = {"enak": "[[enak]]", "emas": "[[@mas]]"}
+VOICE_LOCALE = "id"
+ACTIVE_LEVEL_DBFS = -22.0
+PEAK_LEVEL_DBFS = -2.5
 
 
-def render_voice(entry, executable):
-    destination = ROOT / entry["file"].removeprefix("res://")
+def voiced_interval(samples, rate):
+    frame_size = rate // 100
+    frames = np.pad(samples, (0, (-len(samples)) % frame_size)).reshape(-1, frame_size)
+    rms = np.sqrt(np.mean(frames ** 2, axis=1))
+    active = np.flatnonzero(rms > max(0.0015, float(rms.max()) * 0.055))
+    if len(active) == 0:
+        raise ValueError("Sintesis tidak menghasilkan sinyal suara.")
+    return int(active[0] * frame_size), int((active[-1] + 1) * frame_size), float(
+        np.sqrt(np.mean(rms[active] ** 2))
+    )
+
+
+def synthesize(tts, style, clip_id, text, speed=0.94):
+    # Supertonic samples its latent using NumPy's global PRNG.
+    np.random.seed(2405)
+    waveform, duration = tts.synthesize(
+        text, voice_style=style, total_steps=8, speed=speed, lang=VOICE_LOCALE
+    )
+    raw = np.asarray(waveform[0][:round(float(duration[0]) * tts.sample_rate)], dtype=np.float32)
+    if len(raw) == 0 or not np.all(np.isfinite(raw)):
+        raise ValueError(f"Hasil narasi tidak valid: {clip_id}")
+    return raw
+
+
+def level_speech(samples, rate, lead=0.028, tail=0.082):
+    start, end, active_rms = voiced_interval(samples, rate)
+    lead_samples = round(lead * rate)
+    tail_samples = round(tail * rate)
+    segment = samples[max(0, start - lead_samples):min(len(samples), end + tail_samples)]
+    segment = np.pad(segment, (max(0, lead_samples - start), max(0, end + tail_samples - len(samples))))
+    gain = min(10 ** (ACTIVE_LEVEL_DBFS / 20) / active_rms,
+               10 ** (PEAK_LEVEL_DBFS / 20) / float(np.max(np.abs(segment))))
+    return np.asarray(segment * gain, dtype="<f4")
+
+
+def encode_speech(destination, samples, source_rate):
     destination.parent.mkdir(parents=True, exist_ok=True)
-    text = entry.get("phonemes", entry["text"])
-    if "phonemes" not in entry:
-        text = re.sub(r"\b(enak|emas)\b", lambda m: PREFER[m[0].lower()], text, flags=re.I)
-    pitch = "57" if entry["kind"] in ("feedback", "greeting", "call_and_response") else "51"
-    with tempfile.TemporaryDirectory() as temporary:
-        wav = Path(temporary) / "clip.wav"
-        subprocess.run([executable, f"--path={Path(executable).parent}", "-v", "id+f3", "-s", "125", "-p", pitch, "-g", "2", "-b", "1",
-                        "-w", str(wav), text], check=True,
-                       stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
-        subprocess.run([FFMPEG, "-nostdin", "-hide_banner", "-loglevel", "error", "-y", "-i", str(wav),
-                        "-af", "highpass=f=85,lowpass=f=6700,acompressor=threshold=0.26:ratio=1.5,volume=1.10",
-                        "-ar", str(RATE), "-ac", "1", "-c:a", "libvorbis", "-q:a", "4", str(destination)], check=True)
-    if destination.stat().st_size < 3400:
-        raise ValueError(f"Speech file too short: {entry['id']}")
+    subprocess.run(
+        [FFMPEG, "-nostdin", "-hide_banner", "-loglevel", "error", "-y",
+         "-f", "f32le", "-ar", str(source_rate), "-ac", "1", "-i", "-",
+         "-ar", str(RATE), "-c:a", "libvorbis", "-q:a", "5", str(destination)],
+        input=np.asarray(samples, dtype="<f4").tobytes(), check=True,
+    )
+
+
+def render_voice(tts, style, entry, destination):
+    clip_id = entry["id"]
+    text = entry.get("synthesis_text", entry["text"])
+    if len(text) == 2 and not text.endswith("."):
+        text += "."
+    wave = synthesize(tts, style, clip_id, text)
+    encode_speech(destination, level_speech(wave, tts.sample_rate), tts.sample_rate)
 
 
 def note(buffer, time, length, midi, level, timbre="bamboo", wrap=False):
@@ -113,18 +148,37 @@ def render_music():
 
 
 def main():
+    from supertonic import TTS
+
     parser = ArgumentParser(description=__doc__)
-    parser.add_argument("--espeak", required=True)
+    parser.add_argument("--model-dir", required=True, type=Path)
+    parser.add_argument("--output", type=Path, default=ROOT / "assets" / "voice")
     parser.add_argument("--samples", action="store_true")
+    parser.add_argument("--only-new", action="store_true", help="Hanya render berkas yang belum ada.")
+    parser.add_argument("--music", action="store_true", help="Juga buat ulang musik dan efek suara.")
     args = parser.parse_args()
-    clips = json.loads((ROOT / "data/voice_manifest.json").read_text(encoding="utf-8"))["clips"]
+    manifest = json.loads((ROOT / "data/voice_manifest.json").read_text(encoding="utf-8"))
+    clips = manifest["clips"]
     if args.samples:
-        clips = [c for c in clips if c["id"] in {"bunyi_a", "sampel_ba", "sampel_buku", "sampel_ini_buku"}]
-    with ThreadPoolExecutor(max_workers=3) as workers:
-        list(workers.map(lambda clip: render_voice(clip, args.espeak), clips))
-    if not args.samples:
+        clips = [c for c in clips if c["kind"] in {"sample", "vowel_sound", "greeting"}]
+    if args.only_new:
+        clips = [c for c in clips if not (args.output / Path(c["file"]).name).is_file()]
+    tts = TTS(model_dir=args.model_dir, auto_download=False, intra_op_num_threads=3,
+              inter_op_num_threads=1)
+    style = tts.get_voice_style(voice_name=manifest["voice_profile"]["style"])
+    args.output.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=args.output.parent) as temporary:
+        staging = Path(temporary)
+        for number, clip in enumerate(clips, 1):
+            filename = Path(clip["file"]).name
+            render_voice(tts, style, clip, staging / filename)
+            if number % 20 == 0 or number == len(clips):
+                print(f"{number}/{len(clips)} klip selesai", flush=True)
+        for clip in clips:
+            filename = Path(clip["file"]).name
+            (staging / filename).replace(args.output / filename)
+    if args.music:
         render_music()
-    print(f"{len(clips)} klip narasi dikodekan sebagai Ogg Vorbis.")
 
 
 if __name__ == "__main__":

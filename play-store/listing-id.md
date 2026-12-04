@@ -6,12 +6,12 @@ Abacagah: Belajar Membaca
 
 ## Nama rilis
 
-1.0.0 · Petualangan Pertama di Kampung Kata
+1.0.1 · Pilih Belajar Bersama Giga
 
 ## Catatan rilis
 
 <id-ID>
-Halo, aku Giga! Jelajahi 5 dunia dan 30 pelajaran di Kampung Kata. Dengarkan bunyi huruf, rangkai suku kata, baca kalimat, dan jawab pertanyaan dari 6 cerita mini. Kumpulkan stiker setelah belajar. Orang tua bisa mengatur sesi dan menyimpan kemajuan hingga tiga profil di perangkat. Semua aktivitas bisa dimainkan offline.
+Geser 12 kartu di menu Pilih Belajar, lalu pilih huruf, suku kata, hewan, buah, warna, dan lainnya. Tandai materi favorit dan lanjutkan latihan dari profil anak. Giga hadir dengan narasi bahasa Indonesia yang baru. Ketuk Dengar ulang kapan saja, termasuk saat bermain offline.
 </id-ID>
 
 ## Deskripsi singkat
@@ -21,6 +21,8 @@ Belajar membaca bahasa Indonesia bersama Giga lewat 30 pelajaran interaktif.
 ## Deskripsi lengkap
 
 Ayo berkunjung ke Kampung Kata! Giga, gajah kecil yang ramah, menemani anak mengenal bunyi huruf, menyatukan suku kata, dan mengikuti cerita pendek dalam bahasa Indonesia.
+
+Gunakan menu Pilih Belajar untuk membuka 12 kategori secara langsung. Geser kartu untuk memilih latihan huruf, suku kata, bunyi ng dan ny, hewan, sayur, buah, atau warna. Ketuk hati untuk menyimpan kategori favorit di profil anak.
 
 Jelajahi lima dunia dengan 30 pelajaran:
 • Taman Bunyi — dengar dan pilih huruf a, i, u, e, atau o.

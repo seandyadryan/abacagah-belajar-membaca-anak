@@ -2,6 +2,7 @@
 from pathlib import Path
 import json
 import re
+from build_categories import make_categories
 
 ROOT = Path(__file__).resolve().parents[1] / "game"
 CLIPS = {}
@@ -9,17 +10,17 @@ WORLDS = []
 LAST = ""
 
 
-def voice(text, kind="instruction", phonemes=None, nickname=None):
+def voice(text, kind="instruction", synthesis_text=None, nickname=None):
     key = nickname or f"v{len(CLIPS) + 1:04d}"
-    signature = (text, phonemes)
+    signature = (text, synthesis_text)
     if not nickname:
         for clip in CLIPS.values():
-            if (clip["text"], clip.get("phonemes")) == signature:
+            if (clip["text"], clip.get("synthesis_text")) == signature:
                 return clip["id"]
     entry = dict(id=key, text=text, file=f"res://assets/voice/{key}.ogg",
                  kind=kind, status="perlu_uji_dengar_penutur_indonesia")
-    if phonemes:
-        entry["phonemes"] = phonemes
+    if synthesis_text:
+        entry["synthesis_text"] = synthesis_text
     CLIPS[key] = entry
     return key
 
@@ -47,9 +48,9 @@ def item(word, illustrated=False):
 
 
 def sound(text):
-    vowels = {"a": "a", "i": "i", "u": "u", "e": "e", "o": "o", "ê": "@"}
+    vowels = {"a": "A.", "i": "I.", "u": "U.", "e": "É.", "o": "O.", "ê": "Ê."}
     if text in vowels:
-        return voice(text, "vowel_sound", f"[[{vowels[text]}:]]", "bunyi_" + ("pepet" if text == "ê" else text))
+        return voice(text, "vowel_sound", vowels[text], "bunyi_" + ("pepet" if text == "ê" else text))
     return voice(text, "syllable_or_word")
 
 
@@ -255,10 +256,21 @@ voice("ba", "sample", nickname="sampel_ba")
 voice("buku", "sample", nickname="sampel_buku")
 voice("Ini buku.", "sample", nickname="sampel_ini_buku")
 voice("Dari bunyi pertama sampai cerita pendek. Ayo belajar membaca bersama Giga!", "video", nickname="narasi_video")
+categories = make_categories(voice, sound, listen, train)
 (ROOT / "data").mkdir(parents=True, exist_ok=True)
 for filename, data in (
     ("curriculum.json", dict(schema=1, worlds=WORLDS, common=common, song=song)),
-    ("voice_manifest.json", dict(schema=1, locale="id-ID", clips=list(CLIPS.values()))),
+    ("categories.json", categories),
+    ("voice_manifest.json", dict(
+        schema=1, locale="id-ID",
+        voice_profile={
+            "engine": "Supertonic 3", "style": "F4", "machine_generated": True,
+            "source": "https://huggingface.co/supertone-oss-archive/supertonic-3",
+            "revision": "aafc6e32416a594460b32413efc49d7fe4ce6d46",
+            "license": "BigScience Open RAIL-M",
+        },
+        clips=list(CLIPS.values()),
+    )),
 ):
-    (ROOT / "data" / filename).write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (ROOT / "data" / filename).write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
 print(f"{len(WORLDS)} dunia, {sum(len(w['lessons']) for w in WORLDS)} pelajaran, {len(CLIPS)} klip.")
