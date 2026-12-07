@@ -291,10 +291,67 @@ func _check_train_taps(game) -> void:
 	check(game.result == "correct" and game.phrase_parts == ["se", "pe", "da"], "Latihan tidak merangkai sepeda")
 
 
+func _check_picture_vocab(game) -> void:
+	for category_index in [8, 9, 10]:
+		var category: Dictionary = game.categories[category_index]
+		var seen := {}
+		for step in category.lesson.steps:
+			check(not seen.has(step.target), "%s mengulang nama %s" % [category.title, step.target])
+			seen[step.target] = true
+			check(step.answer == step.target, "Jawaban pilihan gambar keliru")
+			if step.kind == "listen":
+				for option in step.options:
+					check(not str(option.get("art", "")).is_empty(), "Pilihan gambar tanpa ilustrasi")
+			else:
+				check(not str(step.get("art", "")).is_empty(), "Soal mencocokkan nama tanpa ilustrasi")
+		check(seen.size() == 50, "%s tidak berisi 50 nama berbeda" % category.title)
+
+
+func _check_centered_next(game) -> void:
+	game.store.profile().category_steps["buah"] = 17
+	game._start_category(10)
+	check(game.step_index == 17, "Pembaruan kosakata tidak memulihkan posisi soal")
+	game._choose(str(game.current_step().answer))
+	for child in game.stage.get_children():
+		if child is Button and child.text.begins_with("Lanjut  ›"):
+			var button := child as Button
+			var center_x: float = game.ui_size.x * .5 if game.portrait else game.ui_size.x * .645 - 15.5
+			check(absf(button.position.x + button.size.x * .5 - center_x) < 2.0
+				and button.size.x >= 280.0 and button.size.y >= 60.0
+				and button.position.y + button.size.y <= game.ui_size.y - 90,
+				"Tombol Lanjut tidak berada di tengah panel atau terlalu dekat tepi")
+			var rect := button.get_global_rect()
+			var point := rect.get_center()
+			var outside := Vector2(rect.end.x + 5, point.y)
+			root.push_input(_touch_button(true, outside), true)
+			root.push_input(_touch_button(false, point), true)
+			check(game.step_index == 17, "Sentuhan yang dimulai di luar dianggap ketuk Lanjut")
+			root.push_input(_touch_button(true, point), true)
+			root.push_input(_touch_button(false, outside), true)
+			check(game.step_index == 17, "Sentuhan yang berakhir di luar dianggap ketuk Lanjut")
+			root.push_input(_touch_button(true, point), true)
+			var drag := InputEventScreenDrag.new()
+			drag.position = outside
+			root.push_input(drag, true)
+			root.push_input(_touch_button(false, point), true)
+			check(game.step_index == 17, "Gerakan keluar lalu kembali dianggap ketuk Lanjut")
+			var inside_edge := Vector2(rect.position.x + 8, point.y)
+			root.push_input(_touch_button(true, inside_edge), true)
+			var emulated_release := _mouse_button(false, inside_edge)
+			emulated_release.device = InputEvent.DEVICE_ID_EMULATION
+			root.push_input(emulated_release, true)
+			root.push_input(_touch_button(false, inside_edge), true)
+			check(game.screen == "activity" and game.step_index == 18,
+				"Ketukan di bidang tombol Lanjut tidak membuka tepat satu soal")
+			return
+	check(false, "Tombol Lanjut belum tersedia setelah menjawab")
+
+
 func _test_catalog(game) -> void:
 	var expected := ["huruf", "vokal", "konsonan", "akhir", "suku1", "suku2",
 		"suku3", "ngny", "hewan", "sayur", "buah", "warna"]
 	check(game.categories.map(func(c): return c.id) == expected, "Urutan 12 kategori keliru")
+	_check_picture_vocab(game)
 	var number := 0
 	for entry in game.categories:
 		check_voice(game, entry.voice, entry.id)
@@ -392,7 +449,9 @@ func _test_catalog(game) -> void:
 		"Ketukan cepat tidak membatalkan antrean lama")
 	game._set_setting("voice", false)
 	_check_train_taps(game)
+	_check_centered_next(game)
 	for index in range(game.categories.size()):
+		game.store.profile().category_steps[game.categories[index].id] = 0
 		game._start_category(index)
 		check(game.screen == "activity", "Kategori tidak terbuka")
 		while game.screen == "activity":

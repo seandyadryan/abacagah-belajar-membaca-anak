@@ -67,3 +67,9 @@ Empat klip sampel dibuat sebelum paket lengkap. Semua klip bisa dibuka sebagai s
 - Sebanyak 104 kegiatan di kategori 2 dan 3 Suku Kata memakai ilustrasi sesuai kata sasaran, dengan 63 gambar berbeda termasuk 38 ilustrasi baru. Semua 613 kegiatan kategori dan 139 aktivitas Kampung Kata lulus uji bersama 586 klip.
 - Tanda tangan APK dan AAB 1.0.3 (kode 4) serta struktur AAB lulus verifikasi. Kedua paket memuat 63 ilustrasi sasaran, petunjuk lokal baru, dan skrip utama yang identik.
 - APK dipasang pada emulator Android 15. Dalam mode pesawat dengan Wi-Fi mati, ketukan pada **se**, **pe**, dan **da** mengisi slot atas satu per satu. Layar menampilkan gambar sepeda dan progres tersimpan ke soal berikutnya.
+
+## Pembaruan 1.0.4 · 7 Desember 2026
+
+- Kategori Hewan, Sayur, dan Buah masing-masing memiliki 50 nama jawaban berbeda. Semua nama memiliki ilustrasi dan klip pelafalan lokal yang cocok. Tiga kategori diuji bersama 12 kategori, 613 kegiatan kategori, 139 aktivitas Kampung Kata, dan 709 klip, tanpa kegagalan di Godot.
+- Uji membuka kembali soal Buah dari posisi tersimpan. Tombol **Lanjut** sejajar dengan panel soal di bawah umpan balik. Sentuhan yang dimulai atau berakhir di luar tombol tidak memajukan soal. Ketukan yang seluruhnya di dalam tombol membuka tepat satu soal, termasuk saat event mouse emulasi ikut dikirim. Tangkapan layar Godot 1280 × 720 dan 720 × 405 menunjukkan tata letak baru.
+- APK dan AAB 1.0.4 (kode 5) lulus verifikasi tanda tangan. Struktur AAB valid dan kedua paket memuat 150 nama, ilustrasi, serta klip lokal dengan skrip utama yang identik. Pengujian interaksi rilis ini menggunakan Godot.

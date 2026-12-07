@@ -6,12 +6,12 @@ Abacagah: Belajar membaca anak
 
 ## Nama rilis
 
-1.0.3 · Rangkai Suku Kata
+1.0.4 · 150 Nama Bersama Giga
 
 ## Catatan rilis
 
 <id-ID>
-Di latihan rangkai kata, satu ketukan langsung memasang suku kata ke slot atas. Gambar mengikuti kata yang sedang dirangkai, seperti sepeda untuk se–pe–da. Ketuk atau seret suku kata untuk menyusun jawabannya. Semua latihan bisa dimainkan offline.
+Kenali 150 nama dalam kategori Hewan, Sayur, dan Buah. Setiap kategori punya 50 nama berbeda dengan gambar dan narasi yang bisa diputar offline. Tombol Lanjut yang lebih besar sekarang berada di tengah panel soal.
 </id-ID>
 
 ## Deskripsi singkat

@@ -4118,6 +4118,867 @@
       "file": "res://assets/voice/rangkai_ketuk.ogg",
       "kind": "instruction",
       "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0587",
+      "text": "anjing",
+      "file": "res://assets/voice/v0587.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0588",
+      "text": "Lihat lagi gambarnya, lalu coba lagi.",
+      "file": "res://assets/voice/v0588.ogg",
+      "kind": "hint",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0589",
+      "text": "kambing",
+      "file": "res://assets/voice/v0589.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0590",
+      "text": "domba",
+      "file": "res://assets/voice/v0590.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0591",
+      "text": "kerbau",
+      "file": "res://assets/voice/v0591.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0592",
+      "text": "angsa",
+      "file": "res://assets/voice/v0592.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0593",
+      "text": "tupai",
+      "file": "res://assets/voice/v0593.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0594",
+      "text": "monyet",
+      "file": "res://assets/voice/v0594.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0595",
+      "text": "orang utan",
+      "file": "res://assets/voice/v0595.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0596",
+      "text": "gorila",
+      "file": "res://assets/voice/v0596.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0597",
+      "text": "harimau",
+      "file": "res://assets/voice/v0597.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0598",
+      "text": "macan tutul",
+      "file": "res://assets/voice/v0598.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0599",
+      "text": "serigala",
+      "file": "res://assets/voice/v0599.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0600",
+      "text": "rubah",
+      "file": "res://assets/voice/v0600.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0601",
+      "text": "beruang",
+      "file": "res://assets/voice/v0601.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0602",
+      "text": "panda",
+      "file": "res://assets/voice/v0602.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0603",
+      "text": "koala",
+      "file": "res://assets/voice/v0603.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0604",
+      "text": "rusa",
+      "file": "res://assets/voice/v0604.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0605",
+      "text": "zebra",
+      "file": "res://assets/voice/v0605.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0606",
+      "text": "kuda nil",
+      "file": "res://assets/voice/v0606.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0607",
+      "text": "unta",
+      "file": "res://assets/voice/v0607.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0608",
+      "text": "kanguru",
+      "file": "res://assets/voice/v0608.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0609",
+      "text": "landak",
+      "file": "res://assets/voice/v0609.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0610",
+      "text": "kelelawar",
+      "file": "res://assets/voice/v0610.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0611",
+      "text": "burung hantu",
+      "file": "res://assets/voice/v0611.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0612",
+      "text": "elang",
+      "file": "res://assets/voice/v0612.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0613",
+      "text": "merak",
+      "file": "res://assets/voice/v0613.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0614",
+      "text": "penguin",
+      "file": "res://assets/voice/v0614.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0615",
+      "text": "burung unta",
+      "file": "res://assets/voice/v0615.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0616",
+      "text": "burung beo",
+      "file": "res://assets/voice/v0616.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0617",
+      "text": "buaya",
+      "file": "res://assets/voice/v0617.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0618",
+      "text": "bunglon",
+      "file": "res://assets/voice/v0618.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0619",
+      "text": "siput",
+      "file": "res://assets/voice/v0619.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0620",
+      "text": "kupu-kupu",
+      "file": "res://assets/voice/v0620.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0621",
+      "text": "lebah",
+      "file": "res://assets/voice/v0621.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0622",
+      "text": "kepiting",
+      "file": "res://assets/voice/v0622.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0623",
+      "text": "brokoli",
+      "file": "res://assets/voice/v0623.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0624",
+      "text": "kembang kol",
+      "file": "res://assets/voice/v0624.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0625",
+      "text": "kubis",
+      "file": "res://assets/voice/v0625.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0626",
+      "text": "buncis",
+      "file": "res://assets/voice/v0626.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0627",
+      "text": "kacang panjang",
+      "file": "res://assets/voice/v0627.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0628",
+      "text": "kapri",
+      "file": "res://assets/voice/v0628.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0629",
+      "text": "edamame",
+      "file": "res://assets/voice/v0629.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0630",
+      "text": "pare",
+      "file": "res://assets/voice/v0630.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0631",
+      "text": "oyong",
+      "file": "res://assets/voice/v0631.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0632",
+      "text": "labu siam",
+      "file": "res://assets/voice/v0632.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0633",
+      "text": "labu kuning",
+      "file": "res://assets/voice/v0633.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0634",
+      "text": "mentimun",
+      "file": "res://assets/voice/v0634.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0635",
+      "text": "tomat",
+      "file": "res://assets/voice/v0635.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0636",
+      "text": "paprika",
+      "file": "res://assets/voice/v0636.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0637",
+      "text": "cabai",
+      "file": "res://assets/voice/v0637.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0638",
+      "text": "okra",
+      "file": "res://assets/voice/v0638.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0639",
+      "text": "jagung",
+      "file": "res://assets/voice/v0639.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0640",
+      "text": "kentang",
+      "file": "res://assets/voice/v0640.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0641",
+      "text": "ubi jalar",
+      "file": "res://assets/voice/v0641.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0642",
+      "text": "singkong",
+      "file": "res://assets/voice/v0642.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0643",
+      "text": "talas",
+      "file": "res://assets/voice/v0643.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0644",
+      "text": "lobak",
+      "file": "res://assets/voice/v0644.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0645",
+      "text": "bit",
+      "file": "res://assets/voice/v0645.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0646",
+      "text": "bengkuang",
+      "file": "res://assets/voice/v0646.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0647",
+      "text": "rebung",
+      "file": "res://assets/voice/v0647.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0648",
+      "text": "taoge",
+      "file": "res://assets/voice/v0648.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0649",
+      "text": "seledri",
+      "file": "res://assets/voice/v0649.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0650",
+      "text": "daun bawang",
+      "file": "res://assets/voice/v0650.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0651",
+      "text": "bawang merah",
+      "file": "res://assets/voice/v0651.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0652",
+      "text": "bawang putih",
+      "file": "res://assets/voice/v0652.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0653",
+      "text": "bawang bombai",
+      "file": "res://assets/voice/v0653.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0654",
+      "text": "kangkung",
+      "file": "res://assets/voice/v0654.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0655",
+      "text": "pakcoy",
+      "file": "res://assets/voice/v0655.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0656",
+      "text": "kailan",
+      "file": "res://assets/voice/v0656.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0657",
+      "text": "daun singkong",
+      "file": "res://assets/voice/v0657.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0658",
+      "text": "daun pepaya",
+      "file": "res://assets/voice/v0658.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0659",
+      "text": "daun kelor",
+      "file": "res://assets/voice/v0659.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0660",
+      "text": "daun katuk",
+      "file": "res://assets/voice/v0660.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0661",
+      "text": "bunga turi",
+      "file": "res://assets/voice/v0661.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0662",
+      "text": "jantung pisang",
+      "file": "res://assets/voice/v0662.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0663",
+      "text": "jamur tiram",
+      "file": "res://assets/voice/v0663.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0664",
+      "text": "jamur kuping",
+      "file": "res://assets/voice/v0664.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0665",
+      "text": "jamur merang",
+      "file": "res://assets/voice/v0665.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0666",
+      "text": "petai",
+      "file": "res://assets/voice/v0666.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0667",
+      "text": "jengkol",
+      "file": "res://assets/voice/v0667.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0668",
+      "text": "semangka",
+      "file": "res://assets/voice/v0668.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0669",
+      "text": "melon",
+      "file": "res://assets/voice/v0669.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0670",
+      "text": "stroberi",
+      "file": "res://assets/voice/v0670.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0671",
+      "text": "anggur",
+      "file": "res://assets/voice/v0671.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0672",
+      "text": "alpukat",
+      "file": "res://assets/voice/v0672.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0673",
+      "text": "jambu biji",
+      "file": "res://assets/voice/v0673.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0674",
+      "text": "jambu air",
+      "file": "res://assets/voice/v0674.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0675",
+      "text": "rambutan",
+      "file": "res://assets/voice/v0675.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0676",
+      "text": "durian",
+      "file": "res://assets/voice/v0676.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0677",
+      "text": "manggis",
+      "file": "res://assets/voice/v0677.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0678",
+      "text": "salak",
+      "file": "res://assets/voice/v0678.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0679",
+      "text": "sawo",
+      "file": "res://assets/voice/v0679.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0680",
+      "text": "sirsak",
+      "file": "res://assets/voice/v0680.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0681",
+      "text": "nangka",
+      "file": "res://assets/voice/v0681.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0682",
+      "text": "cempedak",
+      "file": "res://assets/voice/v0682.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0683",
+      "text": "sukun",
+      "file": "res://assets/voice/v0683.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0684",
+      "text": "kedondong",
+      "file": "res://assets/voice/v0684.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0685",
+      "text": "belimbing",
+      "file": "res://assets/voice/v0685.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0686",
+      "text": "buah naga",
+      "file": "res://assets/voice/v0686.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0687",
+      "text": "markisa",
+      "file": "res://assets/voice/v0687.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0688",
+      "text": "leci",
+      "file": "res://assets/voice/v0688.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0689",
+      "text": "lengkeng",
+      "file": "res://assets/voice/v0689.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0690",
+      "text": "pir",
+      "file": "res://assets/voice/v0690.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0691",
+      "text": "persik",
+      "file": "res://assets/voice/v0691.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0692",
+      "text": "plum",
+      "file": "res://assets/voice/v0692.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0693",
+      "text": "ceri",
+      "file": "res://assets/voice/v0693.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0694",
+      "text": "kiwi",
+      "file": "res://assets/voice/v0694.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0695",
+      "text": "lemon",
+      "file": "res://assets/voice/v0695.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0696",
+      "text": "jeruk nipis",
+      "file": "res://assets/voice/v0696.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0697",
+      "text": "matoa",
+      "file": "res://assets/voice/v0697.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0698",
+      "text": "delima",
+      "file": "res://assets/voice/v0698.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0699",
+      "text": "menteng",
+      "file": "res://assets/voice/v0699.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0700",
+      "text": "gandaria",
+      "file": "res://assets/voice/v0700.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0701",
+      "text": "blewah",
+      "file": "res://assets/voice/v0701.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0702",
+      "text": "mengkudu",
+      "file": "res://assets/voice/v0702.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0703",
+      "text": "terong belanda",
+      "file": "res://assets/voice/v0703.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0704",
+      "text": "asam jawa",
+      "file": "res://assets/voice/v0704.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0705",
+      "text": "buah tin",
+      "file": "res://assets/voice/v0705.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0706",
+      "text": "ciplukan",
+      "file": "res://assets/voice/v0706.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0707",
+      "text": "raspberi",
+      "file": "res://assets/voice/v0707.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0708",
+      "text": "bluberi",
+      "file": "res://assets/voice/v0708.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
+    },
+    {
+      "id": "v0709",
+      "text": "kurma",
+      "file": "res://assets/voice/v0709.ogg",
+      "kind": "syllable_or_word",
+      "status": "perlu_uji_dengar_penutur_indonesia"
     }
   ]
 }

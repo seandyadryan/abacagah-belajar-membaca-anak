@@ -3,6 +3,7 @@ from pathlib import Path
 import json
 import re
 from build_categories import extend_categories, make_categories
+from build_picture_vocab import apply_picture_vocab
 
 ROOT = Path(__file__).resolve().parents[1] / "game"
 CLIPS = {}
@@ -264,6 +265,7 @@ CLIPS[sound("bi")]["synthesis_text"] = "Bi!"
 common["opening"] = voice("Hai, aku Giga! Kita belajar satu bunyi dulu. Kalau belum bisa, kita coba lagi bersama.",
                           "greeting", nickname="giga_pembuka")
 assemble = voice("Ketuk suku kata sesuai urutan bunyinya.", nickname="rangkai_ketuk")
+apply_picture_vocab(categories, voice, sound)
 for chapter in [*(lesson for world in WORLDS for lesson in world["lessons"]),
                 *(category["lesson"] for category in categories["categories"])]:
     for step in chapter["steps"]:

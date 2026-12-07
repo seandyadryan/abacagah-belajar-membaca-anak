@@ -41,6 +41,15 @@ func _run() -> void:
 	game.store.settings.music = false
 	game.store.settings.effects = false
 	game.store.settings.motion = false
+	if "--vocab-only" in OS.get_cmdline_user_args():
+		game._start_category(10)
+		game.step_index = 26
+		game.prepare_step()
+		game.open_screen("activity")
+		game._choose(str(game.current_step().answer))
+		await _save("Abacagah-lanjut-tengah")
+		get_tree().quit()
+		return
 	if "--train-only" in OS.get_cmdline_user_args():
 		game._start_category(6)
 		game.step_index = 3

@@ -215,5 +215,9 @@ func learner_button(parent: Control, label: String, illustration: String, rect: 
 			words(card, label, Rect2(8, image_height + 8, rect.size.x - 16, maxf(28, rect.size.y - image_height - 13)), 34, INK, true, HORIZONTAL_ALIGNMENT_CENTER)
 	else:
 		var font_size := 76 if label.length() <= 3 else (52 if label.length() <= 9 else 31)
+		for token in label.split(" ", false):
+			var span := heavy.get_string_size(token, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size).x
+			if span > rect.size.x - 22:
+				font_size = maxi(18, floori(font_size * (rect.size.x - 22) / span))
 		words(card, label, Rect2(8, 10, rect.size.x - 16, rect.size.y - 20), font_size, INK, true, HORIZONTAL_ALIGNMENT_CENTER, true)
 	return card

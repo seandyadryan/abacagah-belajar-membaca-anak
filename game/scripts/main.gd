@@ -37,6 +37,9 @@ var train_destination: Control
 var train_wagons: Dictionary = {}
 var train_touch_index := -1
 var train_touch_dragged := false
+var activity_primary: Button
+var primary_touch_index := -1
+var primary_touch_inside := false
 var word_nodes: Array[Button] = []
 var mascot: TextureRect
 var mascot_tween: Tween
@@ -164,6 +167,9 @@ func _input(event: InputEvent) -> void:
 		_go_back()
 		get_viewport().set_input_as_handled()
 		return
+	if is_instance_valid(activity_primary) and _handle_primary_touch(event):
+		get_viewport().set_input_as_handled()
+		return
 	if not is_instance_valid(train_destination):
 		return
 	if event is InputEventScreenTouch:
@@ -186,6 +192,27 @@ func _input(event: InputEvent) -> void:
 		if not event.canceled and is_instance_valid(train_destination) and train_destination.get_global_rect().has_point(release) and drag_origin.distance_to(release) > 18:
 			get_viewport().set_input_as_handled()
 			_place_part(drop)
+
+
+func _handle_primary_touch(event: InputEvent) -> bool:
+	var hit_rect := Rect2(Vector2.ZERO, activity_primary.size)
+	if event is InputEventScreenTouch:
+		var local := activity_primary.make_input_local(event) as InputEventScreenTouch
+		var inside := hit_rect.has_point(local.position)
+		if event.pressed and primary_touch_index == -1 and inside:
+			primary_touch_index = event.index
+			primary_touch_inside = true
+			return true
+		if not event.pressed and event.index == primary_touch_index:
+			primary_touch_index = -1
+			if primary_touch_inside and inside and not event.canceled:
+				activity_primary.pressed.emit()
+			return true
+	elif event is InputEventScreenDrag and event.index == primary_touch_index:
+		var local := activity_primary.make_input_local(event) as InputEventScreenDrag
+		primary_touch_inside = primary_touch_inside and hit_rect.has_point(local.position)
+		return true
+	return event is InputEventMouse and event.device == InputEvent.DEVICE_ID_EMULATION and primary_touch_index != -1
 
 
 func _train_option_at(point: Vector2) -> Dictionary:
@@ -263,6 +290,8 @@ func render() -> void:
 	word_nodes.clear()
 	train_destination = null
 	train_wagons.clear()
+	activity_primary = null
+	primary_touch_index = -1
 	match screen:
 		"loading": _loading_view()
 		"home": _home()
@@ -730,23 +759,35 @@ func _activity() -> void:
 		image(stage, str(data.art), Rect2(x + w - 146, y + 50, 142, 105))
 	words(stage, prompt, Rect2(x, y + 52, w - (150 if data.get("reveal_art", false) and tries > 0 else 0), 79), 40 if prompt.length() < 40 else 31, INK, true, HORIZONTAL_ALIGNMENT_LEFT, true)
 	var body := Rect2(x, y + 143, w, h - 143)
+	var show_confirm: bool = result.is_empty() and data.kind in ["read", "guided"] and options.is_empty()
+	var next_width := minf(320, w)
+	var next_rect := Rect2(roundf(card.get_center().x - next_width * .5), roundf(card.end.y - 82), next_width, 68)
+	var feedback := Rect2(x, next_rect.position.y - 48, w, 40)
+	if result == "correct" or show_confirm:
+		var end_y := feedback.position.y if result == "correct" else next_rect.position.y
+		body.size.y = end_y - body.position.y - 8
 	match str(data.kind):
 		"train": _train(data, body)
 		"guided": _guided(data, body)
 		"read", "story": _reading(data, body)
 		_: _choice_layout(data, body)
-	var bottom := height - 76
-	action(stage, "Lanjut nanti", Rect2(30, bottom, 180, 55), _leave_activity, PAPER, 23)
-	if not result.is_empty():
-		var band := Rect2(226, bottom, width - 256, 56)
-		if result == "correct":
-			band.size.x -= 164
-		panel(stage, band, GREEN if result == "correct" else GOLD, 20)
-		words(stage, feedback_text, band.grow(-8), 22, INK, true, HORIZONTAL_ALIGNMENT_CENTER, true)
+	var bottom := height - 88
+	var later_x := minf(30, width * .04)
+	var later_width := minf(180, width * .22)
+	action(stage, "Lanjut nanti", Rect2(later_x, bottom + 6, later_width, 52), _leave_activity, PAPER, 23)
+	if result == "retry":
+		var left := later_x + later_width + 14
+		_activity_feedback(Rect2(left, bottom, width - left - 30, 56), GOLD)
 	if result == "correct":
-		action(stage, "Lanjut  ›", Rect2(width - 180, bottom, 150, 55), _after_correct, DEEP_GREEN, 27, WHITE)
-	elif data.kind in ["read", "guided"] and options.is_empty():
-		action(stage, "Sudah dengar  ✓" if data.kind == "guided" else "Sudah baca  ✓", Rect2(width - 237, bottom, 207, 55), _confirm_read, DEEP_GREEN, 24, WHITE)
+		_activity_feedback(feedback, GREEN)
+		activity_primary = action(stage, "Lanjut  ›", next_rect, _after_correct, DEEP_GREEN, 30, WHITE)
+	elif show_confirm:
+		activity_primary = action(stage, "Sudah dengar  ✓" if data.kind == "guided" else "Sudah baca  ✓", next_rect, _confirm_read, DEEP_GREEN, 24, WHITE)
+
+
+func _activity_feedback(rect: Rect2, color: Color) -> void:
+	panel(stage, rect, color, 16)
+	words(stage, feedback_text, rect.grow(-5), 21, INK, true, HORIZONTAL_ALIGNMENT_CENTER, true)
 
 
 func _replay() -> void:
@@ -879,7 +920,7 @@ func _reading(data: Dictionary, rect: Rect2) -> void:
 	for line in lines:
 		var terms: Array = line.get("words", [])
 		var word_spacing := 6.0
-		var base_size := 34 if line.text.length() < 29 else 28
+		var base_size := mini(34 if line.text.length() < 29 else 28, floori(line_height * .82))
 		var length := 0.0
 		var sizes: Array[float] = []
 		for term in terms:
